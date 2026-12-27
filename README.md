@@ -117,6 +117,6 @@ Por enquanto, só o visual muda.
 
 Algo travou ou uma regra confundiu? [Conte aqui](https://github.com/ebertm777/knave-dungeon-delver-game/issues).
 
-<sub>O código do jogo é fechado. Este repositório é só a página de apresentação.<br>© 2026 Knave Dungeon Delver. Todos os direitos reservados.</sub>
+<sub>O código do jogo é fechado. Este repositório é só a página de apresentação.<br>Idealizado por <b>Eber Macedo</b>.<br>© 2026 Knave Dungeon Delver. Todos os direitos reservados.</sub>
 
 </div>
