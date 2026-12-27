@@ -89,6 +89,13 @@ Por enquanto, só o visual muda.
 
 ## 📋 O que mudou
 
+### 0.1.1: Mochila cheia, mãos ocupadas
+
+*27/12/2026*
+
+- 🎒 **Equipar no descarte:** com a mão cheia no fim da vez, agora dá para equipar um item em vez de jogar fora o que você acabou de ganhar.
+- ⏳ **Mais tempo para decidir:** o descarte passou de 15 para 25 segundos.
+
 ### 0.1.0: A primeira descida
 
 *27/12/2026*
