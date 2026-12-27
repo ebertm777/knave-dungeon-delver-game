@@ -24,9 +24,9 @@ Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 
 <br>
 
-<img src="docs/mesa.webp" alt="Mesa de uma partida: personagem e equipamentos à esquerda, a masmorra no meio e a negociação de ajuda à direita" width="100%">
+<img src="docs/mesa.webp" alt="Mesa de uma partida: personagem e equipamentos à esquerda, a masmorra no meio e a luta à direita" width="100%">
 
-> 🚧 **Protótipo jogável.** As regras estão completas, mas o visual é provisório. Miniaturas em 3D, animações e som vêm depois.
+> 🚧 **Em desenvolvimento.** O jogo está completo, com desenhos, sons e música. Classes, raças, bênçãos e maldições vêm depois.
 
 ## ⚔️ Como se joga
 
@@ -56,6 +56,8 @@ Perdeu? Você cai tantos níveis quanto a diferença de Poder.
 - 🌑 **Escuridão:** na rodada 12 as tochas se apagam. Vencer vale mais, e quem está de fora não enxerga para atrapalhar.
 
 ## 🎭 Os aventureiros
+
+<img src="docs/aventureiros.webp" alt="Os seis aventureiros: Brasa, Corvo, Dona Urtiga, Sir Lata, Pipa e Frei Barril" width="100%">
 
 | | | |
 | :-- | :-- | :-- |
@@ -88,6 +90,19 @@ Por enquanto, só o visual muda.
 ---
 
 ## 📋 O que mudou
+
+### 0.2.0: A masmorra ganha cara
+
+*27/12/2026*
+
+- 🎭 **Tudo desenhado:** 6 aventureiros, 14 monstros, 16 itens e 10 truques, com o mesmo humor de sempre.
+- 🪖 **O que você equipa aparece no personagem:** sim, inclusive o balde.
+- ⚔️ **Luta de relance:** você e o monstro frente a frente, com uma barra que mostra quem está ganhando e um aviso se a derrota puder matar.
+- 🃏 **Cartas que se explicam:** seta verde para o que melhora você, vermelha para o que piora e cadeado para o que ainda não dá para usar.
+- 🎲 **D20 na tela:** as fugas, as armadilhas e o sorteio da ordem agora rolam à vista de todos.
+- 🗺️ **Masmorra de pedra:** tochas, portas e um mapa que se aproxima do que já foi explorado.
+- 🔊 **Sons e música:** um som para cada momento e uma trilha que fica tensa na Escuridão. Dá para desligar cada um.
+- 📖 **Como jogar:** um guia ilustrado e dicas curtas na primeira partida.
 
 ### 0.1.1: Mochila cheia, mãos ocupadas
 

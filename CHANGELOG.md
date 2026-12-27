@@ -2,6 +2,19 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.2.0: A masmorra ganha cara
+
+*27/12/2026*
+
+- 🎭 **Tudo desenhado:** 6 aventureiros, 14 monstros, 16 itens e 10 truques, com o mesmo humor de sempre.
+- 🪖 **O que você equipa aparece no personagem:** sim, inclusive o balde.
+- ⚔️ **Luta de relance:** você e o monstro frente a frente, com uma barra que mostra quem está ganhando e um aviso se a derrota puder matar.
+- 🃏 **Cartas que se explicam:** seta verde para o que melhora você, vermelha para o que piora e cadeado para o que ainda não dá para usar.
+- 🎲 **D20 na tela:** as fugas, as armadilhas e o sorteio da ordem agora rolam à vista de todos.
+- 🗺️ **Masmorra de pedra:** tochas, portas e um mapa que se aproxima do que já foi explorado.
+- 🔊 **Sons e música:** um som para cada momento e uma trilha que fica tensa na Escuridão. Dá para desligar cada um.
+- 📖 **Como jogar:** um guia ilustrado e dicas curtas na primeira partida.
+
 ## 0.1.1: Mochila cheia, mãos ocupadas
 
 *27/12/2026*
