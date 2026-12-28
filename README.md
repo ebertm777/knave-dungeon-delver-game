@@ -98,6 +98,13 @@ Por enquanto, só o visual muda.
 
 ## 📋 O que mudou
 
+### 0.4.1: Fingir de morto, agora de verdade
+
+*28/12/2026*
+
+- 🎲 **Fugir com carta:** quem tem Fingir de Morto na mão ganha um botão a mais na hora de fugir, já com a chance nova. Antes, era preciso escolher lutar para usar a carta.
+- ⏳ **Mais tempo para ler e decidir:** todas as etapas ficaram mais longas. Agora são 60 segundos para escolher entre lutar, pedir ajuda ou fugir, e 30 para jogar cartas na luta dos outros. Quem decide antes não precisa esperar.
+
 ### 0.4.0: A masmorra canta
 
 *28/12/2026*
