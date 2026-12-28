@@ -1,12 +1,12 @@
 <div align="center">
 
 <a href="https://knave-dungeon-delver.cronoduel.workers.dev">
-  <img src="docs/banner.svg" alt="Knave Dungeon Delver: desça com amigos, suba sozinho" width="100%">
+  <img src="docs/banner.svg" alt="Knave Dungeon Delver: seis aventureiros diante de uma porta entreaberta, com um monstro à espreita no escuro" width="100%">
 </a>
 
 <br><br>
 
-**Você prometeu metade do tesouro. Vai mesmo cumprir?**<br>
+**A porta já estava aberta. Os donos da bota e da mochila também acharam estranho.**<br>
 Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 
 <br>
@@ -38,9 +38,15 @@ Todos começam na entrada da masmorra, no nível 1. Na sua vez:
    - ⚔️ **Lutar**, se der conta.
    - 🤝 **Pedir ajuda** a quem está perto, em troca de parte dos espólios.
    - 🎲 **Fugir**, com um D20 e muita fé.
-4. **Aguente os outros.** Todos podem jogar cartas na sua luta. Inclusive monstros.
+4. **Aguente os outros.** Antes de cada luta, o jogo pergunta a todos: quer se meter? Dá para ajudar, atrapalhar, soltar um monstro ou só assistir.
 
 Perdeu? Você cai tantos níveis quanto a diferença de Poder.
+
+### 🎬 Aprenda vendo
+
+<img src="docs/como-jogar.webp" alt="Página do guia Como jogar: uma luta em miniatura, a legenda que a explica e as regras embaixo" width="100%">
+
+O **Como jogar** tem 10 demonstrações animadas, da primeira porta à traição. Também dá para consultar símbolos, monstros, itens e truques, até no meio da partida.
 
 ## 👑 Como se vence
 
@@ -75,11 +81,11 @@ Por enquanto, só o visual muda.
 
 ## 🌐 Online com os amigos
 
-<img src="docs/celular.webp" alt="O jogo no celular, com a masmorra em cima e a luta embaixo" width="250" align="right">
+<img src="docs/celular.webp" alt="O jogo no celular, com a masmorra em cima e, embaixo, a pergunta: quer se meter na luta?" width="250" align="right">
 
 **Crie a sala, mande o link e desça.** Ninguém precisa de conta, só de um apelido.
 
-- **Cada um no seu aparelho**, no computador ou no celular.
+- **Cada um no seu aparelho**, no computador ou no celular. A tela vai sozinha até o que pede resposta.
 - **Ordem no D20:** o maior número começa.
 - **Tempo por decisão:** ninguém trava a mesa.
 - **Caiu a conexão?** Você tem 2 minutos para voltar, com a mesma mão.
@@ -90,6 +96,17 @@ Por enquanto, só o visual muda.
 ---
 
 ## 📋 O que mudou
+
+### 0.3.0: A porta entreaberta
+
+*28/12/2026*
+
+- 🚪 **Nova entrada:** pedra, musgo, trepadeiras e uma porta entreaberta. Alguém está olhando. A bota e a mochila eram de quem não reparou.
+- 🪵 **Botões com cara de masmorra:** tábua com ferragens, laje de pedra e pergaminho.
+- 🎬 **Como jogar, animado:** Zu mostra cada parte do jogo, da primeira porta à traição. Também dá para consultar símbolos, monstros, itens e truques.
+- 👁️ **"Não interferir" virou "Só assistir":** antes de cada luta, o jogo pergunta se você quer se meter, mostra as cartas que servem e quem ainda está decidindo.
+- 💬 **Botões que se explicam:** lutar, pedir ajuda, fugir, honrar e trair dizem o que acontece depois.
+- 📱 **Decisões à vista:** no celular, a tela vai sozinha até o que pede resposta.
 
 ### 0.2.0: A masmorra ganha cara
 
@@ -131,7 +148,7 @@ Por enquanto, só o visual muda.
 <div align="center">
 <br>
 
-**E então: vai honrar o acordo?**
+**E então: vai abrir a porta?**
 
 <a href="https://knave-dungeon-delver.cronoduel.workers.dev"><img src="https://img.shields.io/badge/DESCER_À_MASMORRA-7f1d1d?style=for-the-badge" alt="Descer à masmorra" height="36"></a>
 

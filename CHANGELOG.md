@@ -2,6 +2,17 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.3.0: A porta entreaberta
+
+*28/12/2026*
+
+- 🚪 **Nova entrada:** pedra, musgo, trepadeiras e uma porta entreaberta. Alguém está olhando. A bota e a mochila eram de quem não reparou.
+- 🪵 **Botões com cara de masmorra:** tábua com ferragens, laje de pedra e pergaminho.
+- 🎬 **Como jogar, animado:** Zu mostra cada parte do jogo, da primeira porta à traição. Também dá para consultar símbolos, monstros, itens e truques.
+- 👁️ **"Não interferir" virou "Só assistir":** antes de cada luta, o jogo pergunta se você quer se meter, mostra as cartas que servem e quem ainda está decidindo.
+- 💬 **Botões que se explicam:** lutar, pedir ajuda, fugir, honrar e trair dizem o que acontece depois.
+- 📱 **Decisões à vista:** no celular, a tela vai sozinha até o que pede resposta.
+
 ## 0.2.0: A masmorra ganha cara
 
 *27/12/2026*
