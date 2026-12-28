@@ -59,7 +59,7 @@ O **Como jogar** tem 10 demonstrações animadas, da primeira porta à traição
 - 👻 **Fantasmas:** morrer não tira você da mesa. Uma vez por rodada, assombre a luta de alguém.
 - ⚱️ **Saque:** os itens do morto ficam na sala. O monstro que o matou, também.
 - 🏳️ **Trégua:** nas rodadas 1 e 2, ninguém solta monstros na luta dos outros.
-- 🛡️ **Proteção:** até a rodada 4, a derrota tem limite de níveis, menos no fundo da masmorra. Depois, custa a diferença inteira.
+- 🛡️ **Proteção:** até a rodada 4, a derrota tem limite de níveis, menos no fundo da masmorra, e os monstros do fundo não saem de lá. Depois, a derrota custa a diferença inteira, e eles podem aparecer mais perto da entrada.
 - 🌑 **Escuridão:** na rodada 12 as tochas se apagam. Vencer vale mais, e quem está de fora não enxerga para atrapalhar.
 
 ## 🎭 Os aventureiros
@@ -97,6 +97,13 @@ Por enquanto, só o visual muda.
 ---
 
 ## 📋 O que mudou
+
+### 0.4.2: Os grandes esperam lá embaixo
+
+*28/12/2026*
+
+- 🛡️ **Começo mais tranquilo:** nas rodadas 1 a 4, os monstros do fundo não aparecem mais perto da entrada. As primeiras salas têm só monstros de Poder 2 a 6.
+- 👹 **Depois, mais perigo:** a partir da rodada 5, eles aparecem com mais frequência do que antes. O jogo avisa quando a proteção acaba.
 
 ### 0.4.1: Fingir de morto, agora de verdade
 

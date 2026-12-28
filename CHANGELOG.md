@@ -2,6 +2,13 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.4.2: Os grandes esperam lá embaixo
+
+*28/12/2026*
+
+- 🛡️ **Começo mais tranquilo:** nas rodadas 1 a 4, os monstros do fundo não aparecem mais perto da entrada. As primeiras salas têm só monstros de Poder 2 a 6.
+- 👹 **Depois, mais perigo:** a partir da rodada 5, eles aparecem com mais frequência do que antes. O jogo avisa quando a proteção acaba.
+
 ## 0.4.1: Fingir de morto, agora de verdade
 
 *28/12/2026*
