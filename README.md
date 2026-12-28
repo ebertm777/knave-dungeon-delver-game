@@ -40,7 +40,7 @@ Todos começam na entrada da masmorra, no nível 1. Na sua vez:
    - 🎲 **Fugir**, com um D20 e muita fé.
 4. **Aguente os outros.** Antes de cada luta, o jogo pergunta a todos: quer se meter? Dá para ajudar, atrapalhar, soltar um monstro ou só assistir.
 
-Perdeu? Você cai tantos níveis quanto a diferença de Poder.
+Perdeu? Você cai tantos níveis quanto a diferença de Poder. Nas 4 primeiras rodadas há um limite: 4 níveis perto da entrada e 8 no meio.
 
 ### 🎬 Aprenda vendo
 
@@ -51,7 +51,7 @@ O **Como jogar** tem 10 demonstrações animadas, da primeira porta à traição
 ## 👑 Como se vence
 
 - **Chegue primeiro ao nível 10.** O último nível só vem vencendo uma luta.
-- **Ou seja o último vivo.** Quem cai ao nível -10 morre.
+- **Ou seja o último vivo.** Quem cai ao nível -7 morre.
 
 ## 🐍 A graça da coisa
 
@@ -59,6 +59,7 @@ O **Como jogar** tem 10 demonstrações animadas, da primeira porta à traição
 - 👻 **Fantasmas:** morrer não tira você da mesa. Uma vez por rodada, assombre a luta de alguém.
 - ⚱️ **Saque:** os itens do morto ficam na sala. O monstro que o matou, também.
 - 🏳️ **Trégua:** nas rodadas 1 e 2, ninguém solta monstros na luta dos outros.
+- 🛡️ **Proteção:** até a rodada 4, a derrota tem limite de níveis, menos no fundo da masmorra. Depois, custa a diferença inteira.
 - 🌑 **Escuridão:** na rodada 12 as tochas se apagam. Vencer vale mais, e quem está de fora não enxerga para atrapalhar.
 
 ## 🎭 Os aventureiros
@@ -97,6 +98,17 @@ Por enquanto, só o visual muda.
 
 ## 📋 O que mudou
 
+### 0.4.0: A masmorra canta
+
+*28/12/2026*
+
+- 🎻 **Tema da entrada:** uma valsa sombria, com harpa, flauta e o sino da cripta. Toca na tela inicial e na sala de espera.
+- ⚔️ **Tema de luta:** rápido e heroico, no espírito dos RPGs de 16 bits. Começa quando o monstro aparece.
+- 🎺 **Fanfarra:** venceu a luta, ganhou metais.
+- 🔊 **Música e efeitos separados:** um botão para cada, agora em todas as telas. O que está desligado aparece riscado.
+- ⚖️ **Começo mais justo:** nas rodadas 1 a 4, uma derrota tira no máximo 4 níveis perto da entrada e 8 no meio da masmorra. No fundo não há limite, e o jogo avisa quando a proteção acaba.
+- 👻 **Mais fantasmas:** a morte agora chega no nível -7, e não mais no -10.
+
 ### 0.3.0: A porta entreaberta
 
 *28/12/2026*
@@ -118,7 +130,7 @@ Por enquanto, só o visual muda.
 - 🃏 **Cartas que se explicam:** seta verde para o que melhora você, vermelha para o que piora e cadeado para o que ainda não dá para usar.
 - 🎲 **D20 na tela:** as fugas, as armadilhas e o sorteio da ordem agora rolam à vista de todos.
 - 🗺️ **Masmorra de pedra:** tochas, portas e um mapa que se aproxima do que já foi explorado.
-- 🔊 **Sons e música:** um som para cada momento e uma trilha que fica tensa na Escuridão. Dá para desligar cada um.
+- 🔊 **Sons e música:** temas próprios para a entrada e para a luta, fanfarra na vitória e uma trilha que fica tensa na Escuridão. Música e efeitos têm botões separados.
 - 📖 **Como jogar:** um guia ilustrado e dicas curtas na primeira partida.
 
 ### 0.1.1: Mochila cheia, mãos ocupadas

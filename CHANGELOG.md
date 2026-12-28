@@ -2,6 +2,17 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.4.0: A masmorra canta
+
+*28/12/2026*
+
+- 🎻 **Tema da entrada:** uma valsa sombria, com harpa, flauta e o sino da cripta. Toca na tela inicial e na sala de espera.
+- ⚔️ **Tema de luta:** rápido e heroico, no espírito dos RPGs de 16 bits. Começa quando o monstro aparece.
+- 🎺 **Fanfarra:** venceu a luta, ganhou metais.
+- 🔊 **Música e efeitos separados:** um botão para cada, agora em todas as telas. O que está desligado aparece riscado.
+- ⚖️ **Começo mais justo:** nas rodadas 1 a 4, uma derrota tira no máximo 4 níveis perto da entrada e 8 no meio da masmorra. No fundo não há limite, e o jogo avisa quando a proteção acaba.
+- 👻 **Mais fantasmas:** a morte agora chega no nível -7, e não mais no -10.
+
 ## 0.3.0: A porta entreaberta
 
 *28/12/2026*
