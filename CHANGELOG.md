@@ -2,6 +2,18 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.9.0: Presente de grego
+
+*29/12/2026*
+
+- ⏸️ **O relógio espera:** enquanto há avisos na tela, o tempo para, em qualquer etapa e para todos. Ninguém mais perde a vez lendo.
+- 🏛️ **Itens do Olimpo:** os deuses se mudaram às pressas e deixaram 18 itens, um de cada raridade para cada parte do corpo. Agora são 70.
+- ⚡ **Seis lendários novos:** o Raio de Zeus prefere quem luta sem ajuda, o Elmo de Hades esconde você dos monstros alheios, e o Cinto de Afrodite traz ajuda de qualquer distância. Os outros três você descobre.
+- 🐍 **Cobra de Bota:** entrou atrás de um pé, ficou pela bota. Mora no começo da masmorra.
+- 😇 **Anjo do Elmo Maldito:** desceu com uma espada e uma ordem, achou um elmo em Penumbra e nunca mais conseguiu tirá-lo.
+- 📚 **Glossário:** na tela inicial, com os termos do jogo e a história de cada aventureiro e de cada monstro. Há também uma página de sussurros, que ninguém assume ter escrito.
+- 🕊️ **Correção:** nas jornadas, a tela de honrar ou trair volta a mostrar o bônus depois da primeira marca.
+
 ## 0.8.0: O que ele está escondendo?
 
 *29/12/2026*

@@ -1,6 +1,6 @@
 # Regras do Knave Dungeon Delver
 
-Versão 0.7.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
+Versão 0.9.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
 
 ## 1. Objetivo
 
@@ -228,13 +228,14 @@ Bletzanar guarda um segredo. Este documento também.
 | Honrar ou trair | 30 s | Paga, sem marca |
 | Descartar | 50 s | Descarta as cartas de menor valor |
 
+- **O tempo para enquanto há avisos no meio da tela**, em todas as etapas e para todos. A etapa continua com o que faltava.
 - Quem deixa o tempo acabar em 3 portas seguidas sai da partida.
 - Caiu a conexão? Dá para voltar em até 2 minutos, com a mesma mão.
 - As cartas de quem sai da partida voltam ao baralho.
 
 ## 13. Cartas
 
-São 24 monstros, 52 itens, 10 truques e 9 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 6 de cada truque (4 do Pacto de Rodapé) e 4 de cada monstro do começo e do meio. Lendários e papiros ficam fora dele.
+São 26 monstros, 70 itens, 10 truques e 9 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 8 de cada truque (5 do Pacto de Rodapé) e 5 de cada monstro do começo e do meio. Lendários e papiros ficam fora dele.
 
 ### 13.1 Monstros
 
@@ -245,6 +246,7 @@ São 24 monstros, 52 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Fungo Enlutado | Salas de entrada: o começo | 4 | 8 | 1 | 1 | 2 | — |
 | Coveiro Ansioso | Salas de entrada: o começo | 5 | 12 | 1 | 2 | 2 | — |
 | Viúva do Poço | Salas de entrada: o começo | 6 | 13 | 1 | 2 | 3 | Agilidade 3: -2 de Poder |
+| Cobra de Bota | Salas de entrada: o começo | 5 | 14 | 1 | 2 | 2 | Agilidade 3: -3 de Poder |
 | Banquete Faminto | Salas de entrada: o meio | 10 | 12 | 2 | 2 | 3 | — |
 | Cobrador de Almas | Salas de entrada: o meio | 11 | 15 | 2 | 2 | 5 | — |
 | Cavaleiro sem Causa | Salas de entrada: o meio | 12 | 14 | 2 | 2 | 4 | Agilidade 4: -3 de Poder |
@@ -259,6 +261,7 @@ São 24 monstros, 52 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Ama de Leite Negro | Umbra | 34 | 16 | 3 | 4 | 10 | Inteligência 4: -5 de Poder |
 | Arauto sem Boca | Penumbra | 36 | 17 | 4 | 4 | 11 | — |
 | Colecionador de Rostos | Penumbra | 38 | 16 | 4 | 4 | 12 | Força 4: -5 de Poder |
+| Anjo do Elmo Maldito | Penumbra | 40 | 17 | 4 | 4 | 13 | Inteligência 4: -6 de Poder |
 | Parteira do Fim | Penumbra | 42 | 17 | 4 | 4 | 14 | Agilidade 4: -6 de Poder |
 | O Olho Que Reza | Abyssal | 45 | 18 | 5 | 4 | 15 | Inteligência 4: -6 de Poder |
 | Catedral Ambulante | Abyssal | 48 | 15 | 5 | 5 | 16 | — |
@@ -291,6 +294,12 @@ São 24 monstros, 52 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Camisa de Força Frouxa | Corpo | +1 | +2 Fuga | — | 4 |
 | Chinelos do Profeta | Pés | +1 | +1 Inteligência | — | 4 |
 | Colar de Unhas | Amuleto | +2 | — | — | 3 |
+| Tirso de Dioniso | Arma | +2 | +1 Fuga | — | 4 |
+| Pote de Ambrosia Azeda | Mão livre | +1 | +1 Força | — | 4 |
+| Louros Murchos de Apolo | Cabeça | +1 | +1 Força | — | 4 |
+| Toga Manchada do Olimpo | Corpo | +1 | +1 Agilidade | — | 4 |
+| Galochas de Deméter | Pés | +1 | +1 Força | — | 4 |
+| Azeitona de Atena | Amuleto | +1 | +2 Fuga | — | 4 |
 
 ### 13.3 Itens raros
 
@@ -314,6 +323,12 @@ São 24 monstros, 52 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Cota de Chaves Perdidas | Corpo | +4 | +1 Força | Força 3 | 6 |
 | Coturnos do Carcereiro | Pés | +4 | — | Força 3 | 5 |
 | Ampulheta de Cinzas | Amuleto | +2 | +1 Inteligência | — | 6 |
+| Arco de Ártemis | Arma | +4 | +1 Agilidade | Agilidade 3 | 6 |
+| Leque de Hera | Mão livre | +2 | +1 Inteligência | — | 6 |
+| Elmo de Ares | Cabeça | +3 | +1 Força | Força 3 | 6 |
+| Escamas de Poseidon | Corpo | +4 | +1 Agilidade | Agilidade 3 | 6 |
+| Pantufas de Héstia | Pés | +3 | +1 Inteligência | Inteligência 3 | 5 |
+| Romã de Perséfone | Amuleto | +2 | +1 Agilidade | — | 6 |
 
 ### 13.4 Itens lendários
 
@@ -331,6 +346,12 @@ São 24 monstros, 52 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Mortalha do Primeiro Deus | Corpo | +5 | — | Inteligência 3 | 8 | Cada derrota rende 2 cartas |
 | Sapatilhas da Bailarina Morta | Pés | +2 | +2 Fuga | Agilidade 4 | 8 | Cada fuga rende 4 de ouro |
 | Contrato da Meia-Noite | Amuleto | +3 | — | Inteligência 3 | 8 | Nível custa 3 de ouro a menos |
+| Raio de Zeus | Arma | +5 | — | Força 4 | 8 | +3 Poder quando você luta sem ajuda |
+| Égide de Atena | Mão livre | +4 | — | Inteligência 3 | 8 | Na sua luta, cartas de Poder para o monstro valem metade |
+| Elmo de Hades | Cabeça | +4 | — | Agilidade 3 | 8 | Ninguém solta monstros na sua luta |
+| Couraça de Hefesto | Corpo | +5 | — | Força 3 | 8 | Itens que você vende rendem +2 de ouro |
+| Sandálias de Hermes | Pés | +2 | +1 Fuga | Agilidade 3 | 8 | +1 carta no fim da sua vez |
+| Cinto de Afrodite | Amuleto | +3 | — | Inteligência 3 | 8 | Qualquer um pode ajudar você, de onde estiver |
 
 - **Porta do Inferno:** a metade é arredondada para cima.
 - **Coroa do Rei Que Não Morreu:** numa derrota, você fica no nível -6. Na névoa, vai para a sala vizinha que fecha por último.
@@ -338,6 +359,12 @@ São 24 monstros, 52 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 - **Língua da Última Víbora:** contam as marcas de Honra e de Desonra, em qualquer modo.
 - **Mortalha do Primeiro Deus:** vale também nas derrotas de quem ajuda, se a pessoa sobreviver.
 - **Contrato da Meia-Noite:** cada nível comprado custa 7 de ouro.
+- **Raio de Zeus:** vale na sua vez, enquanto ninguém luta ao seu lado. Cartas jogadas por outros a seu favor não atrapalham.
+- **Égide de Atena:** a metade é arredondada para baixo. Não muda monstros soltos nem fantasmas.
+- **Elmo de Hades:** vale nas lutas da sua vez, em qualquer rodada.
+- **Couraça de Hefesto:** não vale para vender a própria couraça.
+- **Sandálias de Hermes:** são 2 cartas se houve luta e 3 se não houve.
+- **Cinto de Afrodite:** vale para as lutas da sua vez. Quem ajuda não sai do lugar.
 
 ### 13.5 Truques
 

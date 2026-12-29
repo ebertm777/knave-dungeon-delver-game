@@ -16,7 +16,7 @@ Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 <br>
 
 ![2 a 6 jogadores](https://img.shields.io/badge/2%20a%206-jogadores-ea7a2f?style=flat-square&labelColor=1d1109)
-![94 cartas](https://img.shields.io/badge/94-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
+![114 cartas](https://img.shields.io/badge/114-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
 ![15 a 55 minutos](https://img.shields.io/badge/15%20a%2055-minutos-5fae57?style=flat-square&labelColor=1d1109)
 ![grátis sem cadastro](https://img.shields.io/badge/gr%C3%A1tis-sem%20cadastro-cf4d4d?style=flat-square&labelColor=1d1109)
 
@@ -125,6 +125,18 @@ Só o visual muda. A mesa não repete aventureiro, nem em versões diferentes.
 ---
 
 ## 📋 O que mudou
+
+### 0.9.0: Presente de grego
+
+*29/12/2026*
+
+- ⏸️ **O relógio espera:** enquanto há avisos na tela, o tempo para, em qualquer etapa e para todos. Ninguém mais perde a vez lendo.
+- 🏛️ **Itens do Olimpo:** os deuses se mudaram às pressas e deixaram 18 itens, um de cada raridade para cada parte do corpo. Agora são 70.
+- ⚡ **Seis lendários novos:** o Raio de Zeus prefere quem luta sem ajuda, o Elmo de Hades esconde você dos monstros alheios, e o Cinto de Afrodite traz ajuda de qualquer distância. Os outros três você descobre.
+- 🐍 **Cobra de Bota:** entrou atrás de um pé, ficou pela bota. Mora no começo da masmorra.
+- 😇 **Anjo do Elmo Maldito:** desceu com uma espada e uma ordem, achou um elmo em Penumbra e nunca mais conseguiu tirá-lo.
+- 📚 **Glossário:** na tela inicial, com os termos do jogo e a história de cada aventureiro e de cada monstro. Há também uma página de sussurros, que ninguém assume ter escrito.
+- 🕊️ **Correção:** nas jornadas, a tela de honrar ou trair volta a mostrar o bônus depois da primeira marca.
 
 ### 0.8.0: O que ele está escondendo?
 
