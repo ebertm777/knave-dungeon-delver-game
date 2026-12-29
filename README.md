@@ -126,6 +126,13 @@ Só o visual muda. A mesa não repete aventureiro, nem em versões diferentes.
 
 ## 📋 O que mudou
 
+### 0.9.1: Uma moeda para as tochas
+
+*29/12/2026*
+
+- 💚 **Doação via Pix:** o jogo continua totalmente grátis, e quem quiser ajudar encontra o QR Code e o código para copiar na tela inicial, na mesa e no resultado da partida.
+- 🏷️ **Versão à vista:** o canto inferior direito da tela inicial mostra a versão do jogo.
+
 ### 0.9.0: Presente de grego
 
 *29/12/2026*
