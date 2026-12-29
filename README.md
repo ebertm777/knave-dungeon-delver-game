@@ -16,8 +16,8 @@ Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 <br>
 
 ![2 a 6 jogadores](https://img.shields.io/badge/2%20a%206-jogadores-ea7a2f?style=flat-square&labelColor=1d1109)
-![67 cartas](https://img.shields.io/badge/67-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
-![30 a 40 minutos](https://img.shields.io/badge/30%20a%2040-minutos-5fae57?style=flat-square&labelColor=1d1109)
+![76 cartas](https://img.shields.io/badge/76-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
+![15 a 55 minutos](https://img.shields.io/badge/15%20a%2055-minutos-5fae57?style=flat-square&labelColor=1d1109)
 ![grátis sem cadastro](https://img.shields.io/badge/gr%C3%A1tis-sem%20cadastro-cf4d4d?style=flat-square&labelColor=1d1109)
 
 </div>
@@ -40,18 +40,31 @@ Todos começam na entrada da masmorra, no nível 1. Na sua vez:
    - 🎲 **Fugir**, com um D20 e muita fé.
 4. **Aguente os outros.** Antes de cada luta, o jogo pergunta a todos: quer se meter? Dá para ajudar, atrapalhar, soltar um monstro ou só assistir.
 
-Perdeu? Você cai tantos níveis quanto a diferença de Poder. Nas 4 primeiras rodadas há um limite: 4 níveis perto da entrada e 8 no meio.
+Perdeu? Você cai tantos níveis quanto a diferença de Poder. No Clássico, as 4 primeiras rodadas têm limite: 4 níveis perto da entrada e 8 no meio. Nas jornadas, o limite é sempre 4.
 
 ### 🎬 Aprenda vendo
 
 <img src="docs/como-jogar.webp" alt="Página do guia Como jogar sobre bênçãos e maldições: o mapa em miniatura, a legenda que o explica e as regras embaixo" width="100%">
 
-O **Como jogar** tem 11 demonstrações animadas, da primeira porta à traição. Também dá para consultar símbolos, monstros, itens, truques, bênçãos, maldições e papiros, até no meio da partida.
+O **Como jogar** tem 12 demonstrações animadas, da primeira porta à traição. Também dá para consultar símbolos, monstros, itens, truques, bênçãos, maldições e papiros, até no meio da partida.
 
 ## 👑 Como se vence
 
-- **Chegue primeiro ao nível 10.** O último nível só vem vencendo uma luta.
+- **Chegue primeiro ao nível da meta:** 10, 20, 30 ou 40, conforme o modo. O último nível só vem vencendo uma luta.
 - **Ou seja o último vivo.** Quem cai ao nível -7 morre.
+
+## 🗺️ Até onde vocês descem?
+
+| Modo | Meta | Salas | Tempo com 4 jogadores |
+| :-- | :-- | :-- | :-- |
+| **Clássico**<br>Desbrave as salas de entrada e mostre a que veio. | Nível 10 | 35 | 15 a 30 min |
+| **Jornada até Umbra** ☠️<br>Passe pelas masmorras de entrada e aventure-se até Umbra. | Nível 20 | 49 | 25 a 40 min |
+| **Jornada até Penumbra** ☠️<br>Deixe a última tocha para trás e desça até Penumbra. | Nível 30 | 63 | 25 a 45 min |
+| **Jornada até Abyssal** ☠️<br>Vá até o fim da masmorra e encare Abyssal. Quase ninguém voltou. | Nível 40 | 81 | 30 a 55 min |
+
+☠️ **Nas jornadas, a névoa da morte vem atrás.** Ela fecha as salas a partir da entrada e mata quem estiver dentro. A caveira verde avisa com 2 rodadas de antecedência. Desça.
+
+<img src="docs/nevoa.webp" alt="Mapa de uma jornada: salas tomadas pela névoa verde, salas marcadas com a caveira e os aventureiros perto dos monstros mais fundos" width="70%">
 
 ## 🐍 A graça da coisa
 
@@ -62,8 +75,8 @@ O **Como jogar** tem 11 demonstrações animadas, da primeira porta à traição
 - 💎 **Itens comuns, raros e lendários:** quanto mais fundo o monstro, melhor o baú. De cada lendário só existe um, e a mesa inteira fica sabendo quem achou.
 - ⚱️ **Saque:** os itens do morto ficam na sala. O monstro que o matou, também.
 - 🏳️ **Trégua:** nas rodadas 1 e 2, ninguém solta monstros na luta dos outros.
-- 🛡️ **Proteção:** até a rodada 4, a derrota tem limite de níveis, menos no fundo da masmorra, e os monstros do fundo não saem de lá. Depois, a derrota custa a diferença inteira, e eles podem aparecer mais perto da entrada.
-- 🌑 **Escuridão:** na rodada 12 as tochas se apagam. Vencer vale mais, e quem está de fora não enxerga para atrapalhar.
+- 🛡️ **Proteção:** até a rodada 4, a derrota tem limite de níveis, menos no fundo do Clássico, e os monstros do fundo não saem de lá. Depois, a derrota custa a diferença inteira, e eles podem aparecer mais perto da entrada.
+- 🌑 **Escuridão:** na rodada 12 as tochas se apagam; nas jornadas, mais tarde. Vencer vale mais, e quem está de fora não enxerga para atrapalhar.
 
 <img src="docs/maldicoes.webp" alt="Mesa com uma personagem amaldiçoada: dois itens com a etiqueta Inválido, o motivo na tela e dois papiros na mão" width="100%">
 
@@ -104,6 +117,19 @@ Só o visual muda. A mesa não repete aventureiro, nem em versões diferentes.
 ---
 
 ## 📋 O que mudou
+
+### 0.7.0: Não olhe para trás
+
+*29/12/2026*
+
+- 🗺️ **Quatro modos:** além do Clássico, até o nível 10, há a Jornada até Umbra (20), até Penumbra (30) e até Abyssal (40). Quem cria a sala escolhe até onde o grupo desce.
+- ☠️ **Névoa da morte:** nas jornadas, ela fecha a masmorra a partir da entrada, com tudo o que houver dentro. Uma caveira verde avisa quais salas são as próximas e quantas rodadas faltam. Ficar parado virou causa de morte.
+- 🧭 **Coração da Masmorra:** a névoa nunca chega lá. Uma seta mostra a direção. O que mora perto não foi consultado.
+- 👹 **9 monstros novos:** do Relojoeiro Cego ao Primeiro Morto, com Poder de 30 a 52 e até 5 níveis por vitória.
+- 💎 **Mais fundo, mais lendários:** a chance sobe a cada região, até 80% das vitórias em Abyssal.
+- 🛟 **Jornada longa, tombo curto:** nas jornadas, nenhuma derrota tira mais de 4 níveis. E quem foge com a névoa atrás não volta para ela.
+- ⚖️ **Ajuste no Clássico:** os monstros do fundo agora dão 2 níveis, e não mais 3.
+- 📖 **Como jogar:** duas páginas novas, uma dos modos e outra da névoa.
 
 ### 0.6.0: Tesouro bom é tesouro fundo
 

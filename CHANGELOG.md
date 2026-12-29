@@ -2,6 +2,19 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.7.0: Não olhe para trás
+
+*29/12/2026*
+
+- 🗺️ **Quatro modos:** além do Clássico, até o nível 10, há a Jornada até Umbra (20), até Penumbra (30) e até Abyssal (40). Quem cria a sala escolhe até onde o grupo desce.
+- ☠️ **Névoa da morte:** nas jornadas, ela fecha a masmorra a partir da entrada, com tudo o que houver dentro. Uma caveira verde avisa quais salas são as próximas e quantas rodadas faltam. Ficar parado virou causa de morte.
+- 🧭 **Coração da Masmorra:** a névoa nunca chega lá. Uma seta mostra a direção. O que mora perto não foi consultado.
+- 👹 **9 monstros novos:** do Relojoeiro Cego ao Primeiro Morto, com Poder de 30 a 52 e até 5 níveis por vitória.
+- 💎 **Mais fundo, mais lendários:** a chance sobe a cada região, até 80% das vitórias em Abyssal.
+- 🛟 **Jornada longa, tombo curto:** nas jornadas, nenhuma derrota tira mais de 4 níveis. E quem foge com a névoa atrás não volta para ela.
+- ⚖️ **Ajuste no Clássico:** os monstros do fundo agora dão 2 níveis, e não mais 3.
+- 📖 **Como jogar:** duas páginas novas, uma dos modos e outra da névoa.
+
 ## 0.6.0: Tesouro bom é tesouro fundo
 
 *29/12/2026*
