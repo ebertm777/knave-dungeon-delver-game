@@ -48,6 +48,8 @@ Perdeu? Você cai tantos níveis quanto a diferença de Poder. No Clássico, as 
 
 O **Como jogar** tem 12 demonstrações animadas, da primeira porta à traição. Também dá para consultar símbolos, monstros, itens, truques, bênçãos, maldições e papiros, até no meio da partida.
 
+Prefere ler tudo de uma vez? As [regras completas](REGRAS.md) têm cada número e cada carta.
+
 ## 👑 Como se vence
 
 - **Chegue primeiro ao nível da meta:** 10, 20, 30 ou 40, conforme o modo. O último nível só vem vencendo uma luta.

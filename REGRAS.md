@@ -1,0 +1,350 @@
+# Regras do Knave Dungeon Delver
+
+Versão 0.7.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
+
+## 1. Objetivo
+
+De 2 a 6 aventureiros exploram uma masmorra, uma sala por vez. Vence quem:
+
+- **chegar primeiro ao nível da meta**, definida pelo modo; ou
+- **for a última pessoa viva.**
+
+O último nível só vem vencendo uma luta. Ouro, truques e fontes param um nível antes. Uma bênção pode passar da meta, mas ainda falta vencer uma luta.
+
+## 2. Modos
+
+| Modo | Meta | Salas | Região mais funda | Névoa | Escuridão | Tempo, 4 jogadores |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| Clássico | 10 | 35 (7 × 5) | Salas de entrada | não | rodada 12 | 15 a 30 min |
+| Jornada até Umbra | 20 | 49 (7 × 7) | Umbra | sim | rodada 16 | 25 a 40 min |
+| Jornada até Penumbra | 30 | 63 (7 × 9) | Penumbra | sim | rodada 20 | 25 a 45 min |
+| Jornada até Abyssal | 40 | 81 (9 × 9) | Abyssal | sim | rodada 24 | 30 a 55 min |
+
+Quem cria a sala escolhe o modo e pode trocá-lo até a partida começar. Os tempos vêm de simulações.
+
+## 3. Começo da partida
+
+- Cada pessoa escolhe um aventureiro. Só o visual muda, e a mesa não repete aventureiro.
+- Todos começam na entrada, no nível 1, sem ouro, com 2 de Força, 2 de Inteligência e 2 de Agilidade.
+- Um D20 decide a ordem: o maior número começa.
+- Cada pessoa recebe 4 cartas. Quem joga na segunda metade da ordem recebe 5.
+
+## 4. Status
+
+| Status | Para que serve |
+| :-- | :-- |
+| **Poder** | Nível + itens + bônus. Decide as lutas |
+| **Força** | Exigida por itens pesados |
+| **Inteligência** | Exigida por itens mágicos. Limite da mão = 3 + Inteligência |
+| **Agilidade** | Exigida por itens leves. Soma na Fuga e contra armadilhas |
+| **Fuga** | Agilidade + bônus de Fuga. Soma ao D20 para escapar |
+
+**Azarão:** com nível negativo, você soma ao Poder metade desse número, arredondada para cima. No nível -5, são +3.
+
+## 5. A sua vez
+
+### 5.1 Prepare-se
+
+Em qualquer ordem, quantas vezes quiser:
+
+- **Equipar ou tirar itens.** São 6 espaços: cabeça, corpo, pés, arma, mão livre e amuleto. Cada um leva 1 item.
+- **Vender itens** pelo valor em ouro da carta.
+- **Comprar nível:** 10 de ouro cada, menos o último.
+- **Usar truques** de ouro ou de nível.
+- **Lançar papiros** (seção 9).
+
+Durante a luta não dá para equipar. Um item só pode ser usado por quem tem o status exigido, sem contar o bônus do próprio item. Se você deixar de ter o status, ele volta para a mão; se a causa for uma maldição, fica no corpo, inválido.
+
+### 5.2 Abra uma porta
+
+Escolha uma sala ligada à sua. Uma sala nova é sorteada na hora:
+
+| Conteúdo | Chance | O que acontece |
+| :-- | :-- | :-- |
+| Monstro | 70% | Começa uma luta |
+| Tesouro | 12% | 1 item ou truque e ouro: 1 ou 2, vezes a profundidade da sala |
+| Armadilha | 10% | D20 + Agilidade precisa dar 12, ou você perde 1 nível. Não mata |
+| Fonte | 8% | Sobe 1 nível, menos o último |
+
+- A entrada nunca tem conteúdo.
+- Sala vazia pode ganhar algo novo depois de 2 rodadas, se ninguém estiver nela.
+- Monstro que não foi vencido continua na sala.
+- Além do conteúdo, a sala nova pode trazer uma bênção ou uma maldição (seção 9).
+
+### 5.3 Compre cartas
+
+No fim da vez, compre **1 carta se houve luta** ou **2 se não houve**. Acima do limite da mão, equipe ou descarte até caber.
+
+## 6. Luta
+
+### 6.1 Decida
+
+Você vê o Poder do monstro, a dificuldade da fuga e o prêmio antes de escolher:
+
+- **Lutar.** Abre a vez de os outros interferirem.
+- **Pedir ajuda.** Uma vez por luta (seção 7).
+- **Fugir.** Rola o dado na hora, sem interferência. Um truque de fuga da sua mão pode ser gasto junto.
+
+### 6.2 Interferência
+
+- Todos podem jogar cartas, de qualquer lugar do mapa, até **2 por pessoa em cada luta**. Quem luta também pode.
+- **Truques de Poder** somam ao lado que você escolher. **Truques de fuga** mudam a rolagem.
+- **Monstros da mão** só podem ser soltos por quem está fora da luta. Somam Poder, tesouros e ouro, mas não níveis.
+- Cada carta jogada faz todos decidirem de novo. O tempo recomeça, até 5 vezes.
+- **Trégua, rodadas 1 e 2:** ninguém solta monstros.
+
+### 6.3 Resultado
+
+- **Vence quem tem mais Poder.** Empate é derrota.
+- **Fraqueza:** alguns monstros perdem Poder se alguém na luta tiver o status indicado.
+- **Vitória:** você ganha os níveis do monstro da sala e os tesouros e o ouro de todos os monstros da luta. Leva também o que um morto tiver deixado ali.
+- **Sem Poder para vencer:** o jogo rola a fuga antes de aplicar a derrota.
+
+### 6.4 Fuga
+
+Role **D20 + Fuga**. É preciso alcançar o número do monstro, ou o maior deles, se houver vários.
+
+- **Escapou:** volta para a sala anterior, sem perder nada.
+- **Não escapou:** é derrota, e você também volta para a sala anterior.
+
+Se a névoa vai fechar primeiro a sala de onde você veio, e ela já está marcada, você fica na sala do monstro nos dois casos.
+
+### 6.5 Derrota
+
+Você perde tantos níveis quanto a diferença de Poder, e no mínimo 1. Os limites são:
+
+| Quando | Limite |
+| :-- | :-- |
+| Rodadas 1 a 4, começo das salas de entrada | 4 níveis |
+| Rodadas 1 a 4, meio das salas de entrada | 8 níveis |
+| Qualquer rodada, nas jornadas | 4 níveis |
+| Demais casos do Clássico | sem limite |
+
+## 7. Ajuda, Honra e Desonra
+
+- Pode ajudar quem está a até **2 salas** de distância, por salas já exploradas. Cabe **1 ajudante por luta**.
+- Você oferece uma parte dos tesouros e do ouro, ou a outra pessoa propõe o preço. Você escolhe quem aceitar.
+- O Poder dos dois se soma. Só o dono da sala ganha níveis.
+- Na derrota, quem ajudou perde metade dos níveis, arredondada para cima.
+- Depois da vitória, se algo foi prometido, escolha:
+  - **Honrar:** paga o combinado e ganha uma marca de Honra.
+  - **Trair:** fica com tudo e ganha uma marca de Desonra.
+- Se o tempo acabar, o acordo é pago sem dar marca. Se a vitória encerrar a partida, não há acordo a cumprir.
+
+As marcas ficam à vista de todos até o fim. Ter **Honra** dá +1 de Força e +1 de Inteligência. Ter **Desonra** dá +1 de Agilidade, que também soma na Fuga. As duas valem juntas, e marcas repetidas não aumentam o bônus.
+
+## 8. Morte e fantasmas
+
+- Quem chega ao nível **-7** ou menos numa derrota morre.
+- Itens e ouro do morto ficam na sala, com o monstro. As outras cartas vão para o descarte.
+- Quem entra ali escolhe entre enfrentar o monstro e passar direto. O saque é de quem vencer.
+- O morto vira fantasma: **uma vez por rodada**, pode somar 2 de Poder a um dos lados de uma luta, de qualquer lugar.
+
+## 9. Bênçãos, maldições e papiros
+
+- Ao abrir uma sala nova: **12%** de chance de bênção e **14%** de maldição, além do conteúdo.
+- A bênção vale na hora. Contra a maldição, role **D20 + status**; se alcançar o alvo, nada acontece.
+- O que mexe em Força, Inteligência, Agilidade, Fuga ou Poder dura **3 turnos seus**. Repetir recomeça a contagem. Ouro e níveis são definitivos.
+- Maldição não mata, e as de ouro não caem em quem não tem ouro.
+- **Item inválido:** se a maldição tirar o status que um item exige, ele fica no corpo sem valer nada até ela passar.
+- **Papiros** são maldições em carta. Da rodada 5 em diante, 25% das vitórias trazem um no lugar de um tesouro. Use na sua preparação, contra alguém na mesma sala ou numa sala ligada por porta. O alvo também rola para resistir. Depois de usado ou descartado, o papiro some.
+
+## 10. A masmorra
+
+### 10.1 Regiões
+
+| Região | Poder dos monstros | Níveis por vitória |
+| :-- | :-- | :-- |
+| Salas de entrada: o começo | 2 a 6 | 1 |
+| Salas de entrada: o meio | 10 a 15 | 2 |
+| Salas de entrada: o fundo | 21 a 26 | 2 |
+| Umbra | 30 a 34 | 3 |
+| Penumbra | 36 a 42 | 4 |
+| Abyssal | 45 a 52 | 5 |
+
+No Clássico, o começo vai até 2 portas da entrada, o meio fica a 3 ou 4, e o fundo, a 5 ou mais. Nas jornadas, as regiões seguem o caminho até o Coração da Masmorra. A profundidade vai de 1 (o começo) a 6 (Abyssal).
+
+### 10.2 Rodadas especiais
+
+- **Trégua, rodadas 1 e 2:** ninguém solta monstros na luta dos outros.
+- **Proteção, rodadas 1 a 4:** cada sala só tem monstros da própria profundidade, e a derrota tem os limites da seção 6.5.
+- **Da rodada 5 em diante:** um monstro novo tem 30% de chance de vir de uma profundidade abaixo, até a mais funda do modo.
+- **Escuridão, na rodada indicada pelo modo:** cada vitória vale 1 nível a mais, e só quem está na luta joga cartas nela. Fantasmas continuam assombrando.
+
+### 10.3 Névoa da morte
+
+Só existe nas jornadas.
+
+- O **Coração da Masmorra** é a sala mais longe da entrada. Ele e as salas a até 2 portas dele nunca fecham.
+- A névoa avança **no fim da rodada 5** e, depois, a cada 2 rodadas. Fecham primeiro as salas mais longe do Coração.
+- A **caveira verde** marca a sala 2 rodadas antes e mostra quantas faltam. Nos becos longos, aparece mais cedo.
+- Quem estiver na sala quando ela fechar **morre, em qualquer nível**, e vira fantasma. Itens e cartas voltam ao baralho, e o ouro se perde.
+- Sala fechada não abre mais.
+- Se a névoa levar todos os vivos de uma vez, vence quem tinha o maior nível; depois, o maior Poder; depois, quem joga antes.
+
+## 11. Raridade dos itens
+
+| De onde vem | Chance de o item ser raro | Chance de lendário por vitória |
+| :-- | :-- | :-- |
+| Mão inicial e compras | 5% | não sai |
+| Salas de entrada: o começo | 10% | não sai |
+| Salas de entrada: o meio | 35% | não sai |
+| Salas de entrada: o fundo | 65% | 50% |
+| Umbra | 75% | 60% |
+| Penumbra | 85% | 70% |
+| Abyssal | 95% | 80% |
+
+- Vale a força do monstro, não a sala onde ele está. Na sala do tesouro, vale a profundidade dela.
+- Existe **um de cada lendário por partida**. Ele ocupa o lugar de um tesouro, e a mesa inteira fica sabendo.
+- Lendário vendido ou descartado volta para o fundo da masmorra.
+
+## 12. Tempo e conexão
+
+| Etapa | Tempo | Se o tempo acabar |
+| :-- | :-- | :-- |
+| Preparar-se | 70 s | Segue para a porta |
+| Escolher a porta | 30 s | Sorteia uma porta sem caveira ou, se todas tiverem, a que fecha por último |
+| Restos de um morto | 40 s | Passa direto |
+| Decidir a luta | 60 s | Luta, se for vencer; senão, foge |
+| Negociar | 60 s | Volta à decisão, sem ajuda |
+| Interferir | 30 s | Resolve a luta |
+| Honrar ou trair | 30 s | Paga, sem marca |
+| Descartar | 50 s | Descarta as cartas de menor valor |
+
+- Quem deixa o tempo acabar em 3 portas seguidas sai da partida.
+- Caiu a conexão? Dá para voltar em até 2 minutos, com a mesma mão.
+- As cartas de quem sai da partida voltam ao baralho.
+
+## 13. Cartas
+
+São 23 monstros, 34 itens, 10 truques e 9 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 4 de cada truque (3 do Pacto de Rodapé) e 3 de cada monstro do começo e do meio. Lendários e papiros ficam fora dele.
+
+### 13.1 Monstros
+
+| Monstro | Região | Poder | Fuga | Níveis | Tesouros | Ouro | Fraqueza |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| Rato da Cripta | Salas de entrada: o começo | 2 | 10 | 1 | 1 | 1 | — |
+| Esqueleto Aposentado | Salas de entrada: o começo | 3 | 11 | 1 | 1 | 2 | Força 3: -2 de Poder |
+| Fungo Enlutado | Salas de entrada: o começo | 4 | 8 | 1 | 1 | 2 | — |
+| Coveiro Ansioso | Salas de entrada: o começo | 5 | 12 | 1 | 2 | 2 | — |
+| Viúva do Poço | Salas de entrada: o começo | 6 | 13 | 1 | 2 | 3 | Agilidade 3: -2 de Poder |
+| Banquete Faminto | Salas de entrada: o meio | 10 | 12 | 2 | 2 | 3 | — |
+| Cobrador de Almas | Salas de entrada: o meio | 11 | 15 | 2 | 2 | 5 | — |
+| Cavaleiro sem Causa | Salas de entrada: o meio | 12 | 14 | 2 | 2 | 4 | Agilidade 4: -3 de Poder |
+| Carrasco Míope | Salas de entrada: o meio | 13 | 13 | 2 | 3 | 4 | — |
+| Golem de Lápides | Salas de entrada: o meio | 15 | 11 | 2 | 3 | 4 | Inteligência 4: -4 de Poder |
+| Bispo dos Vermes | Salas de entrada: o fundo | 21 | 15 | 2 | 3 | 6 | Inteligência 4: -3 de Poder |
+| Mãe do Escuro | Salas de entrada: o fundo | 22 | 18 | 2 | 3 | 6 | — |
+| Dragão em Luto | Salas de entrada: o fundo | 24 | 17 | 2 | 4 | 8 | — |
+| Rei Que Não Morreu | Salas de entrada: o fundo | 26 | 16 | 2 | 4 | 10 | Força 4: -4 de Poder |
+| Relojoeiro Cego | Umbra | 30 | 15 | 3 | 3 | 9 | Agilidade 4: -4 de Poder |
+| Coral dos Enforcados | Umbra | 32 | 14 | 3 | 3 | 9 | — |
+| Ama de Leite Negro | Umbra | 34 | 16 | 3 | 4 | 10 | Inteligência 4: -5 de Poder |
+| Arauto sem Boca | Penumbra | 36 | 17 | 4 | 4 | 11 | — |
+| Colecionador de Rostos | Penumbra | 38 | 16 | 4 | 4 | 12 | Força 4: -5 de Poder |
+| Parteira do Fim | Penumbra | 42 | 17 | 4 | 4 | 14 | Agilidade 4: -6 de Poder |
+| O Olho Que Reza | Abyssal | 45 | 18 | 5 | 4 | 15 | Inteligência 4: -6 de Poder |
+| Catedral Ambulante | Abyssal | 48 | 15 | 5 | 5 | 16 | — |
+| O Primeiro Morto | Abyssal | 52 | 18 | 5 | 5 | 20 | Força 4: -7 de Poder |
+
+### 13.2 Itens comuns
+
+| Item | Espaço | Poder | Bônus | Exige | Valor |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| Faca de Pão Bento | Arma | +1 | +1 Agilidade | — | 2 |
+| Machado do Ex-Dono | Arma | +3 | — | — | 4 |
+| Tampa de Caixão | Mão livre | +2 | — | — | 3 |
+| Lanterna de Gordura | Mão livre | +1 | +1 Inteligência | — | 3 |
+| Balde de Execução | Cabeça | +1 | — | — | 2 |
+| Capuz do Herege | Cabeça | +1 | +1 Inteligência | — | 4 |
+| Mortalha Ajustada | Corpo | +2 | — | — | 3 |
+| Botas do Enforcado | Pés | +1 | +1 Agilidade | — | 3 |
+| Sapatos de Velório | Pés | 0 | +3 Fuga | — | 3 |
+| Cinto do Torturador | Amuleto | +1 | +1 Força | — | 4 |
+| Dente do Oráculo | Amuleto | +1 | +1 Inteligência | — | 4 |
+| Elmo do Perdedor | Cabeça | +2 | — | — | 3 |
+| Avental do Açougueiro | Corpo | +1 | +1 Força | — | 4 |
+| Sino de Enterrado Vivo | Mão livre | +1 | +1 Fuga | — | 3 |
+| Tamancos da Viúva | Pés | +2 | — | — | 3 |
+| Dedo da Sorte | Amuleto | +1 | +1 Agilidade | — | 4 |
+
+### 13.3 Itens raros
+
+| Item | Espaço | Poder | Bônus | Exige | Valor |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| Cajado de Osso Alheio | Arma | +4 | — | Inteligência 3 | 5 |
+| Espada do Mártir | Arma | +5 | — | Força 3 | 6 |
+| Escudo do Último Bastião | Mão livre | +4 | — | Força 3 | 5 |
+| Coroa Enferrujada | Cabeça | +3 | — | Inteligência 3 | 5 |
+| Couraça do Desertor | Corpo | +5 | — | Força 3 | 6 |
+| Foice do Estagiário | Arma | +4 | +1 Fuga | Agilidade 3 | 6 |
+| Grimório Resmungão | Mão livre | +3 | +1 Inteligência | Inteligência 3 | 5 |
+| Capuz do Carrasco | Cabeça | +4 | — | Força 3 | 6 |
+| Manto do Bispo Caído | Corpo | +4 | — | Inteligência 3 | 5 |
+| Gibão de Couro Suspeito | Corpo | +3 | +1 Fuga | Agilidade 3 | 5 |
+| Botas do Violador de Túmulos | Pés | +2 | +2 Fuga | Agilidade 3 | 6 |
+| Coração de Reserva | Amuleto | +3 | — | — | 5 |
+
+### 13.4 Itens lendários
+
+| Item | Espaço | Poder | Bônus | Exige | Valor | Efeito |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| Ceifadora, a Original | Arma | +6 | — | Força 4 | 8 | Empate na luta é vitória |
+| Porta do Inferno | Mão livre | +4 | — | Força 3 | 8 | Derrota custa metade dos níveis |
+| Coroa do Rei Que Não Morreu | Cabeça | +4 | — | Inteligência 3 | 8 | Evita a morte uma vez e vira pó |
+| Armadura da Santa Rancorosa | Corpo | +5 | — | Força 3 | 8 | Imune a novas maldições |
+| Botas do Último a Sair | Pés | +2 | — | Agilidade 3 | 8 | Foge com 2 dados e usa o maior |
+| Olho do Dragão em Luto | Amuleto | +2 | — | Inteligência 3 | 8 | +1 tesouro nas suas vitórias |
+
+- **Porta do Inferno:** a metade é arredondada para cima.
+- **Coroa do Rei Que Não Morreu:** numa derrota, você fica no nível -6. Na névoa, vai para a sala vizinha que fecha por último.
+- **Olho do Dragão em Luto:** vale nas lutas da sua vez, não quando você ajuda.
+
+### 13.5 Truques
+
+| Truque | Efeito |
+| :-- | :-- |
+| Oração de Última Hora | +2 de Poder a um dos lados |
+| Vinho de Missa Negra | +3 de Poder a um dos lados |
+| Fúria dos Insepultos | +5 de Poder a um dos lados |
+| Cadarço Amarrado | -5 na fuga |
+| Quem Trancou a Porta? | -8 na fuga |
+| Fingir de Morto | +6 na fuga |
+| Moedas dos Olhos | +4 de ouro |
+| Herança Suspeita | +7 de ouro |
+| Pacto de Rodapé | +1 nível, menos o último |
+| Elogio Fúnebre Antecipado | +4 de Poder a um dos lados |
+
+### 13.6 Bênçãos
+
+A chance é a de sair esta, quando vem uma bênção.
+
+| Bênção | Efeito | Chance |
+| :-- | :-- | :-- |
+| Bênção do Touro | +1 de Força | 10% |
+| Bênção da Coruja | +1 de Inteligência | 10% |
+| Bênção do Gato | +1 de Agilidade | 10% |
+| Bênção do Covarde | +1 de Fuga | 10% |
+| Bênção da Lâmina | +1 de Poder | 10% |
+| Bênção de Todos os Santos | +1 de Força, Inteligência e Agilidade | 5% |
+| Bênção da Esmola | +2 de ouro | 15% |
+| Bênção da Bolsa Gorda | +4 de ouro | 10% |
+| Bênção do Testamento | +6 de ouro | 5% |
+| Bênção do Degrau | +1 nível | 10% |
+| Bênção da Ascensão | +2 níveis | 5% |
+
+### 13.7 Maldições e papiros
+
+Cada maldição tem um papiro com o mesmo efeito, e todos os papiros têm a mesma chance de sair. A chance da tabela vale para as portas.
+
+| Maldição | Efeito | Para resistir | Chance |
+| :-- | :-- | :-- | :-- |
+| Maldição do Enfraquecimento | -1 de Força | D20 + Força: 12 | 16% |
+| Maldição da Burrice | -1 de Inteligência | D20 + Inteligência: 12 | 16% |
+| Maldição da Preguiça | -1 de Agilidade | D20 + Agilidade: 12 | 16% |
+| Maldição do Bolso Furado | -2 de ouro | D20 + Inteligência: 11 | 16% |
+| Maldição do Dízimo Atrasado | -4 de ouro | D20 + Inteligência: 12 | 11% |
+| Maldição do Agiota Morto | -6 de ouro | D20 + Inteligência: 13 | 5% |
+| Maldição da Falência | Perde todo o ouro | D20 + Inteligência: 14 | 5% |
+| Maldição do Tropeço | -1 nível | D20 + Força: 12 | 11% |
+| Maldição da Queda Livre | -2 níveis | D20 + Força: 14 | 5% |
