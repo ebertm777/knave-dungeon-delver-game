@@ -2,6 +2,18 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.5.0: Abençoados sejam os azarados
+
+*29/12/2026*
+
+- ✨ **Bênçãos:** qualquer sala nova pode trazer uma sorte extra: status, Fuga, Poder, ouro ou níveis. Uma bênção pode levar você ao nível 10, mas para vencer ainda é preciso ganhar uma luta.
+- 🟣 **Maldições:** a mesma porta pode trazer o contrário. Role o D20 para resistir ou perca status por 3 turnos, ouro ou níveis de vez.
+- 🚫 **Item inválido:** perdeu a força para a espada? Ela fica na sua mão, mas não ajuda em nada até a maldição passar. A etiqueta diz o motivo e quantos turnos faltam.
+- 📜 **Papiros amaldiçoados:** da rodada 5 em diante, os baús dos monstros podem guardar uma maldição para dar de presente a quem estiver na mesma sala ou numa vizinha.
+- ♀️ **Doze visuais:** cada aventureiro agora tem versão feminina e masculina. Frei Barril ganhou uma colega de convento, a Irmã Barril. A caneca é da casa.
+- 🕊️ **Honra e Desonra valem bônus:** a primeira Honra dá +1 de Força e Inteligência; a primeira Desonra, +1 de Agilidade e Fuga. Dá para ter as duas.
+- 😇 **Anjinho ou caveirinha:** na hora de honrar ou trair, os dois esperam a sua resposta. Um deles está rindo.
+
 ## 0.4.2: Os grandes esperam lá embaixo
 
 *28/12/2026*

@@ -16,7 +16,7 @@ Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 <br>
 
 ![2 a 6 jogadores](https://img.shields.io/badge/2%20a%206-jogadores-ea7a2f?style=flat-square&labelColor=1d1109)
-![40 cartas](https://img.shields.io/badge/40-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
+![49 cartas](https://img.shields.io/badge/49-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
 ![30 a 40 minutos](https://img.shields.io/badge/30%20a%2040-minutos-5fae57?style=flat-square&labelColor=1d1109)
 ![grátis sem cadastro](https://img.shields.io/badge/gr%C3%A1tis-sem%20cadastro-cf4d4d?style=flat-square&labelColor=1d1109)
 
@@ -26,14 +26,14 @@ Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 
 <img src="docs/mesa.webp" alt="Mesa de uma partida: personagem e equipamentos à esquerda, a masmorra no meio e a luta à direita" width="100%">
 
-> 🚧 **Em desenvolvimento.** O jogo está completo, com desenhos, sons e música. Classes, raças, bênçãos e maldições vêm depois.
+> 🚧 **Em desenvolvimento.** O jogo está completo, com desenhos, sons e música. Classes e raças vêm depois.
 
 ## ⚔️ Como se joga
 
 Todos começam na entrada da masmorra, no nível 1. Na sua vez:
 
 1. **Prepare-se.** Equipe itens, venda o que sobrar e compre nível com ouro.
-2. **Escolha uma porta.** A sala se revela: monstro, tesouro, armadilha ou uma fonte duvidosa.
+2. **Escolha uma porta.** A sala se revela: monstro, tesouro, armadilha ou uma fonte duvidosa. Às vezes, com uma bênção ou uma maldição junto.
 3. **Encare o que vier.** Contra um monstro, compare o seu **Poder** (nível, equipamentos e bônus) com o dele e decida:
    - ⚔️ **Lutar**, se der conta.
    - 🤝 **Pedir ajuda** a quem está perto, em troca de parte dos espólios.
@@ -44,9 +44,9 @@ Perdeu? Você cai tantos níveis quanto a diferença de Poder. Nas 4 primeiras r
 
 ### 🎬 Aprenda vendo
 
-<img src="docs/como-jogar.webp" alt="Página do guia Como jogar: uma luta em miniatura, a legenda que a explica e as regras embaixo" width="100%">
+<img src="docs/como-jogar.webp" alt="Página do guia Como jogar sobre bênçãos e maldições: o mapa em miniatura, a legenda que o explica e as regras embaixo" width="100%">
 
-O **Como jogar** tem 10 demonstrações animadas, da primeira porta à traição. Também dá para consultar símbolos, monstros, itens e truques, até no meio da partida.
+O **Como jogar** tem 11 demonstrações animadas, da primeira porta à traição. Também dá para consultar símbolos, monstros, itens, truques, bênçãos, maldições e papiros, até no meio da partida.
 
 ## 👑 Como se vence
 
@@ -55,23 +55,27 @@ O **Como jogar** tem 10 demonstrações animadas, da primeira porta à traição
 
 ## 🐍 A graça da coisa
 
-- 🕊️ **Honrar ou trair:** ganhou a luta com ajuda? Pague o combinado ou fique com tudo. A escolha marca você, à vista de todos, até o fim da partida.
+- 🕊️ **Honrar ou trair:** ganhou a luta com ajuda? Pague o combinado ou fique com tudo. A escolha marca você, à vista de todos, até o fim da partida, e cada marca traz o seu bônus.
+- 🟣 **Bênçãos e maldições:** abrir uma porta pode dar força, ouro e níveis, ou tirar tudo isso. Contra uma maldição, só o D20.
+- 📜 **Papiros amaldiçoados:** saem dos baús dos monstros. Guarde para alguém especial que esteja por perto.
 - 👻 **Fantasmas:** morrer não tira você da mesa. Uma vez por rodada, assombre a luta de alguém.
 - ⚱️ **Saque:** os itens do morto ficam na sala. O monstro que o matou, também.
 - 🏳️ **Trégua:** nas rodadas 1 e 2, ninguém solta monstros na luta dos outros.
 - 🛡️ **Proteção:** até a rodada 4, a derrota tem limite de níveis, menos no fundo da masmorra, e os monstros do fundo não saem de lá. Depois, a derrota custa a diferença inteira, e eles podem aparecer mais perto da entrada.
 - 🌑 **Escuridão:** na rodada 12 as tochas se apagam. Vencer vale mais, e quem está de fora não enxerga para atrapalhar.
 
+<img src="docs/maldicoes.webp" alt="Mesa com uma personagem amaldiçoada: dois itens com a etiqueta Inválido, o motivo na tela e dois papiros na mão" width="100%">
+
 ## 🎭 Os aventureiros
 
-<img src="docs/aventureiros.webp" alt="Os seis aventureiros: Brasa, Corvo, Dona Urtiga, Sir Lata, Pipa e Frei Barril" width="100%">
+<img src="docs/aventureiros.webp" alt="Os seis aventureiros, cada um em versão feminina e masculina" width="100%">
 
 | | | |
 | :-- | :-- | :-- |
-| 🔨 **Brasa**<br>Ferreira. Resolve tudo na martelada. | 🗡️ **Corvo**<br>Ladrão. Já está com a sua bolsa. | 🌿 **Dona Urtiga**<br>Herborista. Não aceite o chá. |
-| 🛡️ **Sir Lata**<br>Cavaleiro falido, em armadura emprestada. | 🪕 **Pipa**<br>Barda. Já compôs o seu epitáfio. | 🍺 **Frei Barril**<br>Monge. Fez voto de sede. |
+| 🔨 **Brasa**<br>Ferreira ou ferreiro. Resolve tudo na martelada. | 🗡️ **Corva** e **Corvo**<br>Ladra ou ladrão. Já está com a sua bolsa. | 🌿 **Dona Urtiga** e **Seu Urtiga**<br>Herborista. Não aceite o chá. |
+| 🛡️ **Lady Lata** e **Sir Lata**<br>Nobreza falida, em armadura emprestada. | 🪕 **Pipa** e **Pipo**<br>Barda ou bardo. Já compôs o seu epitáfio. | 🍺 **Irmã Barril** e **Frei Barril**<br>Freira ou monge. Fez voto de sede. |
 
-Por enquanto, só o visual muda.
+Só o visual muda. A mesa não repete aventureiro, nem em versões diferentes.
 
 ## 💀 Quem mora lá embaixo
 
@@ -97,6 +101,18 @@ Por enquanto, só o visual muda.
 ---
 
 ## 📋 O que mudou
+
+### 0.5.0: Abençoados sejam os azarados
+
+*29/12/2026*
+
+- ✨ **Bênçãos:** qualquer sala nova pode trazer uma sorte extra: status, Fuga, Poder, ouro ou níveis. Uma bênção pode levar você ao nível 10, mas para vencer ainda é preciso ganhar uma luta.
+- 🟣 **Maldições:** a mesma porta pode trazer o contrário. Role o D20 para resistir ou perca status por 3 turnos, ouro ou níveis de vez.
+- 🚫 **Item inválido:** perdeu a força para a espada? Ela fica na sua mão, mas não ajuda em nada até a maldição passar. A etiqueta diz o motivo e quantos turnos faltam.
+- 📜 **Papiros amaldiçoados:** da rodada 5 em diante, os baús dos monstros podem guardar uma maldição para dar de presente a quem estiver na mesma sala ou numa vizinha.
+- ♀️ **Doze visuais:** cada aventureiro agora tem versão feminina e masculina. Frei Barril ganhou uma colega de convento, a Irmã Barril. A caneca é da casa.
+- 🕊️ **Honra e Desonra valem bônus:** a primeira Honra dá +1 de Força e Inteligência; a primeira Desonra, +1 de Agilidade e Fuga. Dá para ter as duas.
+- 😇 **Anjinho ou caveirinha:** na hora de honrar ou trair, os dois esperam a sua resposta. Um deles está rindo.
 
 ### 0.4.2: Os grandes esperam lá embaixo
 
