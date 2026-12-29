@@ -2,6 +2,19 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.8.0: O que ele está escondendo?
+
+*29/12/2026*
+
+- 👹 **Bletzanar, o Aprisionador:** o monstro mais forte do jogo anda pelo fundo da Jornada até Abyssal, com Poder 60. Ele não ataca ninguém. Ele foge, uma sala por vez, à vista de todos no mapa.
+- 💨 **Fôlego curto:** chegue à sala ao lado e ele escapa, mas fica ofegante por 2 rodadas. É a sua chance. É também a de quem estava só olhando.
+- 🎁 **O prêmio:** até 6 níveis, 25 de ouro, 3 lendários e mais 2 tesouros.
+- 🗝️ **Um segredo:** Bletzanar guarda um. Quem descobrir, por favor, não estrague a surpresa dos outros.
+- 🎒 **18 itens novos:** um de cada raridade para cada parte do corpo. Agora são 52, com 12 lendários de efeito próprio, como a tiara que aumenta a mão e o contrato que barateia os níveis.
+- 🕊️ **Caráter que se acumula:** nas jornadas, cada marca de Honra ou de Desonra soma o seu bônus. No Clássico, continua valendo só a primeira.
+- 🏔️ **Abyssal ficou mais longe:** a meta da jornada passou do nível 40 para o 50.
+- 📖 **Como jogar:** uma página nova conta a história de Bletzanar. Quase toda.
+
 ## 0.7.0: Não olhe para trás
 
 *29/12/2026*

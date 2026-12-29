@@ -9,7 +9,7 @@ De 2 a 6 aventureiros exploram uma masmorra, uma sala por vez. Vence quem:
 - **chegar primeiro ao nível da meta**, definida pelo modo; ou
 - **for a última pessoa viva.**
 
-O último nível só vem vencendo uma luta. Ouro, truques e fontes param um nível antes. Uma bênção pode passar da meta, mas ainda falta vencer uma luta.
+O último nível só vem vencendo uma luta. Ouro, truques e fontes param um nível antes. Uma bênção pode passar da meta, mas ainda falta vencer uma luta. A vitória sobre Bletzanar (seção 10.4) também para um nível antes.
 
 ## 2. Modos
 
@@ -18,7 +18,7 @@ O último nível só vem vencendo uma luta. Ouro, truques e fontes param um nív
 | Clássico | 10 | 35 (7 × 5) | Salas de entrada | não | rodada 12 | 15 a 30 min |
 | Jornada até Umbra | 20 | 49 (7 × 7) | Umbra | sim | rodada 16 | 25 a 40 min |
 | Jornada até Penumbra | 30 | 63 (7 × 9) | Penumbra | sim | rodada 20 | 25 a 45 min |
-| Jornada até Abyssal | 40 | 81 (9 × 9) | Abyssal | sim | rodada 24 | 30 a 55 min |
+| Jornada até Abyssal | 50 | 81 (9 × 9) | Abyssal | sim | rodada 24 | 30 a 55 min |
 
 Quem cria a sala escolhe o modo e pode trocá-lo até a partida começar. Os tempos vêm de simulações.
 
@@ -131,13 +131,16 @@ Você perde tantos níveis quanto a diferença de Poder, e no mínimo 1. Os limi
   - **Trair:** fica com tudo e ganha uma marca de Desonra.
 - Se o tempo acabar, o acordo é pago sem dar marca. Se a vitória encerrar a partida, não há acordo a cumprir.
 
-As marcas ficam à vista de todos até o fim. Ter **Honra** dá +1 de Força e +1 de Inteligência. Ter **Desonra** dá +1 de Agilidade, que também soma na Fuga. As duas valem juntas, e marcas repetidas não aumentam o bônus.
+As marcas ficam à vista de todos até o fim. Ter **Honra** dá +1 de Força e +1 de Inteligência. Ter **Desonra** dá +1 de Agilidade, que também soma na Fuga. As duas valem juntas.
+
+- **No Clássico**, só a primeira marca de cada tipo dá o bônus.
+- **Nas jornadas**, cada marca soma: com 3 de Honra, são +3 de Força e +3 de Inteligência.
 
 ## 8. Morte e fantasmas
 
 - Quem chega ao nível **-7** ou menos numa derrota morre.
 - Itens e ouro do morto ficam na sala, com o monstro. As outras cartas vão para o descarte.
-- Quem entra ali escolhe entre enfrentar o monstro e passar direto. O saque é de quem vencer.
+- Quem entra ali escolhe entre enfrentar o monstro e passar direto. O saque é de quem vencer. Se não houver monstro guardando, é de quem chegar primeiro.
 - O morto vira fantasma: **uma vez por rodada**, pode somar 2 de Poder a um dos lados de uma luta, de qualquer lugar.
 
 ## 9. Bênçãos, maldições e papiros
@@ -182,6 +185,20 @@ Só existe nas jornadas.
 - Sala fechada não abre mais.
 - Se a névoa levar todos os vivos de uma vez, vence quem tinha o maior nível; depois, o maior Poder; depois, quem joga antes.
 
+### 10.4 Bletzanar, o Aprisionador
+
+Só existe na Jornada até Abyssal. É o monstro mais forte do jogo e o único que anda pelo mapa.
+
+- **Onde vive:** começa numa sala ao acaso, da 50 em diante, contando da entrada para o fundo, e nunca sai desse território.
+- **Como é visto:** quem chega a até 6 portas dele o avista, e o log avisa. Daí em diante, ele aparece no mapa para todos.
+- **Como age:** muda de sala no começo da vez de cada jogador. Nunca entra numa sala com alguém nem ao lado de alguém. Sem caminho livre, fica onde está. A névoa não o fere.
+- **Ofegante:** se há alguém na sala ao lado quando ele vai se mover, ele foge e depois fica parado por 2 rodadas. O log e o mapa avisam. Passado o descanso, volta a andar. Só a névoa o tira do lugar antes disso.
+- **Como enfrentá-lo:** entre na sala dele. Valem as regras de sempre para lutar, pedir ajuda, fugir e perder. Se outro monstro morar ali, ele fica fora da luta e continua na sala.
+- **Prêmio:** até 6 níveis, sem dar o último, 25 de ouro e 5 tesouros: 3 lendários, enquanto houver, e 2 de raridade sorteada. Se faltarem lendários, vêm itens ou truques com a chance de Abyssal.
+- **Restos:** se alguém morrer lutando com ele, os itens ficam na sala mesmo depois que ele for embora.
+
+Bletzanar guarda um segredo. Este documento também.
+
 ## 11. Raridade dos itens
 
 | De onde vem | Chance de o item ser raro | Chance de lendário por vitória |
@@ -217,7 +234,7 @@ Só existe nas jornadas.
 
 ## 13. Cartas
 
-São 23 monstros, 34 itens, 10 truques e 9 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 4 de cada truque (3 do Pacto de Rodapé) e 3 de cada monstro do começo e do meio. Lendários e papiros ficam fora dele.
+São 24 monstros, 52 itens, 10 truques e 9 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 6 de cada truque (4 do Pacto de Rodapé) e 4 de cada monstro do começo e do meio. Lendários e papiros ficam fora dele.
 
 ### 13.1 Monstros
 
@@ -246,6 +263,7 @@ São 23 monstros, 34 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | O Olho Que Reza | Abyssal | 45 | 18 | 5 | 4 | 15 | Inteligência 4: -6 de Poder |
 | Catedral Ambulante | Abyssal | 48 | 15 | 5 | 5 | 16 | — |
 | O Primeiro Morto | Abyssal | 52 | 18 | 5 | 5 | 20 | Força 4: -7 de Poder |
+| Bletzanar, o Aprisionador | Anda da sala 50 em diante | 60 | 16 | 6 | 5 | 25 | — |
 
 ### 13.2 Itens comuns
 
@@ -267,6 +285,12 @@ São 23 monstros, 34 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Sino de Enterrado Vivo | Mão livre | +1 | +1 Fuga | — | 3 |
 | Tamancos da Viúva | Pés | +2 | — | — | 3 |
 | Dedo da Sorte | Amuleto | +1 | +1 Agilidade | — | 4 |
+| Pá de Coveiro | Arma | +1 | +1 Força | — | 4 |
+| Urna da Sogra | Mão livre | +1 | +1 Agilidade | — | 4 |
+| Véu da Noiva Abandonada | Cabeça | +1 | +1 Agilidade | — | 4 |
+| Camisa de Força Frouxa | Corpo | +1 | +2 Fuga | — | 4 |
+| Chinelos do Profeta | Pés | +1 | +1 Inteligência | — | 4 |
+| Colar de Unhas | Amuleto | +2 | — | — | 3 |
 
 ### 13.3 Itens raros
 
@@ -284,6 +308,12 @@ São 23 monstros, 34 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Gibão de Couro Suspeito | Corpo | +3 | +1 Fuga | Agilidade 3 | 5 |
 | Botas do Violador de Túmulos | Pés | +2 | +2 Fuga | Agilidade 3 | 6 |
 | Coração de Reserva | Amuleto | +3 | — | — | 5 |
+| Serrote do Barbeiro-Cirurgião | Arma | +3 | +1 Força | — | 6 |
+| Espelho Que Pisca Antes | Mão livre | +3 | +1 Agilidade | Agilidade 3 | 5 |
+| Máscara da Peste Alegre | Cabeça | +3 | +2 Fuga | Agilidade 3 | 5 |
+| Cota de Chaves Perdidas | Corpo | +4 | +1 Força | Força 3 | 6 |
+| Coturnos do Carcereiro | Pés | +4 | — | Força 3 | 5 |
+| Ampulheta de Cinzas | Amuleto | +2 | +1 Inteligência | — | 6 |
 
 ### 13.4 Itens lendários
 
@@ -295,10 +325,19 @@ São 23 monstros, 34 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Armadura da Santa Rancorosa | Corpo | +5 | — | Força 3 | 8 | Imune a novas maldições |
 | Botas do Último a Sair | Pés | +2 | — | Agilidade 3 | 8 | Foge com 2 dados e usa o maior |
 | Olho do Dragão em Luto | Amuleto | +2 | — | Inteligência 3 | 8 | +1 tesouro nas suas vitórias |
+| Língua da Última Víbora | Arma | +5 | — | Agilidade 4 | 8 | +1 de Poder por marca, até +5 |
+| Cofre do Rei Avarento | Mão livre | +3 | — | Força 3 | 8 | Dobra o ouro das suas vitórias |
+| Tiara das Mil Vozes | Cabeça | +4 | — | Inteligência 4 | 8 | Cabem mais 4 cartas na mão |
+| Mortalha do Primeiro Deus | Corpo | +5 | — | Inteligência 3 | 8 | Cada derrota rende 2 cartas |
+| Sapatilhas da Bailarina Morta | Pés | +2 | +2 Fuga | Agilidade 4 | 8 | Cada fuga rende 4 de ouro |
+| Contrato da Meia-Noite | Amuleto | +3 | — | Inteligência 3 | 8 | Nível custa 3 de ouro a menos |
 
 - **Porta do Inferno:** a metade é arredondada para cima.
 - **Coroa do Rei Que Não Morreu:** numa derrota, você fica no nível -6. Na névoa, vai para a sala vizinha que fecha por último.
-- **Olho do Dragão em Luto:** vale nas lutas da sua vez, não quando você ajuda.
+- **Olho do Dragão em Luto** e **Cofre do Rei Avarento:** valem nas lutas da sua vez, não quando você ajuda. O ouro dobrado entra no que se pode prometer.
+- **Língua da Última Víbora:** contam as marcas de Honra e de Desonra, em qualquer modo.
+- **Mortalha do Primeiro Deus:** vale também nas derrotas de quem ajuda, se a pessoa sobreviver.
+- **Contrato da Meia-Noite:** cada nível comprado custa 7 de ouro.
 
 ### 13.5 Truques
 

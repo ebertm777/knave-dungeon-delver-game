@@ -16,7 +16,7 @@ Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 <br>
 
 ![2 a 6 jogadores](https://img.shields.io/badge/2%20a%206-jogadores-ea7a2f?style=flat-square&labelColor=1d1109)
-![76 cartas](https://img.shields.io/badge/76-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
+![94 cartas](https://img.shields.io/badge/94-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
 ![15 a 55 minutos](https://img.shields.io/badge/15%20a%2055-minutos-5fae57?style=flat-square&labelColor=1d1109)
 ![grátis sem cadastro](https://img.shields.io/badge/gr%C3%A1tis-sem%20cadastro-cf4d4d?style=flat-square&labelColor=1d1109)
 
@@ -52,7 +52,7 @@ Prefere ler tudo de uma vez? As [regras completas](REGRAS.md) têm cada número 
 
 ## 👑 Como se vence
 
-- **Chegue primeiro ao nível da meta:** 10, 20, 30 ou 40, conforme o modo. O último nível só vem vencendo uma luta.
+- **Chegue primeiro ao nível da meta:** 10, 20, 30 ou 50, conforme o modo. O último nível só vem vencendo uma luta.
 - **Ou seja o último vivo.** Quem cai ao nível -7 morre.
 
 ## 🗺️ Até onde vocês descem?
@@ -62,7 +62,7 @@ Prefere ler tudo de uma vez? As [regras completas](REGRAS.md) têm cada número 
 | **Clássico**<br>Desbrave as salas de entrada e mostre a que veio. | Nível 10 | 35 | 15 a 30 min |
 | **Jornada até Umbra** ☠️<br>Passe pelas masmorras de entrada e aventure-se até Umbra. | Nível 20 | 49 | 25 a 40 min |
 | **Jornada até Penumbra** ☠️<br>Deixe a última tocha para trás e desça até Penumbra. | Nível 30 | 63 | 25 a 45 min |
-| **Jornada até Abyssal** ☠️<br>Vá até o fim da masmorra e encare Abyssal. Quase ninguém voltou. | Nível 40 | 81 | 30 a 55 min |
+| **Jornada até Abyssal** ☠️<br>Vá até o fim da masmorra e encare Abyssal. Quase ninguém voltou. | Nível 50 | 81 | 30 a 55 min |
 
 ☠️ **Nas jornadas, a névoa da morte vem atrás.** Ela fecha as salas a partir da entrada e mata quem estiver dentro. A caveira verde avisa com 2 rodadas de antecedência. Desça.
 
@@ -70,7 +70,7 @@ Prefere ler tudo de uma vez? As [regras completas](REGRAS.md) têm cada número 
 
 ## 🐍 A graça da coisa
 
-- 🕊️ **Honrar ou trair:** ganhou a luta com ajuda? Pague o combinado ou fique com tudo. A escolha marca você, à vista de todos, até o fim da partida, e cada marca traz o seu bônus.
+- 🕊️ **Honrar ou trair:** ganhou a luta com ajuda? Pague o combinado ou fique com tudo. A escolha marca você, à vista de todos, até o fim da partida, e cada marca traz o seu bônus. Nas jornadas, eles se acumulam.
 - 🟣 **Bênçãos e maldições:** abrir uma porta pode dar força, ouro e níveis, ou tirar tudo isso. Contra uma maldição, só o D20.
 - 📜 **Papiros amaldiçoados:** saem dos baús dos monstros. Guarde para alguém especial que esteja por perto.
 - 👻 **Fantasmas:** morrer não tira você da mesa. Uma vez por rodada, assombre a luta de alguém.
@@ -83,6 +83,12 @@ Prefere ler tudo de uma vez? As [regras completas](REGRAS.md) têm cada número 
 <img src="docs/maldicoes.webp" alt="Mesa com uma personagem amaldiçoada: dois itens com a etiqueta Inválido, o motivo na tela e dois papiros na mão" width="100%">
 
 <img src="docs/lendarios.webp" alt="Personagem com itens lendários, de borda dourada, e na mão cartas comuns, raras e lendárias" width="100%">
+
+## 🗝️ Bletzanar, o Aprisionador
+
+<img src="docs/bletzanar.webp" alt="Página do guia sobre Bletzanar: corpo negro lustroso, quatro patas de metal, chifres vermelhos em brasa e uma chave no pescoço" width="70%">
+
+No fundo da Jornada até Abyssal mora o monstro mais forte do jogo. Todo mundo o vê no mapa, e ele foge de todo mundo. **Quem foge de briga tem algo a esconder.**
 
 ## 🎭 Os aventureiros
 
@@ -119,6 +125,19 @@ Só o visual muda. A mesa não repete aventureiro, nem em versões diferentes.
 ---
 
 ## 📋 O que mudou
+
+### 0.8.0: O que ele está escondendo?
+
+*29/12/2026*
+
+- 👹 **Bletzanar, o Aprisionador:** o monstro mais forte do jogo anda pelo fundo da Jornada até Abyssal, com Poder 60. Ele não ataca ninguém. Ele foge, uma sala por vez, à vista de todos no mapa.
+- 💨 **Fôlego curto:** chegue à sala ao lado e ele escapa, mas fica ofegante por 2 rodadas. É a sua chance. É também a de quem estava só olhando.
+- 🎁 **O prêmio:** até 6 níveis, 25 de ouro, 3 lendários e mais 2 tesouros.
+- 🗝️ **Um segredo:** Bletzanar guarda um. Quem descobrir, por favor, não estrague a surpresa dos outros.
+- 🎒 **18 itens novos:** um de cada raridade para cada parte do corpo. Agora são 52, com 12 lendários de efeito próprio, como a tiara que aumenta a mão e o contrato que barateia os níveis.
+- 🕊️ **Caráter que se acumula:** nas jornadas, cada marca de Honra ou de Desonra soma o seu bônus. No Clássico, continua valendo só a primeira.
+- 🏔️ **Abyssal ficou mais longe:** a meta da jornada passou do nível 40 para o 50.
+- 📖 **Como jogar:** uma página nova conta a história de Bletzanar. Quase toda.
 
 ### 0.7.0: Não olhe para trás
 
