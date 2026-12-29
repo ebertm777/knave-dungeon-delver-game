@@ -16,7 +16,7 @@ Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 <br>
 
 ![2 a 6 jogadores](https://img.shields.io/badge/2%20a%206-jogadores-ea7a2f?style=flat-square&labelColor=1d1109)
-![49 cartas](https://img.shields.io/badge/49-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
+![67 cartas](https://img.shields.io/badge/67-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
 ![30 a 40 minutos](https://img.shields.io/badge/30%20a%2040-minutos-5fae57?style=flat-square&labelColor=1d1109)
 ![grátis sem cadastro](https://img.shields.io/badge/gr%C3%A1tis-sem%20cadastro-cf4d4d?style=flat-square&labelColor=1d1109)
 
@@ -59,12 +59,15 @@ O **Como jogar** tem 11 demonstrações animadas, da primeira porta à traição
 - 🟣 **Bênçãos e maldições:** abrir uma porta pode dar força, ouro e níveis, ou tirar tudo isso. Contra uma maldição, só o D20.
 - 📜 **Papiros amaldiçoados:** saem dos baús dos monstros. Guarde para alguém especial que esteja por perto.
 - 👻 **Fantasmas:** morrer não tira você da mesa. Uma vez por rodada, assombre a luta de alguém.
+- 💎 **Itens comuns, raros e lendários:** quanto mais fundo o monstro, melhor o baú. De cada lendário só existe um, e a mesa inteira fica sabendo quem achou.
 - ⚱️ **Saque:** os itens do morto ficam na sala. O monstro que o matou, também.
 - 🏳️ **Trégua:** nas rodadas 1 e 2, ninguém solta monstros na luta dos outros.
 - 🛡️ **Proteção:** até a rodada 4, a derrota tem limite de níveis, menos no fundo da masmorra, e os monstros do fundo não saem de lá. Depois, a derrota custa a diferença inteira, e eles podem aparecer mais perto da entrada.
 - 🌑 **Escuridão:** na rodada 12 as tochas se apagam. Vencer vale mais, e quem está de fora não enxerga para atrapalhar.
 
 <img src="docs/maldicoes.webp" alt="Mesa com uma personagem amaldiçoada: dois itens com a etiqueta Inválido, o motivo na tela e dois papiros na mão" width="100%">
+
+<img src="docs/lendarios.webp" alt="Personagem com itens lendários, de borda dourada, e na mão cartas comuns, raras e lendárias" width="100%">
 
 ## 🎭 Os aventureiros
 
@@ -101,6 +104,18 @@ Só o visual muda. A mesa não repete aventureiro, nem em versões diferentes.
 ---
 
 ## 📋 O que mudou
+
+### 0.6.0: Tesouro bom é tesouro fundo
+
+*29/12/2026*
+
+- 💎 **Raridades:** os itens agora são comuns, raros ou lendários. A cor da borda conta qual é: cinza, azul ou dourada, com brilho.
+- 🕳️ **Quanto mais fundo, melhor:** perto da entrada, 1 em cada 10 itens dos baús é raro. No fundo, são quase 2 em cada 3.
+- 🌟 **Seis lendários:** só saem dos monstros do fundo, em metade das vitórias. Existe um de cada por partida, cada um com um efeito que ninguém mais tem, e a mesa inteira fica sabendo quem achou. Boa sorte guardando segredo.
+- 🎒 **18 itens novos:** do Avental do Açougueiro ao Grimório Resmungão. São 34 ao todo, e todos aparecem vestidos no personagem.
+- ⚡ **Agilidade também equipa:** foice, gibão e botas de gente ligeira agora pedem Agilidade, não músculos.
+- ⚔️ **Os pesados ficaram raros:** Espada, Cajado, Escudo, Couraça e Coroa Enferrujada saem menos no começo. O início ficou mais humilde.
+- 📖 **Como jogar:** a página de itens mostra de onde sai cada raridade.
 
 ### 0.5.0: Abençoados sejam os azarados
 

@@ -2,6 +2,18 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.6.0: Tesouro bom é tesouro fundo
+
+*29/12/2026*
+
+- 💎 **Raridades:** os itens agora são comuns, raros ou lendários. A cor da borda conta qual é: cinza, azul ou dourada, com brilho.
+- 🕳️ **Quanto mais fundo, melhor:** perto da entrada, 1 em cada 10 itens dos baús é raro. No fundo, são quase 2 em cada 3.
+- 🌟 **Seis lendários:** só saem dos monstros do fundo, em metade das vitórias. Existe um de cada por partida, cada um com um efeito que ninguém mais tem, e a mesa inteira fica sabendo quem achou. Boa sorte guardando segredo.
+- 🎒 **18 itens novos:** do Avental do Açougueiro ao Grimório Resmungão. São 34 ao todo, e todos aparecem vestidos no personagem.
+- ⚡ **Agilidade também equipa:** foice, gibão e botas de gente ligeira agora pedem Agilidade, não músculos.
+- ⚔️ **Os pesados ficaram raros:** Espada, Cajado, Escudo, Couraça e Coroa Enferrujada saem menos no começo. O início ficou mais humilde.
+- 📖 **Como jogar:** a página de itens mostra de onde sai cada raridade.
+
 ## 0.5.0: Abençoados sejam os azarados
 
 *29/12/2026*
