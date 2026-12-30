@@ -2,6 +2,16 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.12.0: O armário da Súcubo
+
+*30/12/2026*
+
+- 🔥 **A Súcubo abriu o armário:** agora são seis itens infernais, um para cada parte do corpo. Ela mostra três, sorteados a cada visita. Os novos são os Chifres de Segunda Mão, a Adaga do Ciúme e os Saltos da Má Decisão. Todos ajudam. Todos cobram.
+- 🔨 **O Ferreiro caprichou:** a chance de haver uma peça lendária na bancada subiu de 27% para 35%.
+- 🔎 **Achou, viu:** o objeto perdido de um morador continua à vista na sala até você sair dela, e mais alguns segundos.
+- 🛡️ **Personagem inteiro na tela:** no computador, o painel usa a altura toda e não tem mais barra de rolagem.
+- 📜 **Barras de rolagem da casa:** trilho de madeira e puxador de latão, no jogo todo.
+
 ## 0.11.0: Cada um com o seu ofício
 
 *30/12/2026*

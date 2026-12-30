@@ -1,6 +1,6 @@
 # Regras do Knave Dungeon Delver
 
-Versão 0.11.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
+Versão 0.12.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
 
 ## 1. Objetivo
 
@@ -235,7 +235,7 @@ Em todos os modos, a masmorra esconde três achados e três moradores, cada um n
 
 - O achado e o seu morador ficam em salas separadas, a uma distância de 3 a 5 portas sempre que o mapa permite. É o tempo que os outros têm para ir atrás.
 - A chance é testada **a cada vez que alguém entra** na sala do achado. **Encontrou:** a sala não tem monstro, tesouro, bênção nem maldição, e a vez termina. **Não encontrou:** a sala segue como qualquer outra, sem aviso, e o achado continua lá.
-- O achado vale na hora e não vai para a mão. Cada um só pode ser encontrado uma vez por partida.
+- O achado vale na hora e não vai para a mão. Quem o encontrou continua a vê-lo na sala até sair dela. Cada um só pode ser encontrado uma vez por partida.
 - O morador aparece no mapa **só de quem achou**, e não sai da sua sala. Os outros leem no log apenas que essa pessoa encontrou a localização de um indivíduo.
 - **Quem achou** e entra na sala do morador o encontra com certeza. **Quem não achou** pode esbarrar nele, com metade da chance do achado (22,5% para a Súcubo, 15% para os outros), a cada vez que entra. Sem sorte, a sala segue como qualquer outra.
 - Na sala em que o morador aparece só há ele. Se havia um monstro, foi embora.
@@ -244,16 +244,18 @@ Em todos os modos, a masmorra esconde três achados e três moradores, cada um n
 - **Bletzanar vem primeiro.** Se ele estiver na sala de um achado ou de um morador, quem entra luta com ele. Depois da vitória, sair e entrar de novo dá outra chance.
 - Com névoa, os moradores ficam na metade da masmorra que fecha por último. Se a névoa já tiver tomado a sala de um deles quando o achado aparece, ele estará em outra. Depois de revelado, some do mapa se a névoa fechar a sala dele.
 
-**A Súcubo** oferece os três itens infernais (seção 13.5), e você fica com um.
+**A Súcubo** tem seis itens infernais (seção 13.5). Mostra três deles, diferentes e sorteados na hora, e você fica com um.
 
 **O Ferreiro Perdido** põe na bancada quatro itens diferentes, tirados dos que ainda estão no baralho e no fundo da masmorra, e você fica com um. Os outros voltam.
 
 | Peça | Comum | Raro | Lendário |
 | :-- | :-- | :-- | :-- |
-| 1ª | 92% | 6% | 2% |
-| 2ª | 82% | 14% | 4% |
-| 3ª | não sai | 92% | 8% |
-| 4ª | não sai | 84% | 16% |
+| 1ª | 91% | 6% | 3% |
+| 2ª | 80% | 14% | 6% |
+| 3ª | não sai | 89% | 11% |
+| 4ª | não sai | 80% | 20% |
+
+No conjunto, 35% das visitas têm ao menos uma peça lendária na bancada, enquanto houver lendários no fundo da masmorra.
 
 **O Espelho que Pisca de Volta** soma 1 a dois status diferentes, entre Força, Inteligência, Agilidade e Fuga. Vale até o fim da partida.
 
@@ -295,7 +297,7 @@ Em todos os modos, a masmorra esconde três achados e três moradores, cada um n
 
 ## 13. Cartas
 
-São 35 monstros, 91 itens, 10 truques e 9 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 10 de cada truque (6 do Pacto de Rodapé) e 5 de cada monstro do começo e do meio. Lendários, infernais e papiros ficam fora dele.
+São 35 monstros, 94 itens, 10 truques e 9 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 10 de cada truque (6 do Pacto de Rodapé) e 5 de cada monstro do começo e do meio. Lendários, infernais e papiros ficam fora dele.
 
 ### 13.1 Monstros
 
@@ -461,17 +463,23 @@ São 35 monstros, 91 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 
 ### 13.5 Itens infernais
 
-Só a Súcubo tem. Vendidos ou descartados, somem da partida.
+Só a Súcubo tem, um para cada espaço. Todos ajudam, e todos cobram algo em troca. Vendidos ou descartados, somem da partida.
 
 | Item | Espaço | Poder | Bônus | Exige | Valor | Efeito |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | Manto da Queda Macia | Corpo | +3 | +1 Força, +1 Fuga, -1 Inteligência | — | 5 | Derrota de 4 ou mais níveis custa só 2 |
 | Aliança do Para Sempre | Amuleto | +1 | +1 Inteligência, +1 Fuga, -1 Força | — | 5 | Bênçãos e maldições que você recebe duram o dobro |
 | Luva da Segunda Intenção | Mão livre | +2 | +2 Fuga, -1 Força, -1 Inteligência | — | 5 | Cartas de Poder que você joga valem +1 |
+| Chifres de Segunda Mão | Cabeça | +3 | +1 Força, -1 Agilidade | — | 5 | Vitória rende +3 de ouro, derrota custa +1 nível |
+| Adaga do Ciúme | Arma | +4 | +1 Agilidade, -1 Inteligência | — | 5 | +2 Poder na sua luta se alguém tem nível maior que o seu |
+| Saltos da Má Decisão | Pés | +1 | +2 Fuga, +1 Agilidade, -1 Força | — | 5 | Cada fuga rende 1 carta; se falhar, custa 2 de ouro |
 
 - **Manto da Queda Macia:** derrotas de 1 a 3 níveis custam o de sempre. Com a Porta do Inferno, vale o que custar menos.
 - **Aliança do Para Sempre:** conta quem a veste na hora em que a bênção ou a maldição chega. Ouro e níveis continuam definitivos.
 - **Luva da Segunda Intenção:** vale para os dois lados e em qualquer luta. Contra quem usa a Égide de Atena, o bônus entra antes da metade.
+- **Chifres de Segunda Mão:** o ouro vem nas vitórias da sua vez e entra nos espólios, sem dobrar com o Cofre do Rei Avarento. O nível a mais vale para qualquer derrota sua, também quando você ajuda, e se soma depois de todos os limites e descontos.
+- **Adaga do Ciúme:** só na luta da sua vez, e só conta quem está vivo. Se você passar à frente de todos, o bônus some.
+- **Saltos da Má Decisão:** a fuga que falha cobra o ouro antes da derrota. Sem ouro, não cobra nada.
 
 ### 13.6 Truques
 

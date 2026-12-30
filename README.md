@@ -16,7 +16,7 @@ Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 <br>
 
 ![2 a 6 jogadores](https://img.shields.io/badge/2%20a%206-jogadores-ea7a2f?style=flat-square&labelColor=1d1109)
-![144 cartas](https://img.shields.io/badge/144-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
+![147 cartas](https://img.shields.io/badge/147-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
 ![15 a 55 minutos](https://img.shields.io/badge/15%20a%2055-minutos-5fae57?style=flat-square&labelColor=1d1109)
 ![grátis sem cadastro](https://img.shields.io/badge/gr%C3%A1tis-sem%20cadastro-cf4d4d?style=flat-square&labelColor=1d1109)
 
@@ -134,7 +134,7 @@ Nem todo mundo lá embaixo é monstro. Cada partida esconde três moradores, e c
     <td width="33%" valign="top"><img src="docs/espelho.webp" alt="O Espelho que Pisca de Volta: um espelho de pé, com rosto e um sorriso largo, ao lado de uma miniatura de madeira mal esculpida" width="100%"></td>
   </tr>
   <tr>
-    <td valign="top"><b>A Súcubo</b><br>Perdeu uma peça de roupa e finge que foi de propósito.<br><br>🎁 Oferece três itens que só ela tem. Você fica com um.<br>🔎 Procure o <b>Sutiã da Súcubo</b>.</td>
+    <td valign="top"><b>A Súcubo</b><br>Perdeu uma peça de roupa e finge que foi de propósito.<br><br>🎁 Tem seis itens que são só dela e mostra três, sorteados. Você fica com um.<br>🔎 Procure o <b>Sutiã da Súcubo</b>.</td>
     <td valign="top"><b>O Ferreiro Perdido</b><br>Saiu para comprar carvão há onze anos. Não aceita perguntar o caminho.<br><br>🔨 Põe quatro peças na bancada, às vezes uma lendária. Você leva uma.<br>🔎 Siga o cheiro do <b>Gibão Fedido</b>.</td>
     <td valign="top"><b>O Espelho que Pisca de Volta</b><br>Mostra você como é. Com um pequeno atraso.<br><br>✨ Aumenta dois status seus até o fim da partida.<br>🔎 Procure a <b>Miniatura de Você Mesmo(?)</b>.</td>
   </tr>
@@ -157,6 +157,16 @@ Nem todo mundo lá embaixo é monstro. Cada partida esconde três moradores, e c
 ---
 
 ## 📋 O que mudou
+
+### 0.12.0: O armário da Súcubo
+
+*30/12/2026*
+
+- 🔥 **A Súcubo abriu o armário:** agora são seis itens infernais, um para cada parte do corpo. Ela mostra três, sorteados a cada visita. Os novos são os Chifres de Segunda Mão, a Adaga do Ciúme e os Saltos da Má Decisão. Todos ajudam. Todos cobram.
+- 🔨 **O Ferreiro caprichou:** a chance de haver uma peça lendária na bancada subiu de 27% para 35%.
+- 🔎 **Achou, viu:** o objeto perdido de um morador continua à vista na sala até você sair dela, e mais alguns segundos.
+- 🛡️ **Personagem inteiro na tela:** no computador, o painel usa a altura toda e não tem mais barra de rolagem.
+- 📜 **Barras de rolagem da casa:** trilho de madeira e puxador de latão, no jogo todo.
 
 ### 0.11.0: Cada um com o seu ofício
 
