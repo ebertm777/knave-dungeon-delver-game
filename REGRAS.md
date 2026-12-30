@@ -1,6 +1,6 @@
 # Regras do Knave Dungeon Delver
 
-Versão 0.10.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
+Versão 0.11.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
 
 ## 1. Objetivo
 
@@ -16,18 +16,38 @@ O último nível só vem vencendo uma luta. Ouro, truques e fontes param um nív
 | Modo | Meta | Salas | Região mais funda | Névoa | Escuridão | Tempo, 4 jogadores |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | Clássico | 10 | 35 (7 × 5) | Salas de entrada | não | rodada 12 | 15 a 30 min |
-| Jornada até Umbra | 20 | 49 (7 × 7) | Umbra | sim | rodada 16 | 25 a 40 min |
-| Jornada até Penumbra | 30 | 63 (7 × 9) | Penumbra | sim | rodada 20 | 25 a 45 min |
-| Jornada até Abyssal | 50 | 81 (9 × 9) | Abyssal | sim | rodada 24 | 30 a 55 min |
+| Jornada até Umbra | 20 | 49 (7 × 7) | Umbra | sim | rodada 13 | 25 a 40 min |
+| Jornada até Penumbra | 30 | 63 (7 × 9) | Penumbra | sim | rodada 17 | 25 a 45 min |
+| Jornada até Abyssal | 50 | 81 (9 × 9) | Abyssal | sim | rodada 17 | 30 a 55 min |
 
 Quem cria a sala escolhe o modo e pode trocá-lo até a partida começar. Os tempos vêm de simulações.
 
 ## 3. Começo da partida
 
-- Cada pessoa escolhe um aventureiro. Só o visual muda, e a mesa não repete aventureiro.
+- Cada pessoa escolhe um aventureiro, que traz a sua classe (seção 3.1). A mesa não repete aventureiro.
 - Todos começam na entrada, no nível 1, sem ouro, com 2 de Força, 2 de Inteligência e 2 de Agilidade.
 - Um D20 decide a ordem: o maior número começa.
 - Cada pessoa recebe 4 cartas. Quem joga na segunda metade da ordem recebe 5.
+
+### 3.1 Classes
+
+Cada classe tem um **talento**, que vale sempre, e um **truque de ofício**, que você escolhe quando usar. Os status iniciais são iguais para todas.
+
+| Classe | Aventureiro | Talento | Truque de ofício |
+| :-- | :-- | :-- | :-- |
+| 🔨 **Ferreira ou Ferreiro** | Brasa | A arma vestida vale +1 de Poder | **Reforjar**, na sua preparação: troca um item comum ou raro da mão por outro sorteado, diferente e da mesma raridade. Um comum tem 15% de chance de virar raro |
+| 🗡️ **Ladra ou Ladrão** | Corva, Corvo | +1 de Fuga e +2 no dado contra armadilhas | **Mão leve**, na sua preparação: tira até 3 de ouro de alguém na mesma sala ou numa sala ligada por porta |
+| 🌿 **Herborista** | Dona Urtiga, Seu Urtiga | +3 no dado contra maldições e papiros | **Chá suspeito**, na sua preparação: cura uma maldição de status, sua ou de alguém na mesma sala ou numa sala ligada por porta, ou dá +2 de Poder a você neste turno |
+| 🛡️ **Cavaleira ou Cavaleiro** | Lady Lata, Sir Lata | As suas derrotas custam 1 nível a menos, com mínimo de 1 | **Juramento**, ajudando alguém, antes da luta: +2 de Poder. Se perderem, você não perde níveis |
+| 🪕 **Barda ou Bardo** | Pipa, Pipo | Pode ajudar a até 3 salas de distância, em vez de 2 | **Refrão**, antes da luta de outra pessoa: +3 de Poder para um dos lados |
+| 🍺 **Freira ou Monge** | Irmã Barril, Frei Barril | As suas bênçãos duram 1 turno a mais | **Gole de coragem**, logo depois de um D20 seu que falhou na fuga, numa armadilha ou contra uma maldição: rola de novo e fica com o melhor |
+
+- Depois de usado, o truque volta em **3 turnos seus**. O Gole de coragem volta em **5**. Nas jornadas, a partir do nível 10, os dois prazos caem 1 turno.
+- O truque não é carta: não entra no limite de cartas da luta, e a Trégua não o impede. Todos veem quando alguém usa.
+- Como uma carta, o Juramento e o Refrão fazem todos decidirem de novo.
+- Na Escuridão, o Refrão só funciona para quem está ajudando na luta.
+- O Gole de coragem só é oferecido se rolar de novo puder mudar o resultado.
+- Fantasmas não têm classe.
 
 ## 4. Status
 
@@ -108,7 +128,7 @@ Role **D20 + Fuga**. É preciso alcançar o número do monstro, ou o maior deles
 - **Escapou:** volta para a sala anterior, sem perder nada.
 - **Não escapou:** é derrota, e você também volta para a sala anterior.
 
-Se a névoa vai fechar primeiro a sala de onde você veio, e ela já está marcada, você fica na sala do monstro nos dois casos.
+Se a sala de onde você veio está marcada pela névoa e é pior para escapar dela (fecha antes ou fica mais longe da fileira de cima), você fica na sala do monstro nos dois casos.
 
 ### 6.5 Derrota
 
@@ -123,7 +143,7 @@ Você perde tantos níveis quanto a diferença de Poder, e no mínimo 1. Os limi
 
 ## 7. Ajuda, Honra e Desonra
 
-- Pode ajudar quem está a até **2 salas** de distância, por salas já exploradas. Cabe **1 ajudante por luta**.
+- Pode ajudar quem está a até **2 salas** de distância, por salas já exploradas (**3 salas** para a classe Bardo). Cabe **1 ajudante por luta**.
 - Você oferece uma parte dos tesouros e do ouro, ou a outra pessoa propõe o preço. Você escolhe quem aceitar.
 - O Poder dos dois se soma. Só o dono da sala ganha níveis.
 - Na derrota, quem ajudou perde metade dos níveis, arredondada para cima.
@@ -151,7 +171,7 @@ As marcas ficam à vista de todos até o fim. Ter **Honra** dá +1 de Força e +
 - O que mexe em Força, Inteligência, Agilidade, Fuga ou Poder dura **3 turnos seus**. Repetir recomeça a contagem. Ouro e níveis são definitivos.
 - Maldição não mata, e as de ouro não caem em quem não tem ouro.
 - **Item inválido:** se a maldição tirar o status que um item exige, ele fica no corpo sem valer nada até ela passar.
-- **Papiros** são maldições em carta. Da rodada 5 em diante, 25% das vitórias trazem um no lugar de um tesouro. Use na sua preparação, contra alguém na mesma sala ou numa sala ligada por porta. O alvo também rola para resistir. Depois de usado ou descartado, o papiro some.
+- **Papiros** são maldições em carta. Da rodada 5 em diante, 25% das vitórias trazem um no lugar de um tesouro. Use na sua preparação, contra alguém a até 2 salas de distância, por salas já exploradas, como na ajuda. O alvo também rola para resistir. Depois de usado ou descartado, o papiro some.
 
 ## 10. A masmorra
 
@@ -179,12 +199,15 @@ No Clássico, o começo vai até 2 portas da entrada, o meio fica a 3 ou 4, e o 
 
 Só existe nas jornadas.
 
-- O **Coração da Masmorra** é a sala mais longe da entrada. Ele e as salas a até 2 portas dele nunca fecham.
-- A névoa avança **no fim da rodada 5** e, depois, a cada 2 rodadas. Fecham primeiro as salas mais longe do Coração.
-- A **caveira verde** marca a sala 2 rodadas antes e mostra quantas faltam. Nos becos longos, aparece mais cedo.
+- A névoa sobe **uma fileira de salas por vez, de baixo para cima**, a partir da fileira da entrada. Nunca vem dos lados.
+- Ela avança **no fim da rodada 5**. Depois, em Umbra e Penumbra, a cada 2 rodadas.
+- Em Abyssal, cada avanço seguinte é sorteado: **1, 2 ou 3 rodadas**, nunca dois de 1 seguidos. O alto da tela sempre mostra a rodada do próximo.
+- A fileira do alto do mapa é o **Coração da Masmorra**, a última a fechar: no fim da rodada 17 em Umbra, da rodada 21 em Penumbra e quase sempre entre as rodadas 20 e 24 em Abyssal.
+- A **caveira verde** marca a fileira 2 rodadas antes e mostra quantas faltam.
+- De qualquer sala, há um caminho de até 2 portas para a fileira de cima, sem precisar descer.
 - Quem estiver na sala quando ela fechar **morre, em qualquer nível**, e vira fantasma. Itens e cartas voltam ao baralho, e o ouro se perde.
 - Sala fechada não abre mais.
-- Se a névoa levar todos os vivos de uma vez, vence quem tinha o maior nível; depois, o maior Poder; depois, quem joga antes.
+- **Se a névoa levar todos os que restavam**, a partida acaba. Entre eles, vence quem tinha o maior nível; no empate, o maior Poder; depois, quem joga antes. Quem já era fantasma não entra na conta.
 
 ### 10.4 Bletzanar, o Aprisionador
 
@@ -262,6 +285,7 @@ Em todos os modos, a masmorra esconde três achados e três moradores, cada um n
 | Interferir | 30 s | Resolve a luta |
 | Honrar ou trair | 30 s | Paga, sem marca |
 | Escolher diante de um morador | 30 s | O morador vai embora |
+| Gole de coragem | 20 s | Fica com o dado que saiu |
 | Descartar | 50 s | Descarta as cartas de menor valor |
 
 - **O tempo para enquanto há avisos no meio da tela**, em todas as etapas e para todos. A etapa continua com o que faltava.
@@ -417,7 +441,7 @@ São 35 monstros, 91 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Escaravelho de Khepri | Amuleto | +3 | — | Agilidade 3 | 8 | Você pode jogar +1 carta em cada luta |
 
 - **Porta do Inferno:** a metade é arredondada para cima.
-- **Coroa do Rei Que Não Morreu:** numa derrota, você fica no nível -6. Na névoa, vai para a sala vizinha que fecha por último.
+- **Coroa do Rei Que Não Morreu:** numa derrota, você fica no nível -6. Na névoa, vai para a sala aberta mais próxima. Quando a última fileira fecha, não há para onde ir, e ela não salva.
 - **Olho do Dragão em Luto** e **Cofre do Rei Avarento:** valem nas lutas da sua vez, não quando você ajuda. O ouro dobrado entra no que se pode prometer.
 - **Língua da Última Víbora:** contam as marcas de Honra e de Desonra, em qualquer modo.
 - **Mortalha do Primeiro Deus:** vale também nas derrotas de quem ajuda, se a pessoa sobreviver.

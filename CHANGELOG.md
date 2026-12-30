@@ -2,6 +2,21 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.11.0: Cada um com o seu ofício
+
+*30/12/2026*
+
+- 🛠️ **Seis classes:** cada aventureiro agora tem um ofício, com um talento que vale sempre e um truque para a hora certa. O truque descansa alguns turnos e volta.
+- 🔨 **Ferreiros e ladrões:** a arma de Brasa vale mais, e o que sobra na mão pode ir para a forja. Corvo escapa melhor e tira ouro de quem estiver perto. Ele chama de Mão leve.
+- 🌿 **Herboristas e cavaleiros:** Urtiga resiste a maldições, cura as dos outros e bebe o próprio chá. Lata perde menos nas derrotas e jura proteger quem ajuda.
+- 🪕 **Bardos e monges:** Pipa ajuda de mais longe e canta para um dos lados da luta alheia. Barril toma um gole e rola de novo o dado que falhou.
+- ☠️ **Névoa de baixo para cima:** ela agora sobe uma fileira de salas por vez, a partir da entrada, e não cerca mais ninguém pelos lados. De qualquer sala, a fileira de cima fica a até 2 portas.
+- ❤️ **Nem o Coração escapa:** a fileira do alto também fecha. Se a névoa levar todos, vence quem tinha o maior nível entre os últimos de pé.
+- 🎲 **Abyssal imprevisível:** lá, cada avanço da névoa é sorteado, de 1 a 3 rodadas.
+- 🌑 **Escuridão mais cedo nas jornadas:** rodada 13 em Umbra e 17 em Penumbra e Abyssal.
+- 📜 **Papiros de mais longe:** alcançam até 2 salas, a mesma distância da ajuda. Se não der para usar, a mesa explica por quê.
+- 📖 **Classes nos guias:** uma página no Como jogar, e os termos novos no Glossário.
+
 ## 0.10.0: Tem gente morando aqui
 
 *30/12/2026*

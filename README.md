@@ -26,7 +26,7 @@ Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 
 <img src="docs/mesa.webp" alt="Mesa de uma partida: personagem e equipamentos à esquerda, a masmorra no meio e a luta à direita" width="100%">
 
-> 🚧 **Em desenvolvimento.** O jogo está completo, com desenhos, sons e música. Classes e raças vêm depois.
+> 🚧 **Em desenvolvimento.** O jogo está completo, com desenhos, sons e música. Raças vêm depois.
 
 ## ⚔️ Como se joga
 
@@ -64,7 +64,7 @@ Prefere ler tudo de uma vez? As [regras completas](REGRAS.md) têm cada número 
 | **Jornada até Penumbra** ☠️<br>Deixe a última tocha para trás e desça até Penumbra. | Nível 30 | 63 | 25 a 45 min |
 | **Jornada até Abyssal** ☠️<br>Vá até o fim da masmorra e encare Abyssal. Quase ninguém voltou. | Nível 50 | 81 | 30 a 55 min |
 
-☠️ **Nas jornadas, a névoa da morte vem atrás.** Ela fecha as salas a partir da entrada e mata quem estiver dentro. A caveira verde avisa com 2 rodadas de antecedência. Desça.
+☠️ **Nas jornadas, a névoa da morte vem atrás.** Ela sobe da entrada, uma fileira de salas por vez, e mata quem estiver dentro. A caveira verde avisa com 2 rodadas de antecedência. No fim, até a fileira do alto se fecha. Não fique para trás.
 
 <img src="docs/nevoa.webp" alt="Mapa de uma jornada: salas tomadas pela névoa verde, salas marcadas com a caveira e os aventureiros perto dos monstros mais fundos" width="70%">
 
@@ -99,7 +99,22 @@ No fundo da Jornada até Abyssal mora o monstro mais forte do jogo. Todo mundo o
 | 🔨 **Brasa**<br>Ferreira ou ferreiro. Resolve tudo na martelada. | 🗡️ **Corva** e **Corvo**<br>Ladra ou ladrão. Já está com a sua bolsa. | 🌿 **Dona Urtiga** e **Seu Urtiga**<br>Herborista. Não aceite o chá. |
 | 🛡️ **Lady Lata** e **Sir Lata**<br>Nobreza falida, em armadura emprestada. | 🪕 **Pipa** e **Pipo**<br>Barda ou bardo. Já compôs o seu epitáfio. | 🍺 **Irmã Barril** e **Frei Barril**<br>Freira ou monge. Fez voto de sede. |
 
-Só o visual muda. A mesa não repete aventureiro, nem em versões diferentes.
+A mesa não repete aventureiro, nem em versões diferentes.
+
+### Cada um com o seu ofício
+
+Cada aventureiro tem uma classe: um **talento**, que vale sempre, e um **truque de ofício**, que volta alguns turnos depois de usado.
+
+| Classe | Talento | Truque de ofício |
+| :-- | :-- | :-- |
+| 🔨 Ferreira ou Ferreiro | A arma vale mais Poder | **Reforjar:** troca um item da mão por outro sorteado |
+| 🗡️ Ladra ou Ladrão | Foge melhor e escapa mais de armadilhas | **Mão leve:** tira ouro de quem está por perto |
+| 🌿 Herborista | Resiste melhor a maldições | **Chá suspeito:** cura uma maldição ou dá Poder |
+| 🛡️ Cavaleira ou Cavaleiro | Perde menos níveis nas derrotas | **Juramento:** ajuda com mais Poder e sem risco |
+| 🪕 Barda ou Bardo | Ajuda de mais longe | **Refrão:** dá Poder a um dos lados da luta dos outros |
+| 🍺 Freira ou Monge | As bênçãos duram mais | **Gole de coragem:** rola de novo um dado ruim |
+
+<img src="docs/classes.webp" alt="Página Classes do guia Como jogar, com o talento e o truque de cada aventureiro" width="100%">
 
 ## 💀 Quem mora lá embaixo
 
@@ -142,6 +157,21 @@ Nem todo mundo lá embaixo é monstro. Cada partida esconde três moradores, e c
 ---
 
 ## 📋 O que mudou
+
+### 0.11.0: Cada um com o seu ofício
+
+*30/12/2026*
+
+- 🛠️ **Seis classes:** cada aventureiro agora tem um ofício, com um talento que vale sempre e um truque para a hora certa. O truque descansa alguns turnos e volta.
+- 🔨 **Ferreiros e ladrões:** a arma de Brasa vale mais, e o que sobra na mão pode ir para a forja. Corvo escapa melhor e tira ouro de quem estiver perto. Ele chama de Mão leve.
+- 🌿 **Herboristas e cavaleiros:** Urtiga resiste a maldições, cura as dos outros e bebe o próprio chá. Lata perde menos nas derrotas e jura proteger quem ajuda.
+- 🪕 **Bardos e monges:** Pipa ajuda de mais longe e canta para um dos lados da luta alheia. Barril toma um gole e rola de novo o dado que falhou.
+- ☠️ **Névoa de baixo para cima:** ela agora sobe uma fileira de salas por vez, a partir da entrada, e não cerca mais ninguém pelos lados. De qualquer sala, a fileira de cima fica a até 2 portas.
+- ❤️ **Nem o Coração escapa:** a fileira do alto também fecha. Se a névoa levar todos, vence quem tinha o maior nível entre os últimos de pé.
+- 🎲 **Abyssal imprevisível:** lá, cada avanço da névoa é sorteado, de 1 a 3 rodadas.
+- 🌑 **Escuridão mais cedo nas jornadas:** rodada 13 em Umbra e 17 em Penumbra e Abyssal.
+- 📜 **Papiros de mais longe:** alcançam até 2 salas, a mesma distância da ajuda. Se não der para usar, a mesa explica por quê.
+- 📖 **Classes nos guias:** uma página no Como jogar, e os termos novos no Glossário.
 
 ### 0.10.0: Tem gente morando aqui
 
