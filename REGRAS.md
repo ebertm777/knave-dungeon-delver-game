@@ -1,6 +1,6 @@
 # Regras do Knave Dungeon Delver
 
-Versão 0.9.1. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
+Versão 0.10.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
 
 ## 1. Objetivo
 
@@ -70,6 +70,7 @@ Escolha uma sala ligada à sua. Uma sala nova é sorteada na hora:
 - Sala vazia pode ganhar algo novo depois de 2 rodadas, se ninguém estiver nela.
 - Monstro que não foi vencido continua na sala.
 - Além do conteúdo, a sala nova pode trazer uma bênção ou uma maldição (seção 9).
+- Três salas escondem um achado, e outras três, um morador. Quando um deles aparece, substitui tudo isso (seção 10.5).
 
 ### 5.3 Compre cartas
 
@@ -87,7 +88,7 @@ Você vê o Poder do monstro, a dificuldade da fuga e o prêmio antes de escolhe
 
 ### 6.2 Interferência
 
-- Todos podem jogar cartas, de qualquer lugar do mapa, até **2 por pessoa em cada luta**. Quem luta também pode.
+- Todos podem jogar cartas, de qualquer lugar do mapa, até **2 por pessoa em cada luta** (3 com o Escaravelho de Khepri). Quem luta também pode.
 - **Truques de Poder** somam ao lado que você escolher. **Truques de fuga** mudam a rolagem.
 - **Monstros da mão** só podem ser soltos por quem está fora da luta. Somam Poder, tesouros e ouro, mas não níveis.
 - Cada carta jogada faz todos decidirem de novo. O tempo recomeça, até 5 vezes.
@@ -199,6 +200,40 @@ Só existe na Jornada até Abyssal. É o monstro mais forte do jogo e o único q
 
 Bletzanar guarda um segredo. Este documento também.
 
+### 10.5 Achados e moradores
+
+Em todos os modos, a masmorra esconde três achados e três moradores, cada um numa sala sorteada no começo da partida, nunca a entrada.
+
+| Achado | Chance | Quem ele revela |
+| :-- | :-- | :-- |
+| Sutiã da Súcubo | 45% | A Súcubo |
+| Gibão Fedido | 30% | O Ferreiro Perdido |
+| Miniatura de Você Mesmo(?) | 30% | O Espelho que Pisca de Volta |
+
+- O achado e o seu morador ficam em salas separadas, a uma distância de 3 a 5 portas sempre que o mapa permite. É o tempo que os outros têm para ir atrás.
+- A chance é testada **a cada vez que alguém entra** na sala do achado. **Encontrou:** a sala não tem monstro, tesouro, bênção nem maldição, e a vez termina. **Não encontrou:** a sala segue como qualquer outra, sem aviso, e o achado continua lá.
+- O achado vale na hora e não vai para a mão. Cada um só pode ser encontrado uma vez por partida.
+- O morador aparece no mapa **só de quem achou**, e não sai da sua sala. Os outros leem no log apenas que essa pessoa encontrou a localização de um indivíduo.
+- **Quem achou** e entra na sala do morador o encontra com certeza. **Quem não achou** pode esbarrar nele, com metade da chance do achado (22,5% para a Súcubo, 15% para os outros), a cada vez que entra. Sem sorte, a sala segue como qualquer outra.
+- Na sala em que o morador aparece só há ele. Se havia um monstro, foi embora.
+- Durante a visita, **todos veem o morador no mapa**, mas só quem o encontrou escolhe. São 30 segundos; quem não escolhe perde a chance.
+- Com escolha ou sem ela, o morador vai embora para o resto da partida, e a sala volta a ser comum. Se o achado dele ainda estava escondido, some junto.
+- **Bletzanar vem primeiro.** Se ele estiver na sala de um achado ou de um morador, quem entra luta com ele. Depois da vitória, sair e entrar de novo dá outra chance.
+- Com névoa, os moradores ficam na metade da masmorra que fecha por último. Se a névoa já tiver tomado a sala de um deles quando o achado aparece, ele estará em outra. Depois de revelado, some do mapa se a névoa fechar a sala dele.
+
+**A Súcubo** oferece os três itens infernais (seção 13.5), e você fica com um.
+
+**O Ferreiro Perdido** põe na bancada quatro itens diferentes, tirados dos que ainda estão no baralho e no fundo da masmorra, e você fica com um. Os outros voltam.
+
+| Peça | Comum | Raro | Lendário |
+| :-- | :-- | :-- | :-- |
+| 1ª | 92% | 6% | 2% |
+| 2ª | 82% | 14% | 4% |
+| 3ª | não sai | 92% | 8% |
+| 4ª | não sai | 84% | 16% |
+
+**O Espelho que Pisca de Volta** soma 1 a dois status diferentes, entre Força, Inteligência, Agilidade e Fuga. Vale até o fim da partida.
+
 ## 11. Raridade dos itens
 
 | De onde vem | Chance de o item ser raro | Chance de lendário por vitória |
@@ -206,10 +241,10 @@ Bletzanar guarda um segredo. Este documento também.
 | Mão inicial e compras | 5% | não sai |
 | Salas de entrada: o começo | 10% | não sai |
 | Salas de entrada: o meio | 35% | não sai |
-| Salas de entrada: o fundo | 65% | 50% |
-| Umbra | 75% | 60% |
-| Penumbra | 85% | 70% |
-| Abyssal | 95% | 80% |
+| Salas de entrada: o fundo | 65% | 40% |
+| Umbra | 75% | 50% |
+| Penumbra | 85% | 60% |
+| Abyssal | 95% | 70% |
 
 - Vale a força do monstro, não a sala onde ele está. Na sala do tesouro, vale a profundidade dela.
 - Existe **um de cada lendário por partida**. Ele ocupa o lugar de um tesouro, e a mesa inteira fica sabendo.
@@ -226,6 +261,7 @@ Bletzanar guarda um segredo. Este documento também.
 | Negociar | 60 s | Volta à decisão, sem ajuda |
 | Interferir | 30 s | Resolve a luta |
 | Honrar ou trair | 30 s | Paga, sem marca |
+| Escolher diante de um morador | 30 s | O morador vai embora |
 | Descartar | 50 s | Descarta as cartas de menor valor |
 
 - **O tempo para enquanto há avisos no meio da tela**, em todas as etapas e para todos. A etapa continua com o que faltava.
@@ -235,7 +271,7 @@ Bletzanar guarda um segredo. Este documento também.
 
 ## 13. Cartas
 
-São 26 monstros, 70 itens, 10 truques e 9 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 8 de cada truque (5 do Pacto de Rodapé) e 5 de cada monstro do começo e do meio. Lendários e papiros ficam fora dele.
+São 35 monstros, 91 itens, 10 truques e 9 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 10 de cada truque (6 do Pacto de Rodapé) e 5 de cada monstro do começo e do meio. Lendários, infernais e papiros ficam fora dele.
 
 ### 13.1 Monstros
 
@@ -247,24 +283,33 @@ São 26 monstros, 70 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Coveiro Ansioso | Salas de entrada: o começo | 5 | 12 | 1 | 2 | 2 | — |
 | Viúva do Poço | Salas de entrada: o começo | 6 | 13 | 1 | 2 | 3 | Agilidade 3: -2 de Poder |
 | Cobra de Bota | Salas de entrada: o começo | 5 | 14 | 1 | 2 | 2 | Agilidade 3: -3 de Poder |
+| Balde Sem Fundo | Salas de entrada: o começo | 3 | 9 | 1 | 1 | 1 | Inteligência 3: -2 de Poder |
+| Goblin Espalha-Lixo | Salas de entrada: o começo | 4 | 11 | 1 | 1 | 3 | — |
 | Banquete Faminto | Salas de entrada: o meio | 10 | 12 | 2 | 2 | 3 | — |
 | Cobrador de Almas | Salas de entrada: o meio | 11 | 15 | 2 | 2 | 5 | — |
 | Cavaleiro sem Causa | Salas de entrada: o meio | 12 | 14 | 2 | 2 | 4 | Agilidade 4: -3 de Poder |
 | Carrasco Míope | Salas de entrada: o meio | 13 | 13 | 2 | 3 | 4 | — |
 | Golem de Lápides | Salas de entrada: o meio | 15 | 11 | 2 | 3 | 4 | Inteligência 4: -4 de Poder |
+| Baú Mímico Vegano | Salas de entrada: o meio | 11 | 10 | 2 | 3 | 3 | — |
+| O Doutor da Praga | Salas de entrada: o meio | 14 | 14 | 2 | 3 | 5 | Inteligência 4: -4 de Poder |
 | Bispo dos Vermes | Salas de entrada: o fundo | 21 | 15 | 2 | 3 | 6 | Inteligência 4: -3 de Poder |
 | Mãe do Escuro | Salas de entrada: o fundo | 22 | 18 | 2 | 3 | 6 | — |
 | Dragão em Luto | Salas de entrada: o fundo | 24 | 17 | 2 | 4 | 8 | — |
 | Rei Que Não Morreu | Salas de entrada: o fundo | 26 | 16 | 2 | 4 | 10 | Força 4: -4 de Poder |
+| Mula sem Cabeça com Cabeça | Salas de entrada: o fundo | 23 | 18 | 2 | 3 | 7 | Agilidade 4: -4 de Poder |
 | Relojoeiro Cego | Umbra | 30 | 15 | 3 | 3 | 9 | Agilidade 4: -4 de Poder |
 | Coral dos Enforcados | Umbra | 32 | 14 | 3 | 3 | 9 | — |
 | Ama de Leite Negro | Umbra | 34 | 16 | 3 | 4 | 10 | Inteligência 4: -5 de Poder |
+| O Faraó Fugido | Umbra | 31 | 13 | 3 | 4 | 11 | Força 4: -4 de Poder |
+| O Conselho Fantasma | Umbra | 33 | 15 | 3 | 4 | 9 | Inteligência 4: -5 de Poder |
 | Arauto sem Boca | Penumbra | 36 | 17 | 4 | 4 | 11 | — |
 | Colecionador de Rostos | Penumbra | 38 | 16 | 4 | 4 | 12 | Força 4: -5 de Poder |
 | Anjo do Elmo Maldito | Penumbra | 40 | 17 | 4 | 4 | 13 | Inteligência 4: -6 de Poder |
 | Parteira do Fim | Penumbra | 42 | 17 | 4 | 4 | 14 | Agilidade 4: -6 de Poder |
+| Entidade Jacaré | Penumbra | 39 | 18 | 4 | 4 | 13 | Força 4: -5 de Poder |
 | O Olho Que Reza | Abyssal | 45 | 18 | 5 | 4 | 15 | Inteligência 4: -6 de Poder |
 | Catedral Ambulante | Abyssal | 48 | 15 | 5 | 5 | 16 | — |
+| O Portal das Dimensões | Abyssal | 50 | 16 | 5 | 5 | 18 | Agilidade 4: -7 de Poder |
 | O Primeiro Morto | Abyssal | 52 | 18 | 5 | 5 | 20 | Força 4: -7 de Poder |
 | Bletzanar, o Aprisionador | Anda da sala 50 em diante | 60 | 16 | 6 | 5 | 25 | — |
 
@@ -300,6 +345,12 @@ São 26 monstros, 70 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Toga Manchada do Olimpo | Corpo | +1 | +1 Agilidade | — | 4 |
 | Galochas de Deméter | Pés | +1 | +1 Força | — | 4 |
 | Azeitona de Atena | Amuleto | +1 | +2 Fuga | — | 4 |
+| Pena de Maat | Arma | +1 | +1 Inteligência | — | 4 |
+| Vaso Canopo de Hapi | Mão livre | +1 | +2 Fuga | — | 4 |
+| Peruca de Hátor | Cabeça | +1 | +2 Fuga | — | 4 |
+| Faixas de Osíris | Corpo | +1 | +1 Inteligência | — | 4 |
+| Alpargatas de Bés | Pés | +1 | +2 Fuga | — | 4 |
+| Olho Roxo de Hórus | Amuleto | 0 | +1 Inteligência, +1 Agilidade | — | 4 |
 
 ### 13.3 Itens raros
 
@@ -329,6 +380,12 @@ São 26 monstros, 70 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Escamas de Poseidon | Corpo | +4 | +1 Agilidade | Agilidade 3 | 6 |
 | Pantufas de Héstia | Pés | +3 | +1 Inteligência | Inteligência 3 | 5 |
 | Romã de Perséfone | Amuleto | +2 | +1 Agilidade | — | 6 |
+| Lança de Set | Arma | +4 | +1 Força | Força 3 | 6 |
+| Escudo de Neit | Mão livre | +3 | +1 Força | Força 3 | 5 |
+| Lua de Khonsu | Cabeça | +3 | +1 Inteligência | Inteligência 3 | 6 |
+| Couro de Sobek | Corpo | +4 | +2 Fuga | Agilidade 3 | 6 |
+| Sandálias de Ísis | Pés | +3 | +1 Agilidade | Agilidade 3 | 6 |
+| Lágrima de Néftis | Amuleto | +2 | +1 Força | — | 6 |
 
 ### 13.4 Itens lendários
 
@@ -352,6 +409,12 @@ São 26 monstros, 70 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Couraça de Hefesto | Corpo | +5 | — | Força 3 | 8 | Itens que você vende rendem +2 de ouro |
 | Sandálias de Hermes | Pés | +2 | +1 Fuga | Agilidade 3 | 8 | +1 carta no fim da sua vez |
 | Cinto de Afrodite | Amuleto | +3 | — | Inteligência 3 | 8 | Qualquer um pode ajudar você, de onde estiver |
+| Khopesh de Sekhmet | Arma | +5 | — | Força 4 | 8 | +3 Poder na sua luta contra monstro de Poder 20 ou mais |
+| Livro de Thot | Mão livre | +3 | — | Inteligência 3 | 8 | A fraqueza do monstro sempre vale nas suas lutas |
+| Máscara de Anúbis | Cabeça | +4 | — | Força 3 | 8 | Honrar ou trair dá as duas marcas |
+| Peitoral de Rá | Corpo | +5 | — | Agilidade 3 | 8 | +2 de ouro no começo da sua vez |
+| Patas de Bastet | Pés | +2 | +2 Fuga | Agilidade 3 | 8 | Armadilhas sobem 1 nível em vez de tirar |
+| Escaravelho de Khepri | Amuleto | +3 | — | Agilidade 3 | 8 | Você pode jogar +1 carta em cada luta |
 
 - **Porta do Inferno:** a metade é arredondada para cima.
 - **Coroa do Rei Que Não Morreu:** numa derrota, você fica no nível -6. Na névoa, vai para a sala vizinha que fecha por último.
@@ -365,8 +428,28 @@ São 26 monstros, 70 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 - **Couraça de Hefesto:** não vale para vender a própria couraça.
 - **Sandálias de Hermes:** são 2 cartas se houve luta e 3 se não houve.
 - **Cinto de Afrodite:** vale para as lutas da sua vez. Quem ajuda não sai do lugar.
+- **Khopesh de Sekhmet:** vale nas lutas da sua vez, com ou sem ajuda. Conta o Poder escrito no monstro, sem fraqueza nem cartas, e basta um monstro desse tamanho na luta.
+- **Livro de Thot:** dispensa o status que a fraqueza pede. Vale também quando você ajuda. Monstro sem fraqueza continua sem ela.
+- **Máscara de Anúbis:** você ganha uma marca de Honra e uma de Desonra, e o acordo segue o que escolheu. Se o tempo acabar, não há marca.
+- **Peitoral de Rá:** o ouro chega quando a sua vez começa, antes de se preparar.
+- **Patas de Bastet:** nenhuma armadilha pega você. O nível não pode ser o último.
+- **Escaravelho de Khepri:** são 3 cartas por luta, sua ou dos outros. Na Escuridão, quem está fora da luta continua sem jogar.
 
-### 13.5 Truques
+### 13.5 Itens infernais
+
+Só a Súcubo tem. Vendidos ou descartados, somem da partida.
+
+| Item | Espaço | Poder | Bônus | Exige | Valor | Efeito |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| Manto da Queda Macia | Corpo | +3 | +1 Força, +1 Fuga, -1 Inteligência | — | 5 | Derrota de 4 ou mais níveis custa só 2 |
+| Aliança do Para Sempre | Amuleto | +1 | +1 Inteligência, +1 Fuga, -1 Força | — | 5 | Bênçãos e maldições que você recebe duram o dobro |
+| Luva da Segunda Intenção | Mão livre | +2 | +2 Fuga, -1 Força, -1 Inteligência | — | 5 | Cartas de Poder que você joga valem +1 |
+
+- **Manto da Queda Macia:** derrotas de 1 a 3 níveis custam o de sempre. Com a Porta do Inferno, vale o que custar menos.
+- **Aliança do Para Sempre:** conta quem a veste na hora em que a bênção ou a maldição chega. Ouro e níveis continuam definitivos.
+- **Luva da Segunda Intenção:** vale para os dois lados e em qualquer luta. Contra quem usa a Égide de Atena, o bônus entra antes da metade.
+
+### 13.6 Truques
 
 | Truque | Efeito |
 | :-- | :-- |
@@ -381,7 +464,7 @@ São 26 monstros, 70 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Pacto de Rodapé | +1 nível, menos o último |
 | Elogio Fúnebre Antecipado | +4 de Poder a um dos lados |
 
-### 13.6 Bênçãos
+### 13.7 Bênçãos
 
 A chance é a de sair esta, quando vem uma bênção.
 
@@ -399,7 +482,7 @@ A chance é a de sair esta, quando vem uma bênção.
 | Bênção do Degrau | +1 nível | 10% |
 | Bênção da Ascensão | +2 níveis | 5% |
 
-### 13.7 Maldições e papiros
+### 13.8 Maldições e papiros
 
 Cada maldição tem um papiro com o mesmo efeito, e todos os papiros têm a mesma chance de sair. A chance da tabela vale para as portas.
 

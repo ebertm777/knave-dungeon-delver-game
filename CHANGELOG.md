@@ -2,6 +2,21 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.10.0: Tem gente morando aqui
+
+*30/12/2026*
+
+- 🚪 **Três moradores:** a Súcubo, o Ferreiro Perdido e o Espelho que Pisca de Volta não querem briga. Ache o objeto que cada um perdeu, e ele aparece no mapa, só para você. Quem chega leva um presente, e o morador vai embora.
+- 🔥 **Três itens infernais:** só a Súcubo tem. Os três ajudam e os três cobram.
+- 👹 **9 monstros novos:** do Balde Sem Fundo ao Portal das Dimensões, em todas as regiões. O Baú Mímico Vegano jura que não come gente. A Mula sem Cabeça veio com cabeça.
+- 🏺 **Relíquias do Egito:** 18 itens dos deuses, um de cada raridade para cada parte do corpo. Contando os infernais, agora são 91.
+- 👑 **Seis lendários do Egito:** o Khopesh de Sekhmet prefere monstro grande, e o Peitoral de Rá paga por turno. Os outros quatro você descobre.
+- 💎 **Lendários um pouco mais raros:** a chance nos baús caiu 10 pontos em cada região. Agora vai de 40% a 70%.
+- 🎵 **Músicas de luta novas:** a batalha comum ficou menos exagerada, e Bletzanar ganhou um tema só dele. Corra no ritmo.
+- ✊ **Armas na mão, enfim:** elas agora passam na frente do braço, com os dedos fechados no cabo. Obrigado a quem avisou.
+- 📖 **Moradores nos guias:** uma página no Como jogar e outra no Glossário, com o desenho de cada um.
+- 🪦 **Sobre:** na tela inicial, o que é o jogo, como ele se mantém e quem o criou.
+
 ## 0.9.1: Uma moeda para as tochas
 
 *29/12/2026*

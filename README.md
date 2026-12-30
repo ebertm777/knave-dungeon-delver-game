@@ -16,7 +16,7 @@ Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 <br>
 
 ![2 a 6 jogadores](https://img.shields.io/badge/2%20a%206-jogadores-ea7a2f?style=flat-square&labelColor=1d1109)
-![114 cartas](https://img.shields.io/badge/114-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
+![144 cartas](https://img.shields.io/badge/144-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
 ![15 a 55 minutos](https://img.shields.io/badge/15%20a%2055-minutos-5fae57?style=flat-square&labelColor=1d1109)
 ![grátis sem cadastro](https://img.shields.io/badge/gr%C3%A1tis-sem%20cadastro-cf4d4d?style=flat-square&labelColor=1d1109)
 
@@ -46,7 +46,7 @@ Perdeu? Você cai tantos níveis quanto a diferença de Poder. No Clássico, as 
 
 <img src="docs/como-jogar.webp" alt="Página do guia Como jogar sobre bênçãos e maldições: o mapa em miniatura, a legenda que o explica e as regras embaixo" width="100%">
 
-O **Como jogar** tem 12 demonstrações animadas, da primeira porta à traição. Também dá para consultar símbolos, monstros, itens, truques, bênçãos, maldições e papiros, até no meio da partida.
+O **Como jogar** tem 12 demonstrações animadas, da primeira porta à traição. Também dá para consultar símbolos, moradores, monstros, itens, truques, bênçãos, maldições e papiros, até no meio da partida.
 
 Prefere ler tudo de uma vez? As [regras completas](REGRAS.md) têm cada número e cada carta.
 
@@ -108,6 +108,23 @@ Só o visual muda. A mesa não repete aventureiro, nem em versões diferentes.
 - **Cavaleiro sem Causa:** perdeu a cabeça, a honra e o cavalo. Sente falta do cavalo.
 - **Dragão em Luto:** comeu o último amigo. Só se arrepende do tempero.
 
+## 🚪 Quem não quer briga
+
+Nem todo mundo lá embaixo é monstro. Cada partida esconde três moradores, e cada um perdeu alguma coisa pelo caminho. **Ache o objeto, e o dono aparece no mapa, só para você.** Quem não achou ainda pode esbarrar nele por sorte. Cada morador recebe uma pessoa por partida e vai embora.
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="docs/sucubo.webp" alt="A Súcubo: chifres curvos, asas de morcego, cauda e uma chama na mão, ao lado do sutiã com asinhas que ela perdeu" width="100%"></td>
+    <td width="33%" valign="top"><img src="docs/ferreiro.webp" alt="O Ferreiro Perdido: barba cinza, martelo e um mapa de cabeça para baixo, ao lado do seu gibão fedido" width="100%"></td>
+    <td width="33%" valign="top"><img src="docs/espelho.webp" alt="O Espelho que Pisca de Volta: um espelho de pé, com rosto e um sorriso largo, ao lado de uma miniatura de madeira mal esculpida" width="100%"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>A Súcubo</b><br>Perdeu uma peça de roupa e finge que foi de propósito.<br><br>🎁 Oferece três itens que só ela tem. Você fica com um.<br>🔎 Procure o <b>Sutiã da Súcubo</b>.</td>
+    <td valign="top"><b>O Ferreiro Perdido</b><br>Saiu para comprar carvão há onze anos. Não aceita perguntar o caminho.<br><br>🔨 Põe quatro peças na bancada, às vezes uma lendária. Você leva uma.<br>🔎 Siga o cheiro do <b>Gibão Fedido</b>.</td>
+    <td valign="top"><b>O Espelho que Pisca de Volta</b><br>Mostra você como é. Com um pequeno atraso.<br><br>✨ Aumenta dois status seus até o fim da partida.<br>🔎 Procure a <b>Miniatura de Você Mesmo(?)</b>.</td>
+  </tr>
+</table>
+
 ## 🌐 Online com os amigos
 
 <img src="docs/celular.webp" alt="O jogo no celular, com a masmorra em cima e, embaixo, a pergunta: quer se meter na luta?" width="250" align="right">
@@ -125,6 +142,21 @@ Só o visual muda. A mesa não repete aventureiro, nem em versões diferentes.
 ---
 
 ## 📋 O que mudou
+
+### 0.10.0: Tem gente morando aqui
+
+*30/12/2026*
+
+- 🚪 **Três moradores:** a Súcubo, o Ferreiro Perdido e o Espelho que Pisca de Volta não querem briga. Ache o objeto que cada um perdeu, e ele aparece no mapa, só para você. Quem chega leva um presente, e o morador vai embora.
+- 🔥 **Três itens infernais:** só a Súcubo tem. Os três ajudam e os três cobram.
+- 👹 **9 monstros novos:** do Balde Sem Fundo ao Portal das Dimensões, em todas as regiões. O Baú Mímico Vegano jura que não come gente. A Mula sem Cabeça veio com cabeça.
+- 🏺 **Relíquias do Egito:** 18 itens dos deuses, um de cada raridade para cada parte do corpo. Contando os infernais, agora são 91.
+- 👑 **Seis lendários do Egito:** o Khopesh de Sekhmet prefere monstro grande, e o Peitoral de Rá paga por turno. Os outros quatro você descobre.
+- 💎 **Lendários um pouco mais raros:** a chance nos baús caiu 10 pontos em cada região. Agora vai de 40% a 70%.
+- 🎵 **Músicas de luta novas:** a batalha comum ficou menos exagerada, e Bletzanar ganhou um tema só dele. Corra no ritmo.
+- ✊ **Armas na mão, enfim:** elas agora passam na frente do braço, com os dedos fechados no cabo. Obrigado a quem avisou.
+- 📖 **Moradores nos guias:** uma página no Como jogar e outra no Glossário, com o desenho de cada um.
+- 🪦 **Sobre:** na tela inicial, o que é o jogo, como ele se mantém e quem o criou.
 
 ### 0.9.1: Uma moeda para as tochas
 
@@ -279,6 +311,6 @@ Só o visual muda. A mesa não repete aventureiro, nem em versões diferentes.
 
 Algo travou ou uma regra confundiu? [Conte aqui](https://github.com/ebertm777/knave-dungeon-delver-game/issues).
 
-<sub>O código do jogo é fechado. Este repositório é só a página de apresentação.<br>Idealizado por <b>Eber Macedo</b>.<br>© 2026 Knave Dungeon Delver. Todos os direitos reservados.</sub>
+<sub>O código do jogo é fechado. Este repositório é só a página de apresentação.<br>Criado por <b>Eber T. Macedo</b>.<br>© 2026 Knave Dungeon Delver. Todos os direitos reservados.</sub>
 
 </div>
