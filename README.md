@@ -158,6 +158,12 @@ Nem todo mundo lá embaixo é monstro. Cada partida esconde três moradores, e c
 
 ## 📋 O que mudou
 
+### 0.12.1: Cada coisa na sua moldura
+
+*30/12/2026*
+
+- 🖼️ **Janelas que se comportam:** no Sobre, no Pix e na escolha do modo, o texto agora rola dentro da moldura, sem passar por cima dela. No Sobre, o título e o botão Fechar ficam sempre à vista.
+
 ### 0.12.0: O armário da Súcubo
 
 *30/12/2026*

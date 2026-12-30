@@ -1,6 +1,6 @@
 # Regras do Knave Dungeon Delver
 
-Versão 0.12.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
+Versão 0.12.1. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
 
 ## 1. Objetivo
 
