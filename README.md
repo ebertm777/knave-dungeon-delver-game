@@ -175,6 +175,12 @@ Nem todo mundo lá embaixo é monstro. Cada partida esconde três moradores, e c
 
 ## 📋 O que mudou
 
+### 0.14.1: Sem riscos
+
+*31/12/2026*
+
+- 🎨 **Rivais mais limpos:** saiu a linha que passava na frente dos rivais de Penumbra e de Abyssal. A coroa fica. Eles fizeram questão.
+
 ### 0.14.0: Nada pessoal, é profissional
 
 *31/12/2026*

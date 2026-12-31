@@ -2,6 +2,12 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.14.1: Sem riscos
+
+*31/12/2026*
+
+- 🎨 **Rivais mais limpos:** saiu a linha que passava na frente dos rivais de Penumbra e de Abyssal. A coroa fica. Eles fizeram questão.
+
 ## 0.14.0: Nada pessoal, é profissional
 
 *31/12/2026*
