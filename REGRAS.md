@@ -1,6 +1,6 @@
 # Regras do Knave Dungeon Delver
 
-Versão 0.14.1. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
+Versão 0.15.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
 
 ## 1. Objetivo
 
@@ -274,6 +274,24 @@ Em todos os modos, a masmorra esconde três achados e três moradores, cada um n
 
 No conjunto, 35% das visitas têm ao menos uma peça lendária na bancada, enquanto houver lendários no fundo da masmorra.
 
+#### A Fada do Equilíbrio e o Gênio do Desejo Único
+
+Os dois ajudam quem ficou para trás. Não moram em sala nenhuma e valem em todos os modos: vêm até quem está **5 níveis ou mais abaixo do maior nível entre os vivos**.
+
+| Quem | Objeto | Achar o objeto | Encontro por acaso |
+| :-- | :-- | :-- | :-- |
+| A Fada do Equilíbrio | Sino de Plástico | 25% | 25% |
+| O Gênio do Desejo Único | Lâmpada do Gênio | 20% | não acontece |
+
+- As chances são testadas **a cada sala em que a pessoa entra**, primeiro a do Gênio e depois as da Fada. Só um deles vem por vez.
+- Achar o objeto traz o dono na hora, para a mesma sala. Ela fica só com ele: se havia um monstro, foi embora.
+- A mesa toda vê quem apareceu, mas só quem o encontrou escolhe: aceitar ou recusar, em 20 segundos. O jogo não diz antes o que a ajuda faz.
+- **A bênção da Fada** sobe na hora metade da distância até o maior nível, arredondada para cima. Quem está no nível 2, com o líder no 12, vai ao 7.
+- **O desejo do Gênio** faz o mesmo e dá 1 item: 85% de chance de ser raro, 15% de ser lendário, enquanto houver.
+- A ajuda não dá o último nível.
+- Cada um vem **no máximo uma vez por partida para a mesma pessoa**. Recusar, ou deixar o tempo passar, não dá nada e conta como a vez. As outras pessoas ainda podem encontrá-lo.
+- Bletzanar e o morador que a pessoa procurava vêm primeiro.
+
 **O Espelho que Pisca de Volta** soma 1 a dois status diferentes, entre Força, Inteligência, Agilidade e Fuga. Vale até o fim da partida.
 
 ### 10.6 Rivais
@@ -332,7 +350,7 @@ Os seis valem o mesmo em cada profundidade:
 | Negociar | 60 s | Volta à decisão, sem ajuda |
 | Interferir | 30 s | Resolve a luta |
 | Honrar ou trair | 30 s | Paga, sem marca |
-| Escolher diante de um morador | 30 s | O morador vai embora |
+| Escolher diante de um morador | 30 s (20 s com a Fada ou o Gênio) | O morador vai embora |
 | Gole de coragem | 20 s | Fica com o dado que saiu |
 | Descartar | 50 s | Descarta as cartas de menor valor |
 

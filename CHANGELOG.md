@@ -2,6 +2,16 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.15.0: Pegar ou largar
+
+*31/12/2026*
+
+- ⚖️ **A Fada do Equilíbrio:** não suporta ver ninguém muito para trás. Quem está 5 níveis ou mais atrás do líder pode encontrá-la em qualquer sala, por sorte ou pelo Sino de Plástico. A bênção dela vale na hora.
+- 🪔 **O Gênio do Desejo Único:** eram três desejos, aí veio a agenda. Só aparece para quem ficou para trás e achou a lâmpada dele. Ajuda como a Fada e ainda deixa um item raro ou lendário.
+- ⏳ **Aceitar ou recusar:** são 20 segundos, e cada um vem uma vez por partida para a mesma pessoa. Quem recusa não vê de novo.
+- 🧹 **Luta sem empurra-empurra:** com ajudante e vários monstros, as figuras não passam mais por cima do resultado. Obrigado a quem mandou o print.
+- 📖 **Cinco moradores nos guias:** o Como jogar e o Glossário contam quem são os dois e o que cada um oferece.
+
 ## 0.14.1: Sem riscos
 
 *31/12/2026*

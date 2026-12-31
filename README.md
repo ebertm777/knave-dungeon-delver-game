@@ -157,6 +157,19 @@ Nem todo mundo lá embaixo é monstro. Cada partida esconde três moradores, e c
   </tr>
 </table>
 
+**Ficou muito para trás?** Outros dois não têm endereço: vêm até quem está 5 níveis ou mais atrás de quem lidera, uma vez cada por pessoa.
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/fada.webp" alt="A Fada do Equilíbrio: baixinha, de óculos e coque, com uma balança na mão, ao lado do seu sino de plástico" width="100%"></td>
+    <td width="50%" valign="top"><img src="docs/genio.webp" alt="O Gênio do Desejo Único: roxo, de turbante, saindo da lâmpada com uma prancheta e um relógio de pulso" width="100%"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>A Fada do Equilíbrio</b><br>Não suporta ver uma balança torta. Nem você.<br><br>⚖️ A bênção dela sobe, na hora, metade da distância até o líder.<br>🔎 Toque o <b>Sino de Plástico</b>, ou conte com a sorte.</td>
+    <td valign="top"><b>O Gênio do Desejo Único</b><br>Eram três desejos. Aí veio a agenda.<br><br>🪔 Faz o mesmo que a Fada e ainda dá um item raro ou lendário. É pegar ou largar.<br>🔎 Só vem pela <b>Lâmpada do Gênio</b>.</td>
+  </tr>
+</table>
+
 ## 🌐 Online com os amigos
 
 <img src="docs/celular.webp" alt="O jogo no celular, com a masmorra em cima e, embaixo, a pergunta: quer se meter na luta?" width="250" align="right">
@@ -174,6 +187,16 @@ Nem todo mundo lá embaixo é monstro. Cada partida esconde três moradores, e c
 ---
 
 ## 📋 O que mudou
+
+### 0.15.0: Pegar ou largar
+
+*31/12/2026*
+
+- ⚖️ **A Fada do Equilíbrio:** não suporta ver ninguém muito para trás. Quem está 5 níveis ou mais atrás do líder pode encontrá-la em qualquer sala, por sorte ou pelo Sino de Plástico. A bênção dela vale na hora.
+- 🪔 **O Gênio do Desejo Único:** eram três desejos, aí veio a agenda. Só aparece para quem ficou para trás e achou a lâmpada dele. Ajuda como a Fada e ainda deixa um item raro ou lendário.
+- ⏳ **Aceitar ou recusar:** são 20 segundos, e cada um vem uma vez por partida para a mesma pessoa. Quem recusa não vê de novo.
+- 🧹 **Luta sem empurra-empurra:** com ajudante e vários monstros, as figuras não passam mais por cima do resultado. Obrigado a quem mandou o print.
+- 📖 **Cinco moradores nos guias:** o Como jogar e o Glossário contam quem são os dois e o que cada um oferece.
 
 ### 0.14.1: Sem riscos
 
