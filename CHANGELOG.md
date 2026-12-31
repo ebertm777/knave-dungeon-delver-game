@@ -2,6 +2,15 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.13.0: Um degrau de cada vez
+
+*31/12/2026*
+
+- 🪜 **Descida mais justa:** nas jornadas, o perigo agora cresce aos poucos. Os monstros mais fortes esperam vocês mais para cima, e cada profundidade nova começa pelos mais fracos dela.
+- 💨 **Escapou, passou:** nas jornadas, quem escapa subindo passa pelo monstro e segue dali na próxima vez. Quem perde ainda volta para a sala anterior.
+- 👀 **Visitante perdido:** da rodada 5 em diante, um monstro bem mais fundo pode aparecer onde ninguém o esperava. É raro. Fugir também é um plano.
+- 📖 **Tudo explicado:** o Como jogar, o Glossário e as regras já contam as novidades.
+
 ## 0.12.1: Cada coisa na sua moldura
 
 *30/12/2026*

@@ -1,6 +1,6 @@
 # Regras do Knave Dungeon Delver
 
-Versão 0.12.1. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
+Versão 0.13.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
 
 ## 1. Objetivo
 
@@ -126,7 +126,8 @@ Você vê o Poder do monstro, a dificuldade da fuga e o prêmio antes de escolhe
 Role **D20 + Fuga**. É preciso alcançar o número do monstro, ou o maior deles, se houver vários.
 
 - **Escapou:** volta para a sala anterior, sem perder nada.
-- **Não escapou:** é derrota, e você também volta para a sala anterior.
+- **Escapou subindo, nas jornadas:** passa pelo monstro e fica na sala dele. Na próxima vez, segue por qualquer porta. Subir é ir para uma sala melhor para escapar da névoa: a que fecha depois ou, na mesma fileira, a que fica mais perto da fileira de cima. Não vale contra Bletzanar.
+- **Não escapou:** é derrota, e você volta para a sala anterior.
 
 Se a sala de onde você veio está marcada pela névoa e é pior para escapar dela (fecha antes ou fica mais longe da fileira de cima), você fica na sala do monstro nos dois casos.
 
@@ -186,13 +187,24 @@ As marcas ficam à vista de todos até o fim. Ter **Honra** dá +1 de Força e +
 | Penumbra | 36 a 42 | 4 |
 | Abyssal | 45 a 52 | 5 |
 
-No Clássico, o começo vai até 2 portas da entrada, o meio fica a 3 ou 4, e o fundo, a 5 ou mais. Nas jornadas, as regiões seguem o caminho até o Coração da Masmorra. A profundidade vai de 1 (o começo) a 6 (Abyssal).
+No Clássico, o começo vai até 2 portas da entrada, o meio fica a 3 ou 4, e o fundo, a 5 ou mais. Nas jornadas, as regiões seguem as fileiras, da entrada até o Coração da Masmorra:
+
+| Fileira | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Até Umbra** | começo | começo | meio | meio | meio | fundo | Umbra | — | — |
+| **Até Penumbra** | começo | começo | começo | meio | meio | fundo | Umbra | Umbra | Penumbra |
+| **Até Abyssal** | começo | começo | começo | meio | meio | fundo | Umbra | Penumbra | Abyssal |
+
+A profundidade vai de 1 (o começo) a 6 (Abyssal). Nas jornadas, quando uma profundidade ocupa várias fileiras, a primeira só tem a metade mais fraca dos monstros dela. O começo, onde a partida se inicia, tem todos.
 
 ### 10.2 Rodadas especiais
 
 - **Trégua, rodadas 1 e 2:** ninguém solta monstros na luta dos outros.
 - **Proteção, rodadas 1 a 4:** cada sala só tem monstros da própria profundidade, e a derrota tem os limites da seção 6.5.
-- **Da rodada 5 em diante:** um monstro novo tem 30% de chance de vir de uma profundidade abaixo, até a mais funda do modo.
+- **Da rodada 5 em diante, no Clássico:** um monstro novo tem 30% de chance de vir da profundidade seguinte.
+- **Da rodada 5 em diante, nas jornadas:**
+  - Na última fileira de cada profundidade, um monstro novo tem 30% de chance de vir da seguinte, sempre da metade mais fraca.
+  - **Visitante perdido:** em qualquer fileira, há mais 5% de chance de o monstro vir de uma ou duas profundidades adiante, até a mais funda do modo, e aí pode ser qualquer um.
 - **Escuridão, na rodada indicada pelo modo:** cada vitória vale 1 nível a mais, e só quem está na luta joga cartas nela. Fantasmas continuam assombrando.
 
 ### 10.3 Névoa da morte
