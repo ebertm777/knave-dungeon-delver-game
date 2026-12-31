@@ -28,6 +28,7 @@ Quem cria a sala escolhe o modo e pode trocá-lo até a partida começar. Os tem
 - Todos começam na entrada, no nível 1, sem ouro, com 2 de Força, 2 de Inteligência e 2 de Agilidade.
 - Um D20 decide a ordem: o maior número começa.
 - Cada pessoa recebe 4 cartas. Quem joga na segunda metade da ordem recebe 5.
+- Toda mão inicial tem pelo menos 2 itens e 1 truque, e no máximo 1 monstro. Os itens são de espaços diferentes, e todos já podem ser vestidos.
 
 ### 3.1 Classes
 
@@ -87,7 +88,8 @@ Escolha uma sala ligada à sua. Uma sala nova é sorteada na hora:
 | Fonte | 8% | Sobe 1 nível, menos o último |
 
 - A entrada nunca tem conteúdo.
-- Sala vazia pode ganhar algo novo depois de 2 rodadas, se ninguém estiver nela.
+- Sala vazia pode ganhar algo novo depois de 2 rodadas.
+- **Sala vazia com alguém dentro conta como nova para quem entra**, mesmo que tenha acabado de ser limpa. Assim, quem joga por último não encontra só salas vazias. O que aparecer é só de quem entrou.
 - Monstro que não foi vencido continua na sala.
 - Além do conteúdo, a sala nova pode trazer uma bênção ou uma maldição (seção 9).
 - Três salas escondem um achado, e outras três, um morador. Quando um deles aparece, substitui tudo isso (seção 10.5).
@@ -356,6 +358,7 @@ Os seis valem o mesmo em cada profundidade:
 | Honrar ou trair | 30 s | Paga, sem marca |
 | Escolher diante de um morador | 30 s (20 s com a Fada ou o Gênio) | O morador vai embora |
 | Gole de coragem | 20 s | Fica com o dado que saiu |
+| Ver a fonte, o tesouro ou a armadilha | 4 s | A vez segue; quem achou pode continuar antes |
 | Descartar | 50 s | Descarta as cartas de menor valor |
 
 - **O tempo para enquanto há avisos no meio da tela**, em todas as etapas e para todos. A etapa continua com o que faltava.

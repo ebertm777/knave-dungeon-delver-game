@@ -2,6 +2,15 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.17.0: Ninguém fica com as sobras
+
+*31/12/2026*
+
+- 🚪 **Sala cheia também surpreende:** entrar onde já há alguém agora pode dar em monstro, tesouro, armadilha ou fonte, mesmo que a sala tenha acabado de ser limpa. Quem joga por último não fica mais só com as sobras.
+- ⛲ **Dá tempo de ver:** a fonte duvidosa jorra, o baú abre e a armadilha mostra os espinhos no mapa, por alguns segundos, antes de a vez passar. Com pressa? É só clicar em Continuar.
+- 🎒 **Mão inicial que serve:** todo mundo começa com pelo menos dois itens que já dá para vestir, de partes diferentes do corpo, e um truque. Monstro, no máximo um.
+- 📖 **Regras em dia:** o Como jogar, o Glossário e o documento de regras contam as novidades. Obrigado a quem jogou e avisou.
+
 ## 0.16.0: Seis braços, nenhum mapa
 
 *31/12/2026*
