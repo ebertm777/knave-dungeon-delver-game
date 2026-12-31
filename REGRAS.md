@@ -1,6 +1,6 @@
 # Regras do Knave Dungeon Delver
 
-Versão 0.13.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
+Versão 0.14.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
 
 ## 1. Objetivo
 
@@ -118,6 +118,7 @@ Você vê o Poder do monstro, a dificuldade da fuga e o prêmio antes de escolhe
 
 - **Vence quem tem mais Poder.** Empate é derrota.
 - **Fraqueza:** alguns monstros perdem Poder se alguém na luta tiver o status indicado.
+- **Rixa:** um rival (seção 10.6) tem mais Poder quando a dona da sala é da classe que ele persegue. A classe de quem ajuda não conta.
 - **Vitória:** você ganha os níveis do monstro da sala e os tesouros e o ouro de todos os monstros da luta. Leva também o que um morto tiver deixado ali.
 - **Sem Poder para vencer:** o jogo rola a fuga antes de aplicar a derrota.
 
@@ -141,6 +142,10 @@ Você perde tantos níveis quanto a diferença de Poder, e no mínimo 1. Os limi
 | Rodadas 1 a 4, meio das salas de entrada | 8 níveis |
 | Qualquer rodada, nas jornadas | 4 níveis |
 | Demais casos do Clássico | sem limite |
+
+### 6.6 Segundo fôlego
+
+Depois de **2 lutas suas seguidas sem vencer**, fugindo ou perdendo, você ganha Poder a mais em todas as suas lutas, até vencer uma: **+2** nas salas de entrada, **+3** em Umbra e Penumbra e **+4** em Abyssal. Vale a profundidade da sala da luta. Não conta quando você ajuda alguém. Ajudar também não zera nem aumenta a contagem.
 
 ## 7. Ajuda, Honra e Desonra
 
@@ -271,6 +276,35 @@ No conjunto, 35% das visitas têm ao menos uma peça lendária na bancada, enqua
 
 **O Espelho que Pisca de Volta** soma 1 a dois status diferentes, entre Força, Inteligência, Agilidade e Fuga. Vale até o fim da partida.
 
+### 10.6 Rivais
+
+Cada classe tem um rival, que existe em todas as profundidades. Quando uma sala nova tem monstro, há **15% de chance** de ele ser o rival da classe de quem abriu a porta, na profundidade da sala. Vale em todos os modos e rodadas. As outras regras de sorteio (10.1 e 10.2) valem para os demais 85%.
+
+| Rival | Classe | Fraqueza |
+| :-- | :-- | :-- |
+| Pneu Maligno | Ferreira ou Ferreiro | Agilidade |
+| Guarda da Lei Hipnotizado | Ladra ou Ladrão | Inteligência |
+| Chama Bipolar | Herborista | Agilidade |
+| Ímã Carente | Cavaleira ou Cavaleiro | Força |
+| Vizinho de Baixo | Barda ou Bardo | Inteligência |
+| Barril de Vinho Mofado | Freira ou Monge | Força |
+
+Os seis valem o mesmo em cada profundidade:
+
+| | O começo | O meio | O fundo | Umbra | Penumbra | Abyssal |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| Poder | 5 | 13 | 24 | 33 | 40 | 49 |
+| Rixa | +1 | +2 | +3 | +4 | +5 | +6 |
+| Fuga | 11 | 13 | 16 | 15 | 17 | 17 |
+| Níveis | 1 | 2 | 2 | 3 | 4 | 5 |
+| Tesouros | 2 | 2 | 3 | 4 | 4 | 5 |
+| Ouro | 2 | 4 | 7 | 10 | 13 | 17 |
+
+- **Rixa:** o Poder a mais, só quando a dona da sala é da classe dele. Para os outros, é um monstro comum.
+- **Fraqueza:** status 3 no começo e 4 nas outras profundidades, de quem luta ou de quem ajuda. Tira do rival tanto Poder quanto a rixa daria.
+- **Revanche:** vencer o próprio rival rende 1 tesouro a mais, já contado no prêmio que aparece antes da luta.
+- O rival não vai para o baralho. Se ficar na sala, qualquer um pode enfrentá-lo depois.
+
 ## 11. Raridade dos itens
 
 | De onde vem | Chance de o item ser raro | Chance de lendário por vitória |
@@ -309,7 +343,7 @@ No conjunto, 35% das visitas têm ao menos uma peça lendária na bancada, enqua
 
 ## 13. Cartas
 
-São 35 monstros, 94 itens, 10 truques e 9 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 10 de cada truque (6 do Pacto de Rodapé) e 5 de cada monstro do começo e do meio. Lendários, infernais e papiros ficam fora dele.
+São 39 monstros, 6 rivais, 94 itens, 10 truques e 9 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 10 de cada truque (6 do Pacto de Rodapé) e 5 de cada monstro do começo e do meio. Lendários, infernais e papiros ficam fora dele.
 
 ### 13.1 Monstros
 
@@ -323,6 +357,7 @@ São 35 monstros, 94 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Cobra de Bota | Salas de entrada: o começo | 5 | 14 | 1 | 2 | 2 | Agilidade 3: -3 de Poder |
 | Balde Sem Fundo | Salas de entrada: o começo | 3 | 9 | 1 | 1 | 1 | Inteligência 3: -2 de Poder |
 | Goblin Espalha-Lixo | Salas de entrada: o começo | 4 | 11 | 1 | 1 | 3 | — |
+| Pombo Explosivo | Salas de entrada: o começo | 6 | 12 | 1 | 2 | 3 | — |
 | Banquete Faminto | Salas de entrada: o meio | 10 | 12 | 2 | 2 | 3 | — |
 | Cobrador de Almas | Salas de entrada: o meio | 11 | 15 | 2 | 2 | 5 | — |
 | Cavaleiro sem Causa | Salas de entrada: o meio | 12 | 14 | 2 | 2 | 4 | Agilidade 4: -3 de Poder |
@@ -330,16 +365,19 @@ São 35 monstros, 94 itens, 10 truques e 9 papiros. No baralho há 3 cópias de 
 | Golem de Lápides | Salas de entrada: o meio | 15 | 11 | 2 | 3 | 4 | Inteligência 4: -4 de Poder |
 | Baú Mímico Vegano | Salas de entrada: o meio | 11 | 10 | 2 | 3 | 3 | — |
 | O Doutor da Praga | Salas de entrada: o meio | 14 | 14 | 2 | 3 | 5 | Inteligência 4: -4 de Poder |
+| Corretor de Seguros | Salas de entrada: o meio | 14 | 13 | 2 | 3 | 6 | Inteligência 4: -3 de Poder |
 | Bispo dos Vermes | Salas de entrada: o fundo | 21 | 15 | 2 | 3 | 6 | Inteligência 4: -3 de Poder |
 | Mãe do Escuro | Salas de entrada: o fundo | 22 | 18 | 2 | 3 | 6 | — |
 | Dragão em Luto | Salas de entrada: o fundo | 24 | 17 | 2 | 4 | 8 | — |
 | Rei Que Não Morreu | Salas de entrada: o fundo | 26 | 16 | 2 | 4 | 10 | Força 4: -4 de Poder |
 | Mula sem Cabeça com Cabeça | Salas de entrada: o fundo | 23 | 18 | 2 | 3 | 7 | Agilidade 4: -4 de Poder |
+| O Minotauro | Salas de entrada: o fundo | 25 | 16 | 2 | 4 | 8 | Agilidade 4: -4 de Poder |
 | Relojoeiro Cego | Umbra | 30 | 15 | 3 | 3 | 9 | Agilidade 4: -4 de Poder |
 | Coral dos Enforcados | Umbra | 32 | 14 | 3 | 3 | 9 | — |
 | Ama de Leite Negro | Umbra | 34 | 16 | 3 | 4 | 10 | Inteligência 4: -5 de Poder |
 | O Faraó Fugido | Umbra | 31 | 13 | 3 | 4 | 11 | Força 4: -4 de Poder |
 | O Conselho Fantasma | Umbra | 33 | 15 | 3 | 4 | 9 | Inteligência 4: -5 de Poder |
+| Sereia Reversa | Umbra | 32 | 15 | 3 | 4 | 10 | Força 4: -4 de Poder |
 | Arauto sem Boca | Penumbra | 36 | 17 | 4 | 4 | 11 | — |
 | Colecionador de Rostos | Penumbra | 38 | 16 | 4 | 4 | 12 | Força 4: -5 de Poder |
 | Anjo do Elmo Maldito | Penumbra | 40 | 17 | 4 | 4 | 13 | Inteligência 4: -6 de Poder |

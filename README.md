@@ -16,7 +16,7 @@ Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 <br>
 
 ![2 a 6 jogadores](https://img.shields.io/badge/2%20a%206-jogadores-ea7a2f?style=flat-square&labelColor=1d1109)
-![147 cartas](https://img.shields.io/badge/147-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
+![151 cartas](https://img.shields.io/badge/151-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
 ![15 a 55 minutos](https://img.shields.io/badge/15%20a%2055-minutos-5fae57?style=flat-square&labelColor=1d1109)
 ![grátis sem cadastro](https://img.shields.io/badge/gr%C3%A1tis-sem%20cadastro-cf4d4d?style=flat-square&labelColor=1d1109)
 
@@ -46,7 +46,7 @@ Perdeu? Você cai tantos níveis quanto a diferença de Poder. No Clássico, as 
 
 <img src="docs/como-jogar.webp" alt="Página do guia Como jogar sobre bênçãos e maldições: o mapa em miniatura, a legenda que o explica e as regras embaixo" width="100%">
 
-O **Como jogar** tem 12 demonstrações animadas, da primeira porta à traição. Também dá para consultar símbolos, moradores, monstros, itens, truques, bênçãos, maldições e papiros, até no meio da partida.
+O **Como jogar** tem 12 demonstrações animadas, da primeira porta à traição. Também dá para consultar símbolos, moradores, monstros, rivais, itens, truques, bênçãos, maldições e papiros, até no meio da partida.
 
 Prefere ler tudo de uma vez? As [regras completas](REGRAS.md) têm cada número e cada carta.
 
@@ -123,6 +123,23 @@ Cada aventureiro tem uma classe: um **talento**, que vale sempre, e um **truque 
 - **Cavaleiro sem Causa:** perdeu a cabeça, a honra e o cavalo. Sente falta do cavalo.
 - **Dragão em Luto:** comeu o último amigo. Só se arrepende do tempero.
 
+### E alguém com o seu nome na lista
+
+Cada classe tem um **rival**, que a persegue da entrada até Abyssal, cada vez pior. Contra a classe dele, ele tem **rixa**: luta com mais Poder. Vença, e a **revanche** rende um tesouro a mais.
+
+<img src="docs/rivais.webp" alt="Os seis rivais, como aparecem na entrada e em Abyssal: Pneu Maligno, Guarda da Lei Hipnotizado, Chama Bipolar, Ímã Carente, Vizinho de Baixo e Barril de Vinho Mofado" width="100%">
+
+| Rival | Persegue |
+| :-- | :-- |
+| 🛞 **Pneu Maligno**<br>Já levou muita martelada. Voltou cheio. | Ferreiras e ferreiros |
+| 🌀 **Guarda da Lei Hipnotizado**<br>Esqueceu a lei, o nome e a família. Lembra só de quem procura. | Ladras e ladrões |
+| 🔥 **Chama Bipolar**<br>De manhã, esquenta o chá. À tarde, a casa. | Herboristas |
+| 🧲 **Ímã Carente**<br>Só quer um abraço. De preferência, de armadura. | Cavaleiras e cavaleiros |
+| 🧹 **Vizinho de Baixo**<br>Bate no teto com a vassoura desde 1342. | Bardas e bardos |
+| 🍷 **Barril de Vinho Mofado**<br>Safra ruim. Ressaca excelente. | Freiras e monges |
+
+🌬️ **Está apanhando muito?** Depois de duas lutas seguidas sem vencer, vem o **segundo fôlego**: mais Poder nas suas lutas, até virar o jogo.
+
 ## 🚪 Quem não quer briga
 
 Nem todo mundo lá embaixo é monstro. Cada partida esconde três moradores, e cada um perdeu alguma coisa pelo caminho. **Ache o objeto, e o dono aparece no mapa, só para você.** Quem não achou ainda pode esbarrar nele por sorte. Cada morador recebe uma pessoa por partida e vai embora.
@@ -157,6 +174,16 @@ Nem todo mundo lá embaixo é monstro. Cada partida esconde três moradores, e c
 ---
 
 ## 📋 O que mudou
+
+### 0.14.0: Nada pessoal, é profissional
+
+*31/12/2026*
+
+- 🎯 **Seis rivais:** cada classe agora tem um monstro que a persegue, da entrada até Abyssal, cada vez pior. O Pneu Maligno não perdoa ferreiros, o Ímã Carente só quer abraçar cavaleiros, e o Vizinho de Baixo já ouviu bardo demais.
+- 😤 **Rixa e revanche:** o rival luta melhor contra a classe dele, e mais ainda no fundo. Vencê-lo rende um tesouro a mais.
+- 🌬️ **Segundo fôlego:** duas lutas seguidas sem vencer? Você ganha Poder nas suas lutas até virar o jogo.
+- 👹 **4 monstros novos:** o Pombo Explosivo, o Corretor de Seguros, o Minotauro e a Sereia Reversa. Ela é peixe da cintura para cima.
+- 📖 **Rivais nos guias:** uma página no Como jogar e outra no Glossário, com a história de cada rixa.
 
 ### 0.13.0: Um degrau de cada vez
 

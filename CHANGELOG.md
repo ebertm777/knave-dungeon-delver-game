@@ -2,6 +2,16 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.14.0: Nada pessoal, é profissional
+
+*31/12/2026*
+
+- 🎯 **Seis rivais:** cada classe agora tem um monstro que a persegue, da entrada até Abyssal, cada vez pior. O Pneu Maligno não perdoa ferreiros, o Ímã Carente só quer abraçar cavaleiros, e o Vizinho de Baixo já ouviu bardo demais.
+- 😤 **Rixa e revanche:** o rival luta melhor contra a classe dele, e mais ainda no fundo. Vencê-lo rende um tesouro a mais.
+- 🌬️ **Segundo fôlego:** duas lutas seguidas sem vencer? Você ganha Poder nas suas lutas até virar o jogo.
+- 👹 **4 monstros novos:** o Pombo Explosivo, o Corretor de Seguros, o Minotauro e a Sereia Reversa. Ela é peixe da cintura para cima.
+- 📖 **Rivais nos guias:** uma página no Como jogar e outra no Glossário, com a história de cada rixa.
+
 ## 0.13.0: Um degrau de cada vez
 
 *31/12/2026*
