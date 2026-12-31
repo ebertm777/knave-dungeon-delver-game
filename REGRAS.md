@@ -1,6 +1,6 @@
 # Regras do Knave Dungeon Delver
 
-Versão 0.15.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
+Versão 0.16.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
 
 ## 1. Objetivo
 
@@ -210,6 +210,10 @@ A profundidade vai de 1 (o começo) a 6 (Abyssal). Nas jornadas, quando uma prof
 - **Da rodada 5 em diante, nas jornadas:**
   - Na última fileira de cada profundidade, um monstro novo tem 30% de chance de vir da seguinte, sempre da metade mais fraca.
   - **Visitante perdido:** em qualquer fileira, há mais 5% de chance de o monstro vir de uma ou duas profundidades adiante, até a mais funda do modo, e aí pode ser qualquer um.
+- **Errantes, em qualquer rodada:** quatro monstros têm sorteio próprio, feito quando o monstro da sala não é um rival, e só há um de cada no mapa por vez.
+  - **Gnomo Rouba-Bolsas:** 10% dos monstros novos do meio e do fundo das salas de entrada.
+  - **Gilgamesh:** 20% dos de Penumbra e Abyssal. Tem Poder 40 até a rodada 12 e ganha 2 a cada rodada seguinte, até 58. Quando alguém o encontra, o Poder para de subir. Em Abyssal, vale 5 níveis.
+  - **Cajado Que Geme e Mãe de Muitos:** 15% cada um em Abyssal. Só na Jornada até Abyssal, da rodada 5 em diante, cada um tem 1,5% de chance em qualquer sala mais perto da entrada.
 - **Escuridão, na rodada indicada pelo modo:** cada vitória vale 1 nível a mais, e só quem está na luta joga cartas nela. Fantasmas continuam assombrando.
 
 ### 10.3 Névoa da morte
@@ -361,7 +365,7 @@ Os seis valem o mesmo em cada profundidade:
 
 ## 13. Cartas
 
-São 39 monstros, 6 rivais, 94 itens, 10 truques e 9 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 10 de cada truque (6 do Pacto de Rodapé) e 5 de cada monstro do começo e do meio. Lendários, infernais e papiros ficam fora dele.
+São 43 monstros, 4 deles errantes, 6 rivais, 94 itens, 14 truques e 10 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 7 de cada truque (6 do Pacto de Rodapé) e 5 de cada monstro do começo e do meio. Errantes, lendários, infernais e papiros ficam fora dele.
 
 ### 13.1 Monstros
 
@@ -405,6 +409,10 @@ São 39 monstros, 6 rivais, 94 itens, 10 truques e 9 papiros. No baralho há 3 c
 | Catedral Ambulante | Abyssal | 48 | 15 | 5 | 5 | 16 | — |
 | O Portal das Dimensões | Abyssal | 50 | 16 | 5 | 5 | 18 | Agilidade 4: -7 de Poder |
 | O Primeiro Morto | Abyssal | 52 | 18 | 5 | 5 | 20 | Força 4: -7 de Poder |
+| Gnomo Rouba-Bolsas | Errante: o meio e o fundo | 12 | 15 | 2 | 2 | 9 | Agilidade 4: -4 de Poder |
+| Gilgamesh | Errante: Penumbra e Abyssal | 40 | 16 | 4 | 5 | 16 | Inteligência 4: -6 de Poder |
+| Cajado Que Geme | Errante: Abyssal e acima | 46 | 13 | 5 | 4 | 14 | Força 4: -6 de Poder |
+| Mãe de Muitos | Errante: Abyssal e acima | 51 | 17 | 5 | 5 | 18 | Inteligência 4: -7 de Poder |
 | Bletzanar, o Aprisionador | Anda da sala 50 em diante | 60 | 16 | 6 | 5 | 25 | — |
 
 ### 13.2 Itens comuns
@@ -563,6 +571,10 @@ Só a Súcubo tem, um para cada espaço. Todos ajudam, e todos cobram algo em tr
 | Herança Suspeita | +7 de ouro |
 | Pacto de Rodapé | +1 nível, menos o último |
 | Elogio Fúnebre Antecipado | +4 de Poder a um dos lados |
+| Fundo Falso | Compra 2 cartas. Só na sua preparação |
+| Sabonete Bento | Tira todas as suas maldições. Só na sua preparação |
+| Fofoca de Cripta | A fraqueza de todos os monstros da luta vale, mesmo que ninguém tenha o status. Só se mudar alguma coisa |
+| Gorjeta do Carrasco | +1 tesouro no prêmio, se o dono da sala vencer |
 
 ### 13.7 Bênçãos
 
@@ -575,8 +587,9 @@ A chance é a de sair esta, quando vem uma bênção.
 | Bênção do Gato | +1 de Agilidade | 10% |
 | Bênção do Covarde | +1 de Fuga | 10% |
 | Bênção da Lâmina | +1 de Poder | 10% |
+| Bênção dos Carregadores | +2 de Poder | 5% |
 | Bênção de Todos os Santos | +1 de Força, Inteligência e Agilidade | 5% |
-| Bênção da Esmola | +2 de ouro | 15% |
+| Bênção da Esmola | +2 de ouro | 14% |
 | Bênção da Bolsa Gorda | +4 de ouro | 10% |
 | Bênção do Testamento | +6 de ouro | 5% |
 | Bênção do Degrau | +1 nível | 10% |
@@ -588,12 +601,13 @@ Cada maldição tem um papiro com o mesmo efeito, e todos os papiros têm a mesm
 
 | Maldição | Efeito | Para resistir | Chance |
 | :-- | :-- | :-- | :-- |
-| Maldição do Enfraquecimento | -1 de Força | D20 + Força: 12 | 16% |
-| Maldição da Burrice | -1 de Inteligência | D20 + Inteligência: 12 | 16% |
-| Maldição da Preguiça | -1 de Agilidade | D20 + Agilidade: 12 | 16% |
-| Maldição do Bolso Furado | -2 de ouro | D20 + Inteligência: 11 | 16% |
-| Maldição do Dízimo Atrasado | -4 de ouro | D20 + Inteligência: 12 | 11% |
+| Maldição do Enfraquecimento | -1 de Força | D20 + Força: 12 | 14% |
+| Maldição da Burrice | -1 de Inteligência | D20 + Inteligência: 12 | 14% |
+| Maldição da Preguiça | -1 de Agilidade | D20 + Agilidade: 12 | 14% |
+| Maldição da Lâmina Cega | -2 de Poder | D20 + Força: 13 | 10% |
+| Maldição do Bolso Furado | -2 de ouro | D20 + Inteligência: 11 | 14% |
+| Maldição do Dízimo Atrasado | -4 de ouro | D20 + Inteligência: 12 | 10% |
 | Maldição do Agiota Morto | -6 de ouro | D20 + Inteligência: 13 | 5% |
 | Maldição da Falência | Perde todo o ouro | D20 + Inteligência: 14 | 5% |
-| Maldição do Tropeço | -1 nível | D20 + Força: 12 | 11% |
+| Maldição do Tropeço | -1 nível | D20 + Força: 12 | 10% |
 | Maldição da Queda Livre | -2 níveis | D20 + Força: 14 | 5% |

@@ -16,7 +16,7 @@ Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 <br>
 
 ![2 a 6 jogadores](https://img.shields.io/badge/2%20a%206-jogadores-ea7a2f?style=flat-square&labelColor=1d1109)
-![151 cartas](https://img.shields.io/badge/151-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
+![160 cartas](https://img.shields.io/badge/160-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
 ![15 a 55 minutos](https://img.shields.io/badge/15%20a%2055-minutos-5fae57?style=flat-square&labelColor=1d1109)
 ![grátis sem cadastro](https://img.shields.io/badge/gr%C3%A1tis-sem%20cadastro-cf4d4d?style=flat-square&labelColor=1d1109)
 
@@ -46,7 +46,7 @@ Perdeu? Você cai tantos níveis quanto a diferença de Poder. No Clássico, as 
 
 <img src="docs/como-jogar.webp" alt="Página do guia Como jogar sobre bênçãos e maldições: o mapa em miniatura, a legenda que o explica e as regras embaixo" width="100%">
 
-O **Como jogar** tem 12 demonstrações animadas, da primeira porta à traição. Também dá para consultar símbolos, moradores, monstros, rivais, itens, truques, bênçãos, maldições e papiros, até no meio da partida.
+O **Como jogar** tem 13 demonstrações animadas, da primeira porta à traição. Também dá para consultar símbolos, moradores, monstros, rivais, itens, truques, bênçãos, maldições e papiros, até no meio da partida.
 
 Prefere ler tudo de uma vez? As [regras completas](REGRAS.md) têm cada número e cada carta.
 
@@ -123,6 +123,17 @@ Cada aventureiro tem uma classe: um **talento**, que vale sempre, e um **truque 
 - **Cavaleiro sem Causa:** perdeu a cabeça, a honra e o cavalo. Sente falta do cavalo.
 - **Dragão em Luto:** comeu o último amigo. Só se arrepende do tempero.
 
+### E quem só está de passagem
+
+Os **errantes** não moram em região nenhuma. Dois deles vivem em Abyssal e às vezes sobem para dar uma olhada, e só há um de cada no mapa por vez.
+
+<img src="docs/errantes.webp" alt="Os quatro errantes: a Mãe de Muitos com um rolo de massa, o Cajado Que Geme com a mão nas costas, Gilgamesh com seis braços e seis armas, e o Gnomo Rouba-Bolsas com um saco cheio" width="100%">
+
+- **Mãe de Muitos:** o marido se perdeu na masmorra. Ela está muito irritada, e você serve.
+- **Cajado Que Geme:** são as costas. Séculos apoiando os outros, e ninguém o apoia.
+- **Gilgamesh:** seis braços, seis armas, nenhum mapa. Quanto mais tarde você o encontra, mais forte ele está.
+- **Gnomo Rouba-Bolsas:** devolve a bolsa, se você pedir. O conteúdo é outra conversa.
+
 ### E alguém com o seu nome na lista
 
 Cada classe tem um **rival**, que a persegue da entrada até Abyssal, cada vez pior. Contra a classe dele, ele tem **rixa**: luta com mais Poder. Vença, e a **revanche** rende um tesouro a mais.
@@ -187,6 +198,18 @@ Nem todo mundo lá embaixo é monstro. Cada partida esconde três moradores, e c
 ---
 
 ## 📋 O que mudou
+
+### 0.16.0: Seis braços, nenhum mapa
+
+*31/12/2026*
+
+- 🧭 **Quatro monstros errantes:** não moram em lugar nenhum e aparecem quando querem. A **Mãe de Muitos** procura o marido, e alguém vai pagar por isso. O **Cajado Que Geme** jura que são as costas. O **Gnomo Rouba-Bolsas** devolve a bolsa, sem o conteúdo.
+- ⚔️ **Gilgamesh:** ladrão de armas, seis braços, uma frigideira. Está perdido em Penumbra e em Abyssal, com Poder 40 a 58: quanto mais a partida avança, mais forte ele fica.
+- 🃏 **4 truques novos:** o Fundo Falso compra cartas, o Sabonete Bento lava maldições, a Fofoca de Cripta revela a fraqueza do monstro, e a Gorjeta do Carrasco aumenta o prêmio. O aviso na tela agora diz o que cada truque faz.
+- ✨ **Uma bênção, uma maldição e um papiro:** a Bênção dos Carregadores e a Maldição da Lâmina Cega mexem direto no Poder.
+- 🔍 **Mapa de perto:** aproxime, afaste e arraste a masmorra. Um terceiro botão traz a vista de volta para você.
+- 🪪 **Ficha dos aventureiros:** clique em alguém no mapa para ver nível, classe, status e itens, e com quem cumpriu ou traiu acordos.
+- 📖 **Guias em dia:** o Como jogar ganhou uma demonstração sobre o mapa e as fichas, e o Glossário, os errantes e sete verbetes novos.
 
 ### 0.15.0: Pegar ou largar
 

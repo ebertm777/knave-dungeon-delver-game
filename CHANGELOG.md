@@ -2,6 +2,18 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.16.0: Seis braços, nenhum mapa
+
+*31/12/2026*
+
+- 🧭 **Quatro monstros errantes:** não moram em lugar nenhum e aparecem quando querem. A **Mãe de Muitos** procura o marido, e alguém vai pagar por isso. O **Cajado Que Geme** jura que são as costas. O **Gnomo Rouba-Bolsas** devolve a bolsa, sem o conteúdo.
+- ⚔️ **Gilgamesh:** ladrão de armas, seis braços, uma frigideira. Está perdido em Penumbra e em Abyssal, com Poder 40 a 58: quanto mais a partida avança, mais forte ele fica.
+- 🃏 **4 truques novos:** o Fundo Falso compra cartas, o Sabonete Bento lava maldições, a Fofoca de Cripta revela a fraqueza do monstro, e a Gorjeta do Carrasco aumenta o prêmio. O aviso na tela agora diz o que cada truque faz.
+- ✨ **Uma bênção, uma maldição e um papiro:** a Bênção dos Carregadores e a Maldição da Lâmina Cega mexem direto no Poder.
+- 🔍 **Mapa de perto:** aproxime, afaste e arraste a masmorra. Um terceiro botão traz a vista de volta para você.
+- 🪪 **Ficha dos aventureiros:** clique em alguém no mapa para ver nível, classe, status e itens, e com quem cumpriu ou traiu acordos.
+- 📖 **Guias em dia:** o Como jogar ganhou uma demonstração sobre o mapa e as fichas, e o Glossário, os errantes e sete verbetes novos.
+
 ## 0.15.0: Pegar ou largar
 
 *31/12/2026*
