@@ -368,7 +368,7 @@ Os seis valem o mesmo em cada profundidade:
 
 ## 13. Cartas
 
-São 43 monstros, 4 deles errantes, 6 rivais, 94 itens, 14 truques e 10 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 7 de cada truque (6 do Pacto de Rodapé) e 5 de cada monstro do começo e do meio. Errantes, lendários, infernais e papiros ficam fora dele.
+São 47 monstros, 4 deles errantes, 6 rivais, 97 itens, 14 truques e 10 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 7 de cada truque (6 do Pacto de Rodapé) e 4 de cada monstro do começo e do meio. Errantes, lendários, infernais e papiros ficam fora dele.
 
 ### 13.1 Monstros
 
@@ -383,6 +383,8 @@ São 43 monstros, 4 deles errantes, 6 rivais, 94 itens, 14 truques e 10 papiros.
 | Balde Sem Fundo | Salas de entrada: o começo | 3 | 9 | 1 | 1 | 1 | Inteligência 3: -2 de Poder |
 | Goblin Espalha-Lixo | Salas de entrada: o começo | 4 | 11 | 1 | 1 | 3 | — |
 | Pombo Explosivo | Salas de entrada: o começo | 6 | 12 | 1 | 2 | 3 | — |
+| Rato Contaminado | Salas de entrada: o começo | 5 | 11 | 1 | 2 | 2 | Inteligência 3: -2 de Poder |
+| Verme na Maçã | Salas de entrada: o começo | 3 | 9 | 1 | 1 | 2 | Força 3: -2 de Poder |
 | Banquete Faminto | Salas de entrada: o meio | 10 | 12 | 2 | 2 | 3 | — |
 | Cobrador de Almas | Salas de entrada: o meio | 11 | 15 | 2 | 2 | 5 | — |
 | Cavaleiro sem Causa | Salas de entrada: o meio | 12 | 14 | 2 | 2 | 4 | Agilidade 4: -3 de Poder |
@@ -391,12 +393,14 @@ São 43 monstros, 4 deles errantes, 6 rivais, 94 itens, 14 truques e 10 papiros.
 | Baú Mímico Vegano | Salas de entrada: o meio | 11 | 10 | 2 | 3 | 3 | — |
 | O Doutor da Praga | Salas de entrada: o meio | 14 | 14 | 2 | 3 | 5 | Inteligência 4: -4 de Poder |
 | Corretor de Seguros | Salas de entrada: o meio | 14 | 13 | 2 | 3 | 6 | Inteligência 4: -3 de Poder |
+| Careca Irritado | Salas de entrada: o meio | 13 | 12 | 2 | 3 | 4 | Agilidade 4: -3 de Poder |
 | Bispo dos Vermes | Salas de entrada: o fundo | 21 | 15 | 2 | 3 | 6 | Inteligência 4: -3 de Poder |
 | Mãe do Escuro | Salas de entrada: o fundo | 22 | 18 | 2 | 3 | 6 | — |
 | Dragão em Luto | Salas de entrada: o fundo | 24 | 17 | 2 | 4 | 8 | — |
 | Rei Que Não Morreu | Salas de entrada: o fundo | 26 | 16 | 2 | 4 | 10 | Força 4: -4 de Poder |
 | Mula sem Cabeça com Cabeça | Salas de entrada: o fundo | 23 | 18 | 2 | 3 | 7 | Agilidade 4: -4 de Poder |
 | O Minotauro | Salas de entrada: o fundo | 25 | 16 | 2 | 4 | 8 | Agilidade 4: -4 de Poder |
+| Vaga Falsa | Salas de entrada: o fundo | 22 | 15 | 2 | 3 | 5 | Inteligência 4: -4 de Poder |
 | Relojoeiro Cego | Umbra | 30 | 15 | 3 | 3 | 9 | Agilidade 4: -4 de Poder |
 | Coral dos Enforcados | Umbra | 32 | 14 | 3 | 3 | 9 | — |
 | Ama de Leite Negro | Umbra | 34 | 16 | 3 | 4 | 10 | Inteligência 4: -5 de Poder |
@@ -443,6 +447,7 @@ São 43 monstros, 4 deles errantes, 6 rivais, 94 itens, 14 truques e 10 papiros.
 | Véu da Noiva Abandonada | Cabeça | +1 | +1 Agilidade | — | 4 |
 | Camisa de Força Frouxa | Corpo | +1 | +2 Fuga | — | 4 |
 | Chinelos do Profeta | Pés | +1 | +1 Inteligência | — | 4 |
+| Corneta Paralisadora | Mão livre | 0 | +3 Fuga | — | 3 |
 | Colar de Unhas | Amuleto | +2 | — | — | 3 |
 | Tirso de Dioniso | Arma | +2 | +1 Fuga | — | 4 |
 | Pote de Ambrosia Azeda | Mão livre | +1 | +1 Força | — | 4 |
@@ -485,6 +490,8 @@ São 43 monstros, 4 deles errantes, 6 rivais, 94 itens, 14 truques e 10 papiros.
 | Escamas de Poseidon | Corpo | +4 | +1 Agilidade | Agilidade 3 | 6 |
 | Pantufas de Héstia | Pés | +3 | +1 Inteligência | Inteligência 3 | 5 |
 | Romã de Perséfone | Amuleto | +2 | +1 Agilidade | — | 6 |
+| Ovo de Ouro | Amuleto | +2 | — | — | 9 |
+| Marreta Biônica | Arma | +4 | +1 Agilidade | Força 3 | 6 |
 | Lança de Set | Arma | +4 | +1 Força | Força 3 | 6 |
 | Escudo de Neit | Mão livre | +3 | +1 Força | Força 3 | 5 |
 | Lua de Khonsu | Cabeça | +3 | +1 Inteligência | Inteligência 3 | 6 |

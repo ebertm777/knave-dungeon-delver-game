@@ -2,6 +2,17 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.18.0: Vaga para herói júnior
+
+*31/12/2026*
+
+- 👹 **4 monstros novos:** o **Rato Contaminado** brilha no escuro. O **Verme na Maçã** trouxe o próprio garfo. O **Careca Irritado** ganhou um pente de aniversário, de novo. E a **Vaga Falsa** procura júnior com dez anos de experiência.
+- 📯 **Corneta Paralisadora:** um item comum para quem prefere ir embora. Um toque, e ninguém se mexe.
+- 🥚 **Ovo de Ouro:** raro. Dá para usar no pescoço ou vender por quase um nível. A galinha não foi consultada.
+- 🔨 **Marreta Biônica:** rara, vermelha, de cabo amarelo. Parece de plástico. O galo na testa, não.
+- 🃏 **Baralho no ponto:** há mais tipos de monstro e menos cópias de cada um, para as mãos não se encherem deles.
+- 📖 **Histórias novas:** os quatro já contam a sua versão no Glossário.
+
 ## 0.17.0: Ninguém fica com as sobras
 
 *31/12/2026*
