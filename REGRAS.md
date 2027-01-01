@@ -1,6 +1,6 @@
 # Regras do Knave Dungeon Delver
 
-Versão 0.16.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
+Versão 0.18.1. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
 
 ## 1. Objetivo
 
@@ -490,7 +490,7 @@ São 47 monstros, 4 deles errantes, 6 rivais, 97 itens, 14 truques e 10 papiros.
 | Escamas de Poseidon | Corpo | +4 | +1 Agilidade | Agilidade 3 | 6 |
 | Pantufas de Héstia | Pés | +3 | +1 Inteligência | Inteligência 3 | 5 |
 | Romã de Perséfone | Amuleto | +2 | +1 Agilidade | — | 6 |
-| Ovo de Ouro | Amuleto | +2 | — | — | 9 |
+| Ovo de Ouro | Amuleto | +2 | — | — | 8 |
 | Marreta Biônica | Arma | +4 | +1 Agilidade | Força 3 | 6 |
 | Lança de Set | Arma | +4 | +1 Força | Força 3 | 6 |
 | Escudo de Neit | Mão livre | +3 | +1 Força | Força 3 | 5 |

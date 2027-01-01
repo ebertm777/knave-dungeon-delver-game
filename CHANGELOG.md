@@ -2,6 +2,13 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.18.1: A galinha pediu desconto
+
+*01/01/2027*
+
+- 🥚 **Ovo de Ouro:** agora vale 8 de ouro, e não 9. Ainda é um bom negócio, menos para a galinha.
+- 🖼️ **Retratos novos:** as imagens da mesa, no computador e no celular, já mostram os botões do mapa.
+
 ## 0.18.0: Vaga para herói júnior
 
 *31/12/2026*
