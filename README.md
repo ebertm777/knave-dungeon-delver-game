@@ -24,7 +24,7 @@ Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 
 <br>
 
-<img src="docs/mesa.webp" alt="Mesa de uma partida: personagem e equipamentos à esquerda, a masmorra no meio e a luta à direita" width="100%">
+<img src="docs/mesa.webp" alt="Mesa de uma partida: personagem e equipamentos à esquerda, a masmorra no meio, e a luta e o log à direita" width="100%">
 
 > 🚧 **Em desenvolvimento.** O jogo está completo, com desenhos, sons e música. Raças vêm depois.
 
@@ -44,9 +44,9 @@ Perdeu? Você cai tantos níveis quanto a diferença de Poder. No Clássico, as 
 
 ### 🎬 Aprenda vendo
 
-<img src="docs/como-jogar.webp" alt="Página do guia Como jogar sobre bênçãos e maldições: o mapa em miniatura, a legenda que o explica e as regras embaixo" width="100%">
+<img src="docs/como-jogar.webp" alt="Página Honrar ou trair do guia Como jogar: a mesa real do jogo, com uma proposta de ajuda para aceitar ou recusar, e as regras embaixo" width="100%">
 
-O **Como jogar** tem 13 demonstrações animadas, da primeira porta à traição. Também dá para consultar símbolos, moradores, monstros, rivais, itens, truques, bênçãos, maldições e papiros, até no meio da partida.
+O **Como jogar** tem 13 demonstrações animadas, jogadas na mesa de verdade, da primeira porta à traição. Também dá para consultar símbolos, moradores, monstros, rivais, itens, truques, bênçãos, maldições e papiros, até no meio da partida.
 
 Prefere ler tudo de uma vez? As [regras completas](REGRAS.md) têm cada número e cada carta.
 
@@ -70,6 +70,7 @@ Prefere ler tudo de uma vez? As [regras completas](REGRAS.md) têm cada número 
 
 ## 🐍 A graça da coisa
 
+- 🗣️ **Pechinchar:** peça ajuda, recuse o preço e peça de novo, até o tempo da conversa acabar. Quem foi chamado também pode dizer não.
 - 🕊️ **Honrar ou trair:** ganhou a luta com ajuda? Pague o combinado ou fique com tudo. A escolha marca você, à vista de todos, até o fim da partida, e cada marca traz o seu bônus. Nas jornadas, eles se acumulam.
 - 🟣 **Bênçãos e maldições:** abrir uma porta pode dar força, ouro e níveis, ou tirar tudo isso. Contra uma maldição, só o D20.
 - 📜 **Papiros amaldiçoados:** saem dos baús dos monstros. Guarde para alguém especial que esteja por perto.
@@ -187,7 +188,8 @@ Nem todo mundo lá embaixo é monstro. Cada partida esconde três moradores, e c
 
 **Crie a sala, mande o link e desça.** Ninguém precisa de conta, só de um apelido.
 
-- **Cada um no seu aparelho**, no computador ou no celular. A tela vai sozinha até o que pede resposta.
+- **Cada um no seu aparelho**, no computador, no tablet ou no celular. O jogo avisa quando é a sua hora e mostra o que pede resposta.
+- **Mapa na ponta dos dedos:** arraste com um, aproxime com dois. As janelas recolhem quando você quer ver mais masmorra.
 - **Ordem no D20:** o maior número começa.
 - **Tempo por decisão:** ninguém trava a mesa.
 - **Caiu a conexão?** Você tem 2 minutos para voltar, com a mesma mão.
@@ -198,6 +200,21 @@ Nem todo mundo lá embaixo é monstro. Cada partida esconde três moradores, e c
 ---
 
 ## 📋 O que mudou
+
+### 0.19.0: Fugir tem penas
+
+*01/01/2027*
+
+- 🧭 **Cada um sabe a sua hora:** o painel mostra as etapas do turno, do Preparo ao Fim. Quando o jogo espera por você, uma placa de latão, um som e o nome da aba avisam. Dormir na mesa agora exige esforço.
+- 📲 **Tablet de verdade:** a mesa foi refeita para ele, em pé ou deitado. No celular e no tablet, o mapa anda com um dedo e aproxima com dois.
+- 🪟 **Mesa do seu jeito:** ações, log e mão recolhem com um toque, em qualquer aparelho, e chamam quando algo precisa de você. No computador, dá para puxar a divisa entre as ações e o log.
+- 🤝 **Pechinche à vontade:** recuse uma proposta, peça outra, pare e volte. São 60 segundos de conversa por luta, e cada um gasta como quiser.
+- 🙅 **Não, obrigado:** quem recebe um pedido de ajuda pode recusar com um clique. O pedido, o preço e a recusa ficam no log, para ninguém esquecer.
+- 🎨 **Log colorido:** cada aventureiro tem a sua cor. Ficou mais fácil achar o culpado.
+- 🎬 **Como jogar com a mesa real:** as 13 demonstrações agora são partidas de verdade, com a mesma tela, as mesmas cartas e o cursor mostrando onde clicar.
+- 🎭 **Escolha sem rolagem:** os seis aventureiros cabem inteiros na tela, no computador, no tablet e no celular.
+- 🛡️ **Equipamento sem corte:** o personagem veste tudo e continua inteiro dentro do portal, por maior que seja a foice.
+- 🐔 **Saiu, virou frango:** quem clica em Sair no meio da partida ganha uma homenagem no log. Ela bate as asas.
 
 ### 0.18.1: A galinha pediu desconto
 

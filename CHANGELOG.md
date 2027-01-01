@@ -2,6 +2,21 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.19.0: Fugir tem penas
+
+*01/01/2027*
+
+- 🧭 **Cada um sabe a sua hora:** o painel mostra as etapas do turno, do Preparo ao Fim. Quando o jogo espera por você, uma placa de latão, um som e o nome da aba avisam. Dormir na mesa agora exige esforço.
+- 📲 **Tablet de verdade:** a mesa foi refeita para ele, em pé ou deitado. No celular e no tablet, o mapa anda com um dedo e aproxima com dois.
+- 🪟 **Mesa do seu jeito:** ações, log e mão recolhem com um toque, em qualquer aparelho, e chamam quando algo precisa de você. No computador, dá para puxar a divisa entre as ações e o log.
+- 🤝 **Pechinche à vontade:** recuse uma proposta, peça outra, pare e volte. São 60 segundos de conversa por luta, e cada um gasta como quiser.
+- 🙅 **Não, obrigado:** quem recebe um pedido de ajuda pode recusar com um clique. O pedido, o preço e a recusa ficam no log, para ninguém esquecer.
+- 🎨 **Log colorido:** cada aventureiro tem a sua cor. Ficou mais fácil achar o culpado.
+- 🎬 **Como jogar com a mesa real:** as 13 demonstrações agora são partidas de verdade, com a mesma tela, as mesmas cartas e o cursor mostrando onde clicar.
+- 🎭 **Escolha sem rolagem:** os seis aventureiros cabem inteiros na tela, no computador, no tablet e no celular.
+- 🛡️ **Equipamento sem corte:** o personagem veste tudo e continua inteiro dentro do portal, por maior que seja a foice.
+- 🐔 **Saiu, virou frango:** quem clica em Sair no meio da partida ganha uma homenagem no log. Ela bate as asas.
+
 ## 0.18.1: A galinha pediu desconto
 
 *01/01/2027*

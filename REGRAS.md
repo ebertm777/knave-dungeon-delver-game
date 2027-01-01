@@ -1,6 +1,6 @@
 # Regras do Knave Dungeon Delver
 
-Versão 0.18.1. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
+Versão 0.19.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
 
 ## 1. Objetivo
 
@@ -105,7 +105,7 @@ No fim da vez, compre **1 carta se houve luta** ou **2 se não houve**. Acima do
 Você vê o Poder do monstro, a dificuldade da fuga e o prêmio antes de escolher:
 
 - **Lutar.** Abre a vez de os outros interferirem.
-- **Pedir ajuda.** Uma vez por luta (seção 7).
+- **Pedir ajuda.** Quantas vezes quiser, enquanto houver tempo de negociar (seção 7).
 - **Fugir.** Rola o dado na hora, sem interferência. Um truque de fuga da sua mão pode ser gasto junto.
 
 ### 6.2 Interferência
@@ -153,6 +153,10 @@ Depois de **2 lutas suas seguidas sem vencer**, fugindo ou perdendo, você ganha
 
 - Pode ajudar quem está a até **2 salas** de distância, por salas já exploradas (**3 salas** para a classe Bardo). Cabe **1 ajudante por luta**.
 - Você oferece uma parte dos tesouros e do ouro, ou a outra pessoa propõe o preço. Você escolhe quem aceitar.
+- Você pode **recusar** uma proposta, e a pessoa pode fazer outra. Também pode parar de negociar, voltar à decisão e **pedir ajuda de novo**.
+- Quem foi chamado pode **recusar ajudar**. Pode mudar de ideia enquanto durar a negociação, e uma oferta diferente pergunta de novo a todos.
+- Pedidos, ofertas, propostas e recusas aparecem no log da mesa.
+- Ir e voltar não recomeça os relógios: cada luta tem ao todo 60 segundos de negociação, e o tempo de decidir segue de onde parou, com pelo menos 15 segundos na volta. Se esses 15 segundos não couberem no que restava para decidir, a diferença sai do tempo de negociar. Com menos de 5 segundos de negociação, não dá mais para pedir.
 - O Poder dos dois se soma. Só o dono da sala ganha níveis.
 - Na derrota, quem ajudou perde metade dos níveis, arredondada para cima.
 - Depois da vitória, se algo foi prometido, escolha:
@@ -353,7 +357,7 @@ Os seis valem o mesmo em cada profundidade:
 | Escolher a porta | 30 s | Sorteia uma porta sem caveira ou, se todas tiverem, a que fecha por último |
 | Restos de um morto | 40 s | Passa direto |
 | Decidir a luta | 60 s | Luta, se for vencer; senão, foge |
-| Negociar | 60 s | Volta à decisão, sem ajuda |
+| Negociar | 60 s ao todo em cada luta | Volta à decisão, sem ajuda |
 | Interferir | 30 s | Resolve a luta |
 | Honrar ou trair | 30 s | Paga, sem marca |
 | Escolher diante de um morador | 30 s (20 s com a Fada ou o Gênio) | O morador vai embora |
