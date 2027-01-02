@@ -1,6 +1,6 @@
 # Regras do Knave Dungeon Delver
 
-Versão 0.20.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
+Versão 0.21.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
 
 ## 1. Objetivo
 
@@ -71,7 +71,7 @@ Em qualquer ordem, quantas vezes quiser:
 - **Equipar ou tirar itens.** São 6 espaços: cabeça, corpo, pés, arma, mão livre e amuleto. Cada um leva 1 item.
 - **Vender itens** pelo valor em ouro da carta.
 - **Comprar nível:** 10 de ouro cada, menos o último.
-- **Usar truques** de preparação: ouro, nível, compra, cura, venda e a Invocação do Menestrel Andarilho.
+- **Usar truques** de preparação: ouro, nível, compra, cura, venda, troca de lugar e a Invocação do Menestrel Andarilho.
 - **Lançar papiros** (seção 9).
 
 Durante a luta não dá para equipar. Um item só pode ser usado por quem tem o status exigido, sem contar o bônus do próprio item. Se você deixar de ter o status, ele volta para a mão; se a causa for uma maldição, fica no corpo, inválido.
@@ -375,6 +375,7 @@ Os seis valem o mesmo em cada profundidade:
 - Vale a força do monstro, não a sala onde ele está. Na sala do tesouro, vale a profundidade dela.
 - Existe **um de cada lendário por partida**. Ele ocupa o lugar de um tesouro, e a mesa inteira fica sabendo.
 - Lendário vendido ou descartado volta para o fundo da masmorra.
+- **Truque lendário:** a Porta para Lugar Algum tem chance própria, de **2% por vitória**, contra qualquer monstro, e sai no máximo uma vez por partida (seção 13.7).
 
 ## 12. Tempo e conexão
 
@@ -399,7 +400,7 @@ Os seis valem o mesmo em cada profundidade:
 
 ## 13. Cartas
 
-São 54 monstros, 6 deles errantes, 6 rivais, 103 itens, 19 truques e 10 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 7 de cada truque comum, 3 de cada truque raro e 4 de cada monstro do começo e do meio. Errantes, lendários, infernais, papiros e tudo o que é astral ficam fora dele.
+São 54 monstros, 6 deles errantes, 6 rivais, 123 itens, 21 truques e 10 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 8 de cada truque comum, 3 de cada truque raro e 5 de cada monstro do começo e do meio. Errantes, lendários, infernais, papiros e tudo o que é astral ficam fora dele.
 
 ### 13.1 Monstros
 
@@ -515,6 +516,12 @@ A maldição segue as regras de sempre: dá para resistir no D20, e o Gole de co
 | Faixas de Osíris | Corpo | +1 | +1 Inteligência | — | 4 |
 | Alpargatas de Bés | Pés | +1 | +2 Fuga | — | 4 |
 | Olho Roxo de Hórus | Amuleto | 0 | +1 Inteligência, +1 Agilidade | — | 4 |
+| Bokken Assombrado | Arma | +1 | +2 Fuga | — | 4 |
+| Guarda-Chuva de Um Olho | Mão livre | 0 | +1 Inteligência, +1 Agilidade | — | 4 |
+| Prato do Kappa | Cabeça | 0 | +1 Força, +1 Agilidade | — | 4 |
+| Quimono do Avesso | Corpo | 0 | +1 Força, +1 Inteligência | — | 4 |
+| Geta de Um Dente Só | Pés | 0 | +1 Agilidade, +2 Fuga | — | 4 |
+| Omamori Vencido | Amuleto | 0 | +1 Força, +1 Inteligência | — | 4 |
 
 ### 13.3 Itens raros
 
@@ -552,6 +559,15 @@ A maldição segue as regras de sempre: dá para resistir no D20, e o Gole de co
 | Couro de Sobek | Corpo | +4 | +2 Fuga | Agilidade 3 | 6 |
 | Sandálias de Ísis | Pés | +3 | +1 Agilidade | Agilidade 3 | 6 |
 | Lágrima de Néftis | Amuleto | +2 | +1 Força | — | 6 |
+| Kanabō do Oni | Arma | +4 | +1 Fuga | Força 3 | 6 |
+| Wakizashi do Rōnin | Mão livre | +4 | — | Agilidade 3 | 6 |
+| Máscara de Hannya | Cabeça | +3 | +1 Força | Inteligência 3 | 6 |
+| Armadura do Samurai Vazio | Corpo | +4 | +1 Inteligência | Força 3 | 6 |
+| Tabis do Ninja Famoso | Pés | +3 | +1 Fuga | Agilidade 3 | 6 |
+| Pérola da Kitsune | Amuleto | +2 | +2 Fuga | — | 6 |
+| Anel de Salomão | Amuleto | +1 | +1 Inteligência | — | 6 |
+
+- **Anel de Salomão:** no começo da rodada 8, passa a dar **+2 de Poder e +2 de Inteligência**, no lugar do que dava. Vale esteja onde estiver: no corpo, na mão, no baralho ou no chão.
 
 ### 13.4 Itens lendários
 
@@ -581,6 +597,13 @@ A maldição segue as regras de sempre: dá para resistir no D20, e o Gole de co
 | Peitoral de Rá | Corpo | +5 | — | Agilidade 3 | 8 | +2 de ouro no começo da sua vez |
 | Patas de Bastet | Pés | +2 | +2 Fuga | Agilidade 3 | 8 | Armadilhas sobem 1 nível em vez de tirar |
 | Escaravelho de Khepri | Amuleto | +3 | — | Agilidade 3 | 8 | Você pode jogar +1 carta em cada luta |
+| Muramasa, a Sedenta | Arma | +5 | — | Agilidade 4 | 8 | +1 Poder a cada 2 vitórias suas na partida, até +4 |
+| Leque do Tengu | Mão livre | +3 | — | Agilidade 3 | 8 | +1 Poder por ponto de Agilidade acima de 3, até +4 |
+| Máscara do Rei Oni | Cabeça | +4 | — | Força 3 | 8 | Monstros soltos na sua luta valem metade do Poder |
+| Manto da Yuki-onna | Corpo | +5 | — | Inteligência 3 | 8 | Na sua luta, quem está de fora joga só 1 carta |
+| Zōri do Nurarihyon | Pés | +2 | +1 Fuga | Agilidade 3 | 8 | Entrar em sala já visitada e vazia rende 2 cartas |
+| Daruma Caolho | Amuleto | +3 | — | Força 3 | 8 | +2 Poder na sua luta por luta seguida sem vencer, até +6 |
+| Crystal do Viajante | Amuleto | +3 | +2 Agilidade | — | 8 | Na hora da porta, vá a qualquer sala do mapa |
 
 - **Porta do Inferno:** a metade é arredondada para cima.
 - **Coroa do Rei Que Não Morreu:** numa derrota, você fica no nível -6. Na névoa, vai para a sala aberta mais próxima. Quando a última fileira fecha, não há para onde ir, e ela não salva.
@@ -600,6 +623,13 @@ A maldição segue as regras de sempre: dá para resistir no D20, e o Gole de co
 - **Peitoral de Rá:** o ouro chega quando a sua vez começa, antes de se preparar.
 - **Patas de Bastet:** nenhuma armadilha pega você. O nível não pode ser o último.
 - **Escaravelho de Khepri:** são 3 cartas por luta, sua ou dos outros. Na Escuridão, quem está fora da luta continua sem jogar.
+- **Muramasa, a Sedenta:** contam todas as lutas que você venceu na sua vez, desde o começo da partida, mesmo antes de achar a espada.
+- **Leque do Tengu:** conta a Agilidade total, com itens, marcas, bênçãos e maldições. Vale sempre, também quando você ajuda.
+- **Máscara do Rei Oni:** a metade é arredondada para cima. O prêmio dos monstros soltos continua inteiro. Não muda o monstro da sala.
+- **Manto da Yuki-onna:** não limita você, quem ajuda nem os fantasmas. Vale também contra quem usa o Escaravelho de Khepri.
+- **Zōri do Nurarihyon:** vale para a entrada e para as salas que ainda não ganharam nada novo. As cartas se somam às do fim da vez.
+- **Daruma Caolho:** contam derrotas e fugas nas lutas da sua vez. Vencer zera a conta. Soma com o segundo fôlego.
+- **Crystal do Viajante:** além das portas da sua sala, você pode escolher qualquer sala que apareça no mapa, explorada ou atrás de uma porta conhecida. Não leva a salas tomadas pela névoa nem à sala de um Bletzanar já avistado: até ele, só andando. Quem foge ou perde volta para a sala de onde viajou.
 
 ### 13.5 Itens infernais
 
@@ -640,7 +670,7 @@ Só o Menestrel Andarilho tem, um para cada espaço. Têm a força dos lendário
 
 ### 13.7 Truques
 
-Há 10 truques comuns, com 7 cópias cada no baralho, 8 raros, com 3, e 1 astral, fora do baralho. A borda e o fundo da carta mostram a raridade.
+Há 10 truques comuns, com 8 cópias cada no baralho, 9 raros, com 3, e 1 astral e 1 lendário, fora do baralho. A borda e o fundo da carta mostram a raridade.
 
 **Comuns**
 
@@ -669,12 +699,24 @@ Há 10 truques comuns, com 7 cópias cada no baralho, 8 raros, com 3, e 1 astral
 | Café de Velório | +6 de Poder a um dos lados |
 | Pé de Cabra | Na luta de outra pessoa que esteja sem ajuda: se ela vencer, você leva 1 dos tesouros, sorteado. Não vale se não sobrar tesouro para levar |
 | Túnel do Coveiro | Garante a fuga desta luta, sem dado. Dá para usar ao fugir ou antes da luta, e aí só conta se ela for perdida |
+| Troca de Covas | Você e outra pessoa trocam de sala, de qualquer distância. Só na sua preparação |
+
+- **Troca de Covas:** a outra pessoa precisa estar viva e em outra sala. Não funciona se a sala de um dos dois tiver aviso de névoa. Ninguém pode recusar. A troca não abre sala, não acorda monstro e não rende nada: depois dela, você escolhe uma porta da sala nova, como sempre.
 
 **Astral**
 
 | Truque | Efeito |
 | :-- | :-- |
 | Invocação do Menestrel Andarilho | Chama o Menestrel Andarilho (seção 10), e você leva 1 dos 6 itens astrais. Só na sua preparação. No máximo uma vez por partida |
+
+**Lendário**
+
+| Truque | Efeito |
+| :-- | :-- |
+| Porta para Lugar Algum | Vence a luta na hora: os monstros somem, e o prêmio fica. Não vale contra Bletzanar |
+
+- **Porta para Lugar Algum:** qualquer pessoa que possa jogar cartas na luta pode usá-la, e ela conta no limite de cartas. A luta acaba ali, com vitória do dono da sala: níveis, ouro e tesouros normais, e o combinado com quem ajudou continua valendo. Ninguém responde depois dela.
+- **Onde sai:** só nos baús, com 2% de chance por vitória, no lugar de um tesouro, e no máximo uma vez por partida. A mesa inteira fica sabendo. Some da partida ao ser usada, vendida ou descartada.
 
 ### 13.8 Bênçãos
 

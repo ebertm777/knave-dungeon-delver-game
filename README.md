@@ -16,7 +16,7 @@ Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 <br>
 
 ![2 a 6 jogadores](https://img.shields.io/badge/2%20a%206-jogadores-ea7a2f?style=flat-square&labelColor=1d1109)
-![185 cartas](https://img.shields.io/badge/185-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
+![207 cartas](https://img.shields.io/badge/207-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
 ![15 a 55 minutos](https://img.shields.io/badge/15%20a%2055-minutos-5fae57?style=flat-square&labelColor=1d1109)
 ![grátis sem cadastro](https://img.shields.io/badge/gr%C3%A1tis-sem%20cadastro-cf4d4d?style=flat-square&labelColor=1d1109)
 
@@ -76,7 +76,7 @@ Prefere ler tudo de uma vez? As [regras completas](REGRAS.md) têm cada número 
 - 📜 **Papiros amaldiçoados:** saem dos baús dos monstros. Guarde para alguém especial que esteja por perto.
 - 👻 **Fantasmas:** morrer não tira você da mesa. Uma vez por rodada, assombre a luta de alguém.
 - 💎 **Itens comuns, raros e lendários:** quanto mais fundo o monstro, melhor o baú. De cada lendário só existe um, e a mesa inteira fica sabendo quem achou.
-- 🃏 **Truques comuns e raros:** venda mais caro, garanta a fuga ou leve um tesouro do baú dos outros.
+- 🃏 **Truques comuns, raros e um lendário:** venda mais caro, garanta a fuga, troque de lugar com alguém ou leve um tesouro do baú dos outros.
 - ⚱️ **Saque:** os itens do morto ficam na sala. O monstro que o matou, também.
 - 🏳️ **Trégua:** nas rodadas 1 e 2, ninguém solta monstros na luta dos outros.
 - 🛡️ **Proteção:** até a rodada 4, a derrota tem limite de níveis, menos no fundo do Clássico, e os monstros do fundo não saem de lá. Depois, a derrota custa a diferença inteira, e eles podem aparecer mais perto da entrada.
@@ -227,6 +227,18 @@ Cantou em mil tavernas e saiu vivo de quase todas.
 ---
 
 ## 📋 O que mudou
+
+### 0.21.0: Lugar algum, sem escalas
+
+*02/01/2027*
+
+- 👹 **Folclore do Japão:** 18 itens novos, do guarda-chuva que mostra a língua à **Muramasa, a Sedenta**, que fica mais forte a cada vitória. Seis são lendários, cada um com um efeito próprio.
+- 🧡 **Crystal do Viajante:** um amuleto lendário que leva você a qualquer sala do mapa. Já esteve em todo lugar e não recomenda nenhum.
+- 💍 **Anel de Salomão:** começa modesto e dobra de força na rodada 8.
+- 🪦 **Troca de Covas:** um truque raro que troca você de lugar com outra pessoa. Ninguém pergunta se ela quer.
+- 🌌 **Porta para Lugar Algum:** o primeiro truque lendário. Manda o monstro para lugar algum e deixa o prêmio. Sai em 2% das vitórias, uma vez por partida. Bletzanar não cabe nela.
+- 📖 **Truques explicados:** o Como jogar agora conta a regra de cada truque, e não só a piada.
+- 🖼️ **Link apresentável:** quem recebe o link do jogo numa conversa já vê a porta da masmorra, e o que espera atrás dela.
 
 ### 0.20.0: Cobra por canção
 

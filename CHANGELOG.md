@@ -2,6 +2,18 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.21.0: Lugar algum, sem escalas
+
+*02/01/2027*
+
+- 👹 **Folclore do Japão:** 18 itens novos, do guarda-chuva que mostra a língua à **Muramasa, a Sedenta**, que fica mais forte a cada vitória. Seis são lendários, cada um com um efeito próprio.
+- 🧡 **Crystal do Viajante:** um amuleto lendário que leva você a qualquer sala do mapa. Já esteve em todo lugar e não recomenda nenhum.
+- 💍 **Anel de Salomão:** começa modesto e dobra de força na rodada 8.
+- 🪦 **Troca de Covas:** um truque raro que troca você de lugar com outra pessoa. Ninguém pergunta se ela quer.
+- 🌌 **Porta para Lugar Algum:** o primeiro truque lendário. Manda o monstro para lugar algum e deixa o prêmio. Sai em 2% das vitórias, uma vez por partida. Bletzanar não cabe nela.
+- 📖 **Truques explicados:** o Como jogar agora conta a regra de cada truque, e não só a piada.
+- 🖼️ **Link apresentável:** quem recebe o link do jogo numa conversa já vê a porta da masmorra, e o que espera atrás dela.
+
 ## 0.20.0: Cobra por canção
 
 *02/01/2027*
