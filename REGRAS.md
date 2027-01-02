@@ -1,6 +1,6 @@
 # Regras do Knave Dungeon Delver
 
-Versão 0.19.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
+Versão 0.20.0. Este documento acompanha o jogo: toda mudança de regra, número ou carta entra aqui na mesma versão.
 
 ## 1. Objetivo
 
@@ -71,7 +71,7 @@ Em qualquer ordem, quantas vezes quiser:
 - **Equipar ou tirar itens.** São 6 espaços: cabeça, corpo, pés, arma, mão livre e amuleto. Cada um leva 1 item.
 - **Vender itens** pelo valor em ouro da carta.
 - **Comprar nível:** 10 de ouro cada, menos o último.
-- **Usar truques** de ouro ou de nível.
+- **Usar truques** de preparação: ouro, nível, compra, cura, venda e a Invocação do Menestrel Andarilho.
 - **Lançar papiros** (seção 9).
 
 Durante a luta não dá para equipar. Um item só pode ser usado por quem tem o status exigido, sem contar o bônus do próprio item. Se você deixar de ter o status, ele volta para a mão; se a causa for uma maldição, fica no corpo, inválido.
@@ -216,10 +216,16 @@ A profundidade vai de 1 (o começo) a 6 (Abyssal). Nas jornadas, quando uma prof
 - **Da rodada 5 em diante, nas jornadas:**
   - Na última fileira de cada profundidade, um monstro novo tem 30% de chance de vir da seguinte, sempre da metade mais fraca.
   - **Visitante perdido:** em qualquer fileira, há mais 5% de chance de o monstro vir de uma ou duas profundidades adiante, até a mais funda do modo, e aí pode ser qualquer um.
-- **Errantes, em qualquer rodada:** quatro monstros têm sorteio próprio, feito quando o monstro da sala não é um rival, e só há um de cada no mapa por vez.
+- **Errantes, em qualquer rodada:** seis monstros têm sorteio próprio, feito quando o monstro da sala não vem da perseguição de um rival (seção 10.6), e só há um de cada no mapa por vez.
   - **Gnomo Rouba-Bolsas:** 10% dos monstros novos do meio e do fundo das salas de entrada.
   - **Gilgamesh:** 20% dos de Penumbra e Abyssal. Tem Poder 40 até a rodada 12 e ganha 2 a cada rodada seguinte, até 58. Quando alguém o encontra, o Poder para de subir. Em Abyssal, vale 5 níveis.
   - **Cajado Que Geme e Mãe de Muitos:** 15% cada um em Abyssal. Só na Jornada até Abyssal, da rodada 5 em diante, cada um tem 1,5% de chance em qualquer sala mais perto da entrada.
+  - **Cúchulainn, o Fétido:** 8% do fundo das salas de entrada até Abyssal. Come pelo caminho, e o que vale depende de onde está:
+    - No fundo: Poder 24, 2 níveis, 3 tesouros e 8 de ouro.
+    - Em Umbra: Poder 34, 3 níveis, 4 tesouros e 11 de ouro.
+    - Em Penumbra: Poder 43, 4 níveis, 5 tesouros e 15 de ouro.
+    - Em Abyssal: Poder 54, 5 níveis, 5 tesouros e 20 de ouro.
+  - **Cientista Louco:** 12% dos de Umbra e Penumbra.
 - **Escuridão, na rodada indicada pelo modo:** cada vitória vale 1 nível a mais, e só quem está na luta joga cartas nela. Fantasmas continuam assombrando.
 
 ### 10.3 Névoa da morte
@@ -302,11 +308,32 @@ Os dois ajudam quem ficou para trás. Não moram em sala nenhuma e valem em todo
 - Cada um vem **no máximo uma vez por partida para a mesma pessoa**. Recusar, ou deixar o tempo passar, não dá nada e conta como a vez. As outras pessoas ainda podem encontrá-lo.
 - Bletzanar e o morador que a pessoa procurava vêm primeiro.
 
+#### O Menestrel Andarilho
+
+Não mora em sala nenhuma e não aparece por acaso. Só vem para quem usa a **Invocação do Menestrel Andarilho**, um truque astral (seção 13.7).
+
+- O truque só vale **na sua preparação**, nunca numa luta.
+- Ele abre a mochila e mostra os **seis itens astrais** (seção 13.6), um para cada espaço do corpo. Você fica com **um**, e os outros vão embora com ele.
+- São **45 segundos** para escolher. Recusar ou deixar o tempo passar não dá nada, e o truque já foi gasto.
+- A mesa toda vê que ele veio, mas só quem chamou vê as peças e escolhe.
+- A visita **não gasta a vez**: a preparação continua com o tempo que restava, e dá para vestir o item na hora.
+
+**De onde vem o truque.** Só dos baús das vitórias, **no máximo uma vez por partida**. Ocupa o lugar de um tesouro.
+
+| Monstro mais fundo da luta | Chance por vitória |
+| :-- | :-- |
+| Salas de entrada: o começo | não sai |
+| Salas de entrada: o meio | 2% |
+| Salas de entrada: o fundo, Umbra, Penumbra e Abyssal | 8% |
+
 **O Espelho que Pisca de Volta** soma 1 a dois status diferentes, entre Força, Inteligência, Agilidade e Fuga. Vale até o fim da partida.
 
 ### 10.6 Rivais
 
-Cada classe tem um rival, que existe em todas as profundidades. Quando uma sala nova tem monstro, há **15% de chance** de ele ser o rival da classe de quem abriu a porta, na profundidade da sala. Vale em todos os modos e rodadas. As outras regras de sorteio (10.1 e 10.2) valem para os demais 85%.
+Cada classe tem um rival, que existe em todas as profundidades. Os rivais aparecem para todos, de duas formas:
+
+- **Perseguição:** quando uma sala nova tem monstro, há **10% de chance** de ele ser o rival da classe de quem abriu a porta, na profundidade da sala. Vale em todos os modos e rodadas.
+- **Sorteio comum:** nos demais 90%, valem as outras regras de sorteio (10.1 e 10.2), e os rivais participam como monstros comuns. Em cada profundidade, os seis dividem um lugar: se ele sair, pode ser qualquer um dos seis, com a mesma chance.
 
 | Rival | Classe | Fraqueza |
 | :-- | :-- | :-- |
@@ -360,7 +387,7 @@ Os seis valem o mesmo em cada profundidade:
 | Negociar | 60 s ao todo em cada luta | Volta à decisão, sem ajuda |
 | Interferir | 30 s | Resolve a luta |
 | Honrar ou trair | 30 s | Paga, sem marca |
-| Escolher diante de um morador | 30 s (20 s com a Fada ou o Gênio) | O morador vai embora |
+| Escolher diante de um morador | 30 s (20 s com a Fada ou o Gênio, 45 s com o Menestrel) | O morador vai embora. Com o Menestrel, a preparação continua |
 | Gole de coragem | 20 s | Fica com o dado que saiu |
 | Ver a fonte, o tesouro ou a armadilha | 4 s | A vez segue; quem achou pode continuar antes |
 | Descartar | 50 s | Descarta as cartas de menor valor |
@@ -372,7 +399,7 @@ Os seis valem o mesmo em cada profundidade:
 
 ## 13. Cartas
 
-São 47 monstros, 4 deles errantes, 6 rivais, 97 itens, 14 truques e 10 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 7 de cada truque (6 do Pacto de Rodapé) e 4 de cada monstro do começo e do meio. Errantes, lendários, infernais e papiros ficam fora dele.
+São 54 monstros, 6 deles errantes, 6 rivais, 103 itens, 19 truques e 10 papiros. No baralho há 3 cópias de cada item comum, 2 de cada raro, 7 de cada truque comum, 3 de cada truque raro e 4 de cada monstro do começo e do meio. Errantes, lendários, infernais, papiros e tudo o que é astral ficam fora dele.
 
 ### 13.1 Monstros
 
@@ -416,15 +443,38 @@ São 47 monstros, 4 deles errantes, 6 rivais, 97 itens, 14 truques e 10 papiros.
 | Anjo do Elmo Maldito | Penumbra | 40 | 17 | 4 | 4 | 13 | Inteligência 4: -6 de Poder |
 | Parteira do Fim | Penumbra | 42 | 17 | 4 | 4 | 14 | Agilidade 4: -6 de Poder |
 | Entidade Jacaré | Penumbra | 39 | 18 | 4 | 4 | 13 | Força 4: -5 de Poder |
+| Filósofo no Jarro | Penumbra | 37 | 15 | 4 | 4 | 10 | Inteligência 4: -5 de Poder |
+| Boto Rosa | Penumbra | 41 | 17 | 4 | 4 | 14 | Força 4: -5 de Poder |
 | O Olho Que Reza | Abyssal | 45 | 18 | 5 | 4 | 15 | Inteligência 4: -6 de Poder |
 | Catedral Ambulante | Abyssal | 48 | 15 | 5 | 5 | 16 | — |
 | O Portal das Dimensões | Abyssal | 50 | 16 | 5 | 5 | 18 | Agilidade 4: -7 de Poder |
 | O Primeiro Morto | Abyssal | 52 | 18 | 5 | 5 | 20 | Força 4: -7 de Poder |
+| Aranha Rainha | Abyssal | 46 | 17 | 5 | 4 | 16 | Agilidade 4: -6 de Poder |
+| Hidra Ganso | Abyssal | 49 | 16 | 5 | 4 | 17 | Força 4: -6 de Poder |
+| Trem Maldito | Abyssal | 51 | 19 | 5 | 5 | 18 | Inteligência 4: -6 de Poder |
 | Gnomo Rouba-Bolsas | Errante: o meio e o fundo | 12 | 15 | 2 | 2 | 9 | Agilidade 4: -4 de Poder |
 | Gilgamesh | Errante: Penumbra e Abyssal | 40 | 16 | 4 | 5 | 16 | Inteligência 4: -6 de Poder |
 | Cajado Que Geme | Errante: Abyssal e acima | 46 | 13 | 5 | 4 | 14 | Força 4: -6 de Poder |
 | Mãe de Muitos | Errante: Abyssal e acima | 51 | 17 | 5 | 5 | 18 | Inteligência 4: -7 de Poder |
+| Cúchulainn, o Fétido | Errante: do fundo a Abyssal | 24 | 13 | 2 | 3 | 8 | Agilidade 4: -5 de Poder |
+| Cientista Louco | Errante: Umbra e Penumbra | 35 | 15 | 3 | 4 | 12 | Inteligência 4: -5 de Poder |
 | Bletzanar, o Aprisionador | Anda da sala 50 em diante | 60 | 16 | 6 | 5 | 25 | — |
+
+**Manias.** Alguns monstros mudam conforme a dona da sala. Quem ajuda não conta.
+
+- **Filósofo no Jarro:** +2 de Poder contra quem tem alguma desonra.
+- **Boto Rosa:** +1 de Poder contra personagem feminina.
+- **Hidra Ganso:** +1 tesouro para quem tem alguma honra, já contado no prêmio que aparece antes da luta.
+
+O **Trem Maldito** não tem mania, mas é o mais difícil de despistar: Fuga 19, um ponto acima de qualquer outro.
+
+**Derrotas com lembrança.** Só para a dona da sala, se ela continuar viva depois da derrota. Escapar não dá nada.
+
+- **Trem Maldito:** uma maldição sorteada.
+- **O Portal das Dimensões:** teleporta para uma sala sorteada da masmorra, explorada ou não. Nunca para uma sala que a névoa já fechou ou está para fechar, se houver outra, nem para a de Bletzanar. A sala nova passa a aparecer no mapa, mas a chegada não abre nada: o que ela guarda espera quem entrar por uma porta.
+- **Cientista Louco:** metade das vezes, uma bênção sorteada; na outra metade, uma maldição.
+
+A maldição segue as regras de sempre: dá para resistir no D20, e o Gole de coragem e os itens que impedem maldições valem.
 
 ### 13.2 Itens comuns
 
@@ -571,26 +621,62 @@ Só a Súcubo tem, um para cada espaço. Todos ajudam, e todos cobram algo em tr
 - **Adaga do Ciúme:** só na luta da sua vez, e só conta quem está vivo. Se você passar à frente de todos, o bônus some.
 - **Saltos da Má Decisão:** a fuga que falha cobra o ouro antes da derrota. Sem ouro, não cobra nada.
 
-### 13.6 Truques
+### 13.6 Itens astrais
+
+Só o Menestrel Andarilho tem, um para cada espaço. Têm a força dos lendários, e a cor é a de um cristal verde-claro. Vendidos ou descartados, somem da partida.
+
+| Item | Espaço | Poder | Bônus | Exige | Valor | Efeito |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| Cajado das Mil Léguas | Arma | +5 | — | Força 3 | 8 | +1 Poder na sua luta a cada 8 salas abertas, até +4 |
+| Lanterna da Última Estrada | Mão livre | +3 | — | Agilidade 3 | 8 | Ser o primeiro a abrir uma sala rende 3 de ouro |
+| Chapéu de Quem Já Esteve Lá | Cabeça | +4 | — | Inteligência 3 | 8 | +4 no D20 contra armadilhas e maldições |
+| Capa dos Quatro Ventos | Corpo | +5 | — | Força 3 | 8 | Derrota custa 2 níveis a menos, mínimo 1 |
+| Botas de Sete Léguas | Pés | +2 | +1 Fuga | Agilidade 3 | 8 | Ser o primeiro a abrir uma sala rende 1 carta |
+| Diário de Bordo Alheio | Amuleto | +3 | — | Inteligência 3 | 8 | Cada vitória na sua vez rende 1 carta |
+
+- **Cajado das Mil Léguas:** contam as salas abertas por qualquer pessoa, a entrada também. Só vale na luta da sua vez.
+- **Capa dos Quatro Ventos:** com a Porta do Inferno ou o Manto da Queda Macia, vale o que custar menos.
+- **Lanterna e Botas:** uma sala que alguém já abriu não conta, mesmo que tenha algo novo.
+
+### 13.7 Truques
+
+Há 10 truques comuns, com 7 cópias cada no baralho, 8 raros, com 3, e 1 astral, fora do baralho. A borda e o fundo da carta mostram a raridade.
+
+**Comuns**
 
 | Truque | Efeito |
 | :-- | :-- |
 | Oração de Última Hora | +2 de Poder a um dos lados |
 | Vinho de Missa Negra | +3 de Poder a um dos lados |
-| Fúria dos Insepultos | +5 de Poder a um dos lados |
 | Cadarço Amarrado | -5 na fuga |
-| Quem Trancou a Porta? | -8 na fuga |
 | Fingir de Morto | +6 na fuga |
 | Moedas dos Olhos | +4 de ouro |
-| Herança Suspeita | +7 de ouro |
-| Pacto de Rodapé | +1 nível, menos o último |
 | Elogio Fúnebre Antecipado | +4 de Poder a um dos lados |
 | Fundo Falso | Compra 2 cartas. Só na sua preparação |
 | Sabonete Bento | Tira todas as suas maldições. Só na sua preparação |
 | Fofoca de Cripta | A fraqueza de todos os monstros da luta vale, mesmo que ninguém tenha o status. Só se mudar alguma coisa |
-| Gorjeta do Carrasco | +1 tesouro no prêmio, se o dono da sala vencer |
+| Etiqueta Trocada | A próxima venda desta vez rende +4 de ouro. Só na sua preparação. Duas somam na mesma venda, e o que não for usado se perde no fim da vez |
 
-### 13.7 Bênçãos
+**Raros**
+
+| Truque | Efeito |
+| :-- | :-- |
+| Fúria dos Insepultos | +5 de Poder a um dos lados |
+| Quem Trancou a Porta? | -8 na fuga |
+| Herança Suspeita | +7 de ouro |
+| Pacto de Rodapé | +1 nível, menos o último |
+| Gorjeta do Carrasco | +1 tesouro no prêmio, se o dono da sala vencer |
+| Café de Velório | +6 de Poder a um dos lados |
+| Pé de Cabra | Na luta de outra pessoa que esteja sem ajuda: se ela vencer, você leva 1 dos tesouros, sorteado. Não vale se não sobrar tesouro para levar |
+| Túnel do Coveiro | Garante a fuga desta luta, sem dado. Dá para usar ao fugir ou antes da luta, e aí só conta se ela for perdida |
+
+**Astral**
+
+| Truque | Efeito |
+| :-- | :-- |
+| Invocação do Menestrel Andarilho | Chama o Menestrel Andarilho (seção 10), e você leva 1 dos 6 itens astrais. Só na sua preparação. No máximo uma vez por partida |
+
+### 13.8 Bênçãos
 
 A chance é a de sair esta, quando vem uma bênção.
 
@@ -609,7 +695,7 @@ A chance é a de sair esta, quando vem uma bênção.
 | Bênção do Degrau | +1 nível | 10% |
 | Bênção da Ascensão | +2 níveis | 5% |
 
-### 13.8 Maldições e papiros
+### 13.9 Maldições e papiros
 
 Cada maldição tem um papiro com o mesmo efeito, e todos os papiros têm a mesma chance de sair. A chance da tabela vale para as portas.
 

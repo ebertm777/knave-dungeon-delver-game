@@ -2,6 +2,21 @@
 
 O caminho do Knave Dungeon Delver, da versão mais nova à mais antiga.
 
+## 0.20.0: Cobra por canção
+
+*02/01/2027*
+
+- 🎶 **O Menestrel Andarilho:** um morador novo, que não mora em lugar nenhum. Só vem para quem acha o truque dele num baú e o usa na própria vez. Abre a mochila, mostra seis peças de viagem e deixa levar uma. A canção é por conta da casa.
+- 💚 **Raridade nova, Astral:** verde-claro, feita de cristal. São seis itens, um para cada parte do corpo, com força de lendário. De cada mochila só sai um, então escolha com calma. Você tem 45 segundos.
+- 👹 **5 monstros novos no fundo:** o **Filósofo no Jarro** detesta quem trai. O **Boto Rosa** leva fora de todas. A **Aranha Rainha** não tem paciência com súditos. A **Hidra Ganso** paga melhor a quem tem honra. E do **Trem Maldito** se desembarca com uma maldição.
+- 🧪 **2 errantes novos:** **Cúchulainn, o Fétido**, fica maior quanto mais fundo você desce. O **Cientista Louco** testa em quem perde, e o resultado pode ser bênção ou maldição.
+- 🌀 **O Portal cumpre o que promete:** quem perde para o Portal das Dimensões vai parar numa sala sorteada.
+- 🃏 **Truques comuns e raros:** os raros têm carta própria e menos cópias no baralho.
+- ☕ **4 truques novos:** a **Etiqueta Trocada** rende mais na venda. O **Café de Velório** dá 6 de Poder. O **Túnel do Coveiro** garante a fuga. E o **Pé de Cabra** leva um tesouro de quem lutou sozinho e venceu.
+- 🛞 **Rivais para todos:** agora qualquer pessoa pode topar com qualquer rival. O seu ainda tem uma queda por você.
+- 🐔 **O frango foi à festa:** quem clicou em Sair também leva o frango na tela de vitória.
+- 📖 **Guias em dia:** o Como jogar, o Glossário e as regras completas contam tudo isso.
+
 ## 0.19.0: Fugir tem penas
 
 *01/01/2027*

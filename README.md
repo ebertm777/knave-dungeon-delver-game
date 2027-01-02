@@ -16,7 +16,7 @@ Um jogo de masmorra, cartas e promessas duvidosas para jogar com amigos.
 <br>
 
 ![2 a 6 jogadores](https://img.shields.io/badge/2%20a%206-jogadores-ea7a2f?style=flat-square&labelColor=1d1109)
-![167 cartas](https://img.shields.io/badge/167-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
+![185 cartas](https://img.shields.io/badge/185-cartas-9b6ddf?style=flat-square&labelColor=1d1109)
 ![15 a 55 minutos](https://img.shields.io/badge/15%20a%2055-minutos-5fae57?style=flat-square&labelColor=1d1109)
 ![grátis sem cadastro](https://img.shields.io/badge/gr%C3%A1tis-sem%20cadastro-cf4d4d?style=flat-square&labelColor=1d1109)
 
@@ -76,6 +76,7 @@ Prefere ler tudo de uma vez? As [regras completas](REGRAS.md) têm cada número 
 - 📜 **Papiros amaldiçoados:** saem dos baús dos monstros. Guarde para alguém especial que esteja por perto.
 - 👻 **Fantasmas:** morrer não tira você da mesa. Uma vez por rodada, assombre a luta de alguém.
 - 💎 **Itens comuns, raros e lendários:** quanto mais fundo o monstro, melhor o baú. De cada lendário só existe um, e a mesa inteira fica sabendo quem achou.
+- 🃏 **Truques comuns e raros:** venda mais caro, garanta a fuga ou leve um tesouro do baú dos outros.
 - ⚱️ **Saque:** os itens do morto ficam na sala. O monstro que o matou, também.
 - 🏳️ **Trégua:** nas rodadas 1 e 2, ninguém solta monstros na luta dos outros.
 - 🛡️ **Proteção:** até a rodada 4, a derrota tem limite de níveis, menos no fundo do Clássico, e os monstros do fundo não saem de lá. Depois, a derrota custa a diferença inteira, e eles podem aparecer mais perto da entrada.
@@ -124,20 +125,32 @@ Cada aventureiro tem uma classe: um **talento**, que vale sempre, e um **truque 
 - **Cavaleiro sem Causa:** perdeu a cabeça, a honra e o cavalo. Sente falta do cavalo.
 - **Dragão em Luto:** comeu o último amigo. Só se arrepende do tempero.
 
+Mais fundo, em Penumbra e Abyssal, a vizinhança piora:
+
+<img src="docs/profundezas.webp" alt="Cinco monstros das profundezas: o Filósofo no Jarro com uma lanterna, o Boto Rosa de chapéu e rosa na mão, a Aranha Rainha coroada, a Hidra Ganso de oito cabeças e o Trem Maldito com uma caldeira de dentes" width="100%">
+
+- **Filósofo no Jarro:** procura uma pessoa honesta. Você não ajudou.
+- **Boto Rosa:** dá em cima de qualquer mulher. Leva fora de todas.
+- **Aranha Rainha:** oito pernas, oito olhos e nenhuma paciência com súditos.
+- **Hidra Ganso:** corte uma cabeça, e duas grasnam no lugar.
+- **Trem Maldito:** próxima estação: você. Desembarque por todos os lados.
+
 ### E quem só está de passagem
 
 Os **errantes** não moram em região nenhuma. Dois deles vivem em Abyssal e às vezes sobem para dar uma olhada, e só há um de cada no mapa por vez.
 
-<img src="docs/errantes.webp" alt="Os quatro errantes: a Mãe de Muitos com um rolo de massa, o Cajado Que Geme com a mão nas costas, Gilgamesh com seis braços e seis armas, e o Gnomo Rouba-Bolsas com um saco cheio" width="100%">
+<img src="docs/errantes.webp" alt="Os seis errantes: a Mãe de Muitos com um rolo de massa, o Cajado Que Geme com a mão nas costas, Gilgamesh com seis braços e seis armas, o Gnomo Rouba-Bolsas com um saco cheio, Cúchulainn com a barriga costurada, e o Cientista Louco com um frasco e uma seringa" width="100%">
 
 - **Mãe de Muitos:** o marido se perdeu na masmorra. Ela está muito irritada, e você serve.
 - **Cajado Que Geme:** são as costas. Séculos apoiando os outros, e ninguém o apoia.
 - **Gilgamesh:** seis braços, seis armas, nenhum mapa. Quanto mais tarde você o encontra, mais forte ele está.
 - **Gnomo Rouba-Bolsas:** devolve a bolsa, se você pedir. O conteúdo é outra conversa.
+- **Cúchulainn, o Fétido:** não guarda rancor. Guarda todo o resto, e a costura está cedendo. Quanto mais fundo, mais ele já comeu.
+- **Cientista Louco:** procura cobaia. A vaga é sua, e já está assinada.
 
 ### E alguém com o seu nome na lista
 
-Cada classe tem um **rival**, que a persegue da entrada até Abyssal, cada vez pior. Contra a classe dele, ele tem **rixa**: luta com mais Poder. Vença, e a **revanche** rende um tesouro a mais.
+Cada classe tem um **rival**, que a persegue da entrada até Abyssal, cada vez pior. Qualquer pessoa pode topar com qualquer um, mas contra a classe dele ele tem **rixa**: luta com mais Poder. Vença, e a **revanche** rende um tesouro a mais.
 
 <img src="docs/rivais.webp" alt="Os seis rivais, como aparecem na entrada e em Abyssal: Pneu Maligno, Guarda da Lei Hipnotizado, Chama Bipolar, Ímã Carente, Vizinho de Baixo e Barril de Vinho Mofado" width="100%">
 
@@ -182,6 +195,20 @@ Nem todo mundo lá embaixo é monstro. Cada partida esconde três moradores, e c
   </tr>
 </table>
 
+**E tem quem só venha se for chamado.** O **Menestrel Andarilho** aparece para quem acha a **Invocação** dele, um truque raríssimo que sai nos baús, no máximo uma vez por partida.
+
+<img src="docs/menestrel.webp" alt="O Menestrel Andarilho: chapéu de pena verde, bigode, mochila de viagem e um alaúde, ao lado da carta que o invoca" width="330" align="left">
+
+**O Menestrel Andarilho**<br>
+Cantou em mil tavernas e saiu vivo de quase todas.
+
+🎒 Traz seis itens **astrais**, um para cada parte do corpo, com força de lendário. Mostra todos, e você fica com um.<br>
+🔎 Use a <b>Invocação do Menestrel Andarilho</b> na sua vez, antes de abrir a porta.
+
+<br clear="left">
+
+<img src="docs/astrais.webp" alt="A loja do Menestrel Andarilho, com os seis itens astrais em cartas verde-cristal: cajado, lanterna, chapéu, capa, botas e diário" width="100%">
+
 ## 🌐 Online com os amigos
 
 <img src="docs/celular.webp" alt="O jogo no celular, com a masmorra em cima e, embaixo, a pergunta: quer se meter na luta?" width="250" align="right">
@@ -200,6 +227,21 @@ Nem todo mundo lá embaixo é monstro. Cada partida esconde três moradores, e c
 ---
 
 ## 📋 O que mudou
+
+### 0.20.0: Cobra por canção
+
+*02/01/2027*
+
+- 🎶 **O Menestrel Andarilho:** um morador novo, que não mora em lugar nenhum. Só vem para quem acha o truque dele num baú e o usa na própria vez. Abre a mochila, mostra seis peças de viagem e deixa levar uma. A canção é por conta da casa.
+- 💚 **Raridade nova, Astral:** verde-claro, feita de cristal. São seis itens, um para cada parte do corpo, com força de lendário. De cada mochila só sai um, então escolha com calma. Você tem 45 segundos.
+- 👹 **5 monstros novos no fundo:** o **Filósofo no Jarro** detesta quem trai. O **Boto Rosa** leva fora de todas. A **Aranha Rainha** não tem paciência com súditos. A **Hidra Ganso** paga melhor a quem tem honra. E do **Trem Maldito** se desembarca com uma maldição.
+- 🧪 **2 errantes novos:** **Cúchulainn, o Fétido**, fica maior quanto mais fundo você desce. O **Cientista Louco** testa em quem perde, e o resultado pode ser bênção ou maldição.
+- 🌀 **O Portal cumpre o que promete:** quem perde para o Portal das Dimensões vai parar numa sala sorteada.
+- 🃏 **Truques comuns e raros:** os raros têm carta própria e menos cópias no baralho.
+- ☕ **4 truques novos:** a **Etiqueta Trocada** rende mais na venda. O **Café de Velório** dá 6 de Poder. O **Túnel do Coveiro** garante a fuga. E o **Pé de Cabra** leva um tesouro de quem lutou sozinho e venceu.
+- 🛞 **Rivais para todos:** agora qualquer pessoa pode topar com qualquer rival. O seu ainda tem uma queda por você.
+- 🐔 **O frango foi à festa:** quem clicou em Sair também leva o frango na tela de vitória.
+- 📖 **Guias em dia:** o Como jogar, o Glossário e as regras completas contam tudo isso.
 
 ### 0.19.0: Fugir tem penas
 
